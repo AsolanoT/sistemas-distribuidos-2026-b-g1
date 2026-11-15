@@ -1,0 +1,136 @@
+test_runner_allowlist_equals_the_fixture_enum (tests.test_portal_delivery_phase.PhaseMarkerHelper.test_runner_allowlist_equals_the_fixture_enum) ... ERROR
+test_suite_enters_the_expected_checkpoints_in_order (tests.test_portal_delivery_phase.PhaseMarkerHelper.test_suite_enters_the_expected_checkpoints_in_order) ... FAIL
+test_tracker_emits_one_fixed_marker_per_phase_and_one_on_failure (tests.test_portal_delivery_phase.PhaseMarkerHelper.test_tracker_emits_one_fixed_marker_per_phase_and_one_on_failure) ... ERROR
+test_tracker_rejects_an_unknown_phase_without_a_marker (tests.test_portal_delivery_phase.PhaseMarkerHelper.test_tracker_rejects_an_unknown_phase_without_a_marker) ... ERROR
+RUN portal-delivery
+FAILED portal-delivery
+test_failure_phase_is_kept_as_the_reason_and_exit_is_preserved (tests.test_portal_delivery_phase.RunnerReason.test_failure_phase_is_kept_as_the_reason_and_exit_is_preserved) ... FAIL
+RUN portal-delivery
+FAILED portal-delivery
+test_last_entered_phase_is_reported_when_no_failure_marker_exists (tests.test_portal_delivery_phase.RunnerReason.test_last_entered_phase_is_reported_when_no_failure_marker_exists) ... FAIL
+RUN portal-delivery
+PASSED portal-delivery
+RUN other-suite
+FAILED other-suite
+RUN mongo-sales
+FAILED mongo-sales
+test_markers_never_turn_a_zero_exit_or_another_suite_into_a_phase_report (tests.test_portal_delivery_phase.RunnerReason.test_markers_never_turn_a_zero_exit_or_another_suite_into_a_phase_report) ... ok
+RUN portal-delivery
+FAILED portal-delivery
+test_missing_diagnostic_uses_the_generic_reason (tests.test_portal_delivery_phase.RunnerReason.test_missing_diagnostic_uses_the_generic_reason) ... ok
+RUN portal-delivery
+FAILED portal-delivery
+test_real_tracker_output_round_trips_through_the_runner (tests.test_portal_delivery_phase.RunnerReason.test_real_tracker_output_round_trips_through_the_runner) ... FAIL
+RUN portal-delivery
+FAILED portal-delivery
+test_timeout_keeps_failure_status_and_adds_the_last_phase (tests.test_portal_delivery_phase.RunnerReason.test_timeout_keeps_failure_status_and_adds_the_last_phase) ... FAIL
+RUN portal-delivery
+FAILED portal-delivery
+test_unrecognized_or_forged_text_is_suppressed (tests.test_portal_delivery_phase.RunnerReason.test_unrecognized_or_forged_text_is_suppressed) ... ok
+
+======================================================================
+ERROR: test_runner_allowlist_equals_the_fixture_enum (tests.test_portal_delivery_phase.PhaseMarkerHelper.test_runner_allowlist_equals_the_fixture_enum)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_portal_delivery_phase.py", line 59, in test_runner_allowlist_equals_the_fixture_enum
+    fixture = load_fixture()
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_portal_delivery_phase.py", line 23, in load_fixture
+    spec.loader.exec_module(module)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "<frozen importlib._bootstrap_external>", line 1019, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1156, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1214, in get_data
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\ASUS\\.codex\\.chatgpt-projects\\g-p-6aba90944db48191bf804d7733b52f76\\deliverables\\portal-phases-20261102\\synkro-infra-postgres\\tests\\fixtures\\portal_delivery_phase.py'
+
+======================================================================
+ERROR: test_tracker_emits_one_fixed_marker_per_phase_and_one_on_failure (tests.test_portal_delivery_phase.PhaseMarkerHelper.test_tracker_emits_one_fixed_marker_per_phase_and_one_on_failure)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_portal_delivery_phase.py", line 40, in test_tracker_emits_one_fixed_marker_per_phase_and_one_on_failure
+    fixture = load_fixture()
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_portal_delivery_phase.py", line 23, in load_fixture
+    spec.loader.exec_module(module)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "<frozen importlib._bootstrap_external>", line 1019, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1156, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1214, in get_data
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\ASUS\\.codex\\.chatgpt-projects\\g-p-6aba90944db48191bf804d7733b52f76\\deliverables\\portal-phases-20261102\\synkro-infra-postgres\\tests\\fixtures\\portal_delivery_phase.py'
+
+======================================================================
+ERROR: test_tracker_rejects_an_unknown_phase_without_a_marker (tests.test_portal_delivery_phase.PhaseMarkerHelper.test_tracker_rejects_an_unknown_phase_without_a_marker)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_portal_delivery_phase.py", line 51, in test_tracker_rejects_an_unknown_phase_without_a_marker
+    fixture = load_fixture()
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_portal_delivery_phase.py", line 23, in load_fixture
+    spec.loader.exec_module(module)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "<frozen importlib._bootstrap_external>", line 1019, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1156, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1214, in get_data
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\ASUS\\.codex\\.chatgpt-projects\\g-p-6aba90944db48191bf804d7733b52f76\\deliverables\\portal-phases-20261102\\synkro-infra-postgres\\tests\\fixtures\\portal_delivery_phase.py'
+
+======================================================================
+FAIL: test_suite_enters_the_expected_checkpoints_in_order (tests.test_portal_delivery_phase.PhaseMarkerHelper.test_suite_enters_the_expected_checkpoints_in_order)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_portal_delivery_phase.py", line 65, in test_suite_enters_the_expected_checkpoints_in_order
+    self.assertEqual(entered[:6], ['network-create', 'config', 'build-test', 'up', 'http', 'outage'])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: [] != ['network-create', 'config', 'build-test', 'up', 'http', 'outage']
+
+Second list contains 6 additional elements.
+First extra element 0:
+'network-create'
+
+- []
++ ['network-create', 'config', 'build-test', 'up', 'http', 'outage']
+
+======================================================================
+FAIL: test_failure_phase_is_kept_as_the_reason_and_exit_is_preserved (tests.test_portal_delivery_phase.RunnerReason.test_failure_phase_is_kept_as_the_reason_and_exit_is_preserved)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_portal_delivery_phase.py", line 89, in test_failure_phase_is_kept_as_the_reason_and_exit_is_preserved
+    self.assertEqual(row['reason'], 'Suite returned nonzero; failed in phase outage; private diagnostics suppressed')
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'Suite returned nonzero; private diagnostics suppressed' != 'Suite returned nonzero; failed in phase outage; private diagnostics suppressed'
+- Suite returned nonzero; private diagnostics suppressed
++ Suite returned nonzero; failed in phase outage; private diagnostics suppressed
+?                         ++++++++++++++++++++++++
+
+
+======================================================================
+FAIL: test_last_entered_phase_is_reported_when_no_failure_marker_exists (tests.test_portal_delivery_phase.RunnerReason.test_last_entered_phase_is_reported_when_no_failure_marker_exists)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_portal_delivery_phase.py", line 116, in test_last_entered_phase_is_reported_when_no_failure_marker_exists
+    self.assertEqual(row['reason'], 'Suite returned nonzero; last entered phase config; private diagnostics suppressed')
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'Suit[15 chars]ero; private diagnostics suppressed' != 'Suit[15 chars]ero; last entered phase config; private diagnostics suppressed'
+- Suite returned nonzero; private diagnostics suppressed
++ Suite returned nonzero; last entered phase config; private diagnostics suppressed
+?                         +++++++++++++++++++++++++++
+
+
+======================================================================
+FAIL: test_real_tracker_output_round_trips_through_the_runner (tests.test_portal_delivery_phase.RunnerReason.test_real_tracker_output_round_trips_through_the_runner)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_portal_delivery_phase.py", line 99, in test_real_tracker_output_round_trips_through_the_runner
+    self.assertIn('failed in phase standalone', row['reason'])
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'failed in phase standalone' not found in 'Suite returned nonzero; private diagnostics suppressed'
+
+======================================================================
+FAIL: test_timeout_keeps_failure_status_and_adds_the_last_phase (tests.test_portal_delivery_phase.RunnerReason.test_timeout_keeps_failure_status_and_adds_the_last_phase)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_portal_delivery_phase.py", line 139, in test_timeout_keeps_failure_status_and_adds_the_last_phase
+    self.assertIn('last entered phase outage', row['reason'])
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'last entered phase outage' not found in 'Bounded suite timeout; resource audit required'
+
+----------------------------------------------------------------------
+Ran 11 tests in 4.447s
+
+FAILED (failures=5, errors=3)

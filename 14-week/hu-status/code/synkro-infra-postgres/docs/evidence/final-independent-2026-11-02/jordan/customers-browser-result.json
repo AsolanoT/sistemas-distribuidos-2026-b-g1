@@ -1,0 +1,55 @@
+{
+  "root_sha": "1860d22ba026a1ccb67cf5dfa02bfcbc5db5b593",
+  "revisions": {
+    "synkro-customers-portal": "4208839dad3ccfb8eeb4feff12352c8e4cd73695",
+    "synkro-front": "c43d024790cfc6345ddd266c04e6967a8d035702",
+    "synkro-customers-api": "28caff4f2d4c5e562416db7400061675e4b6766b",
+    "synkro-auth-api": "e3ea374fbfb428e2583b5a776295e60b0e229696",
+    "synkro-auth-db": "6c8270372adca0bee7a6e62a8f14c33a9d8977e5",
+    "synkro-customers-db": "4c24733e812adec24658fbce9d8518eda52adda4",
+    "synkro-auth-portal": "15f7334d33822aaace24ec25fa1a1097a43dbad0",
+    "synkro-api-gateway": "5e5c3d5bdd67ae8c20eba2eaf2241d43a67adcde",
+    "synkro-sales-portal": "179dcf5a3bdd2b5fa09d4602cacf61c3a41e761e",
+    "synkro-products-portal": "ab83beadb61680b3ff2737f435cf49b5066f0076"
+  },
+  "imageIds": {
+    "synkro-auth-api": "sha256:a74e676a2ef0acda861aa68c5f950646b4f0bfd12d174b50dec8607b85fd4f76",
+    "synkro-customers-api": "sha256:dd8d3ee2960c5fba521d6357b45132181990d0c053f98d95f85bc7ce57abf0f8",
+    "synkro-api-gateway": "sha256:915871156ecce8b5376d2527bd172815562c0d2854888e2080fb7f703b433dec",
+    "synkro-customers-portal": "sha256:0f4456849a2f545adcfa7c19f9821677c43e5e11327000ff9807d50567e28919",
+    "synkro-auth-portal": "sha256:e13f265136171c5f87bb135bd23af0bbe0c38f6ab26d5b21935dfad8708b46b7",
+    "synkro-products-portal": "sha256:62a1fcf7e9d48b1e081a4f5b2adb291519d75b77bfc3995213f026f444756346",
+    "synkro-sales-portal": "sha256:e9456579a3cd6b64e191429c144b500eef997b304b667e489017260d37a88b12",
+    "synkro-front": "sha256:40d467fd9a69b8260b63f62c7dd039d6bd51349c7cbae68aee6c667132bc42da"
+  },
+  "browserVersion": "156.0.8078.4",
+  "checks": {
+    "loginRestore": "PASS",
+    "createdCustomer": "ff31480a-d2a5-4146-bf60-8ef97e7eb017",
+    "idempotentUncertainRetry": "PASS",
+    "detailAndReplacement": "PASS",
+    "deepLinkRefresh": "PASS",
+    "exactDocumentSearch": "PASS",
+    "backForward": "PASS",
+    "logicalDeleteAndReservedDocument": "PASS",
+    "stableEntryAndHashedAssets": "PASS",
+    "salespersonCreate": "PASS",
+    "inventoryDenied": "PASS",
+    "mobile": "PASS",
+    "salesWarmOutage": {
+      "status": 502,
+      "seconds": 2.006
+    },
+    "salesAssetRecovery": "PASS",
+    "customersWarmOutage": {
+      "status": 502,
+      "seconds": 2.005
+    },
+    "browserPortalRecovery": "PASS",
+    "customersAssetRecovery": "PASS",
+    "noUncaughtBrowserErrors": "PASS"
+  },
+  "status": "PASS",
+  "cleanup": "PASS",
+  "scope": "Actual browser, Host, Gateway, Auth, Customers API and disposable PostgreSQL; no API response doubles"
+}

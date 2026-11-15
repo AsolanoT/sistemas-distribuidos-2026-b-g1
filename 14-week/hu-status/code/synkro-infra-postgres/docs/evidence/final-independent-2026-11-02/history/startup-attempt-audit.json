@@ -1,0 +1,14 @@
+{
+  "own_outer_exit": 1,
+  "other_suites": [
+    "auth-initialization"
+  ],
+  "suites_executed": false,
+  "root": "1860d22ba026a1ccb67cf5dfa02bfcbc5db5b593",
+  "overlapping_interval": true,
+  "other_root": "a6abed87854c7c9580d3e86a7652fd39ea2b6419",
+  "other_scope": "available",
+  "fixed_preparation_deadline_detected": false,
+  "own_cleanup": "PASSED",
+  "preparation_timeout_exception_detected": true
+}

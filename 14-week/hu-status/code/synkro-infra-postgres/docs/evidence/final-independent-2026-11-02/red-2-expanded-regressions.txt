@@ -1,0 +1,303 @@
+test_owner_files_inside_an_existing_private_directory_are_never_removed (tests.test_customers_browser_snapshot.CustomersBrowserSnapshotTest.test_owner_files_inside_an_existing_private_directory_are_never_removed) ... ok
+test_owner_harness_waits_for_the_real_server_and_database (tests.test_customers_browser_snapshot.CustomersBrowserSnapshotTest.test_owner_harness_waits_for_the_real_server_and_database) ... ok
+test_owner_result_is_read_then_the_tracked_file_is_restored (tests.test_customers_browser_snapshot.CustomersBrowserSnapshotTest.test_owner_result_is_read_then_the_tracked_file_is_restored) ... ERROR
+test_private_acceptance_directory_is_removed_so_the_next_suite_sees_a_clean_snapshot (tests.test_customers_browser_snapshot.CustomersBrowserSnapshotTest.test_private_acceptance_directory_is_removed_so_the_next_suite_sees_a_clean_snapshot) ... ok
+test_screenshots_the_owner_tracks_are_restored_with_its_result (tests.test_customers_browser_snapshot.CustomersBrowserSnapshotTest.test_screenshots_the_owner_tracks_are_restored_with_its_result) ... ERROR
+test_a_capture_that_existed_before_the_attempt_is_preserved (tests.test_customers_browser_snapshot.NewCaptureRetirementTest.test_a_capture_that_existed_before_the_attempt_is_preserved) ... ERROR
+test_a_directory_in_place_of_the_capture_is_preserved (tests.test_customers_browser_snapshot.NewCaptureRetirementTest.test_a_directory_in_place_of_the_capture_is_preserved) ... ERROR
+test_a_link_in_place_of_the_capture_is_preserved (tests.test_customers_browser_snapshot.NewCaptureRetirementTest.test_a_link_in_place_of_the_capture_is_preserved) ... ERROR
+test_a_new_untracked_failure_capture_is_retired_and_the_next_verify_snapshot_is_clean (tests.test_customers_browser_snapshot.NewCaptureRetirementTest.test_a_new_untracked_failure_capture_is_retired_and_the_next_verify_snapshot_is_clean) ... ERROR
+test_a_tracked_failure_capture_is_restored_not_removed (tests.test_customers_browser_snapshot.NewCaptureRetirementTest.test_a_tracked_failure_capture_is_restored_not_removed) ... ERROR
+test_an_ignored_failure_capture_is_not_touched (tests.test_customers_browser_snapshot.NewCaptureRetirementTest.test_an_ignored_failure_capture_is_not_touched) ... ERROR
+test_ignored_raw_diagnostics_and_tracked_files_are_preserved (tests.test_customers_browser_snapshot.NewCaptureRetirementTest.test_ignored_raw_diagnostics_and_tracked_files_are_preserved) ... ERROR
+test_only_the_known_capture_is_retired_other_untracked_files_are_preserved (tests.test_customers_browser_snapshot.NewCaptureRetirementTest.test_only_the_known_capture_is_retired_other_untracked_files_are_preserved) ... ERROR
+test_a_deleted_result_is_not_produced_and_does_not_raise (tests.test_customers_browser_snapshot.OwnerResultProvenanceTest.test_a_deleted_result_is_not_produced_and_does_not_raise) ... ERROR
+test_a_result_that_is_not_an_object_is_not_produced (tests.test_customers_browser_snapshot.OwnerResultProvenanceTest.test_a_result_that_is_not_an_object_is_not_produced) ... ERROR
+test_an_invalid_result_is_not_produced_and_does_not_raise (tests.test_customers_browser_snapshot.OwnerResultProvenanceTest.test_an_invalid_result_is_not_produced_and_does_not_raise) ... ERROR
+test_an_unchanged_tracked_result_is_not_published_as_a_new_result (tests.test_customers_browser_snapshot.OwnerResultProvenanceTest.test_an_unchanged_tracked_result_is_not_published_as_a_new_result) ... ERROR
+test_the_capture_is_retired_even_when_the_result_is_missing_or_invalid (tests.test_customers_browser_snapshot.OwnerResultProvenanceTest.test_the_capture_is_retired_even_when_the_result_is_missing_or_invalid) ... ERROR
+test_a_passing_result_carries_no_failure_block (tests.test_customers_browser_snapshot.PublicRecordTest.test_a_passing_result_carries_no_failure_block) ... ERROR
+test_a_result_the_attempt_did_not_produce_is_labelled_and_carries_no_old_content (tests.test_customers_browser_snapshot.PublicRecordTest.test_a_result_the_attempt_did_not_produce_is_labelled_and_carries_no_old_content) ... ERROR
+test_categories_are_a_closed_set (tests.test_customers_browser_snapshot.PublicRecordTest.test_categories_are_a_closed_set) ... ERROR
+test_lines_carrying_a_secret_sentinel_or_credential_words_are_withheld (tests.test_customers_browser_snapshot.PublicRecordTest.test_lines_carrying_a_secret_sentinel_or_credential_words_are_withheld) ... ERROR
+test_the_free_text_reason_is_never_published_only_a_category_and_a_safe_excerpt (tests.test_customers_browser_snapshot.PublicRecordTest.test_the_free_text_reason_is_never_published_only_a_category_and_a_safe_excerpt) ... ERROR
+test_a_failed_restore_after_a_clean_run_is_reported_and_the_private_directory_still_goes (tests.test_customers_browser_snapshot.RunOwnerTest.test_a_failed_restore_after_a_clean_run_is_reported_and_the_private_directory_still_goes) ... ERROR
+test_a_failed_restore_never_hides_the_earlier_failure_and_the_private_directory_still_goes (tests.test_customers_browser_snapshot.RunOwnerTest.test_a_failed_restore_never_hides_the_earlier_failure_and_the_private_directory_still_goes) ... ERROR
+test_a_failing_run_retires_its_capture_and_the_next_snapshot_check_passes (tests.test_customers_browser_snapshot.RunOwnerTest.test_a_failing_run_retires_its_capture_and_the_next_snapshot_check_passes) ... ERROR
+test_a_node_exit_without_a_result_file_is_reported_as_not_produced (tests.test_customers_browser_snapshot.RunOwnerTest.test_a_node_exit_without_a_result_file_is_reported_as_not_produced) ... ERROR
+test_a_node_timeout_with_residue_and_invalid_json_keeps_the_timeout_and_restores (tests.test_customers_browser_snapshot.RunOwnerTest.test_a_node_timeout_with_residue_and_invalid_json_keeps_the_timeout_and_restores) ... ERROR
+test_a_passing_run_returns_its_result_and_leaves_a_clean_snapshot (tests.test_customers_browser_snapshot.RunOwnerTest.test_a_passing_run_returns_its_result_and_leaves_a_clean_snapshot) ... ERROR
+test_npm_failure_is_the_error_reported_and_everything_is_restored (tests.test_customers_browser_snapshot.RunOwnerTest.test_npm_failure_is_the_error_reported_and_everything_is_restored) ... ERROR
+test_stages_are_reported_in_order_for_the_public_record (tests.test_customers_browser_snapshot.RunOwnerTest.test_stages_are_reported_in_order_for_the_public_record) ... ERROR
+
+======================================================================
+ERROR: test_owner_result_is_read_then_the_tracked_file_is_restored (tests.test_customers_browser_snapshot.CustomersBrowserSnapshotTest.test_owner_result_is_read_then_the_tracked_file_is_restored)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_customers_browser_snapshot.py", line 38, in test_owner_result_is_read_then_the_tracked_file_is_restored
+    baseline = browser.owner_evidence_baseline(portal)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'customers_browser' has no attribute 'owner_evidence_baseline'
+
+======================================================================
+ERROR: test_screenshots_the_owner_tracks_are_restored_with_its_result (tests.test_customers_browser_snapshot.CustomersBrowserSnapshotTest.test_screenshots_the_owner_tracks_are_restored_with_its_result)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_customers_browser_snapshot.py", line 46, in test_screenshots_the_owner_tracks_are_restored_with_its_result
+    baseline = browser.owner_evidence_baseline(portal)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'customers_browser' has no attribute 'owner_evidence_baseline'
+
+======================================================================
+ERROR: test_a_capture_that_existed_before_the_attempt_is_preserved (tests.test_customers_browser_snapshot.NewCaptureRetirementTest.test_a_capture_that_existed_before_the_attempt_is_preserved)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_customers_browser_snapshot.py", line 136, in test_a_capture_that_existed_before_the_attempt_is_preserved
+    baseline = browser.owner_evidence_baseline(portal)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'customers_browser' has no attribute 'owner_evidence_baseline'
+
+======================================================================
+ERROR: test_a_directory_in_place_of_the_capture_is_preserved (tests.test_customers_browser_snapshot.NewCaptureRetirementTest.test_a_directory_in_place_of_the_capture_is_preserved)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_customers_browser_snapshot.py", line 171, in test_a_directory_in_place_of_the_capture_is_preserved
+    baseline = browser.owner_evidence_baseline(portal)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'customers_browser' has no attribute 'owner_evidence_baseline'
+
+======================================================================
+ERROR: test_a_link_in_place_of_the_capture_is_preserved (tests.test_customers_browser_snapshot.NewCaptureRetirementTest.test_a_link_in_place_of_the_capture_is_preserved)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_customers_browser_snapshot.py", line 159, in test_a_link_in_place_of_the_capture_is_preserved
+    baseline = browser.owner_evidence_baseline(portal)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'customers_browser' has no attribute 'owner_evidence_baseline'
+
+======================================================================
+ERROR: test_a_new_untracked_failure_capture_is_retired_and_the_next_verify_snapshot_is_clean (tests.test_customers_browser_snapshot.NewCaptureRetirementTest.test_a_new_untracked_failure_capture_is_retired_and_the_next_verify_snapshot_is_clean)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_customers_browser_snapshot.py", line 92, in test_a_new_untracked_failure_capture_is_retired_and_the_next_verify_snapshot_is_clean
+    baseline = browser.owner_evidence_baseline(portal)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'customers_browser' has no attribute 'owner_evidence_baseline'
+
+======================================================================
+ERROR: test_a_tracked_failure_capture_is_restored_not_removed (tests.test_customers_browser_snapshot.NewCaptureRetirementTest.test_a_tracked_failure_capture_is_restored_not_removed)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_customers_browser_snapshot.py", line 126, in test_a_tracked_failure_capture_is_restored_not_removed
+    baseline = browser.owner_evidence_baseline(portal)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'customers_browser' has no attribute 'owner_evidence_baseline'
+
+======================================================================
+ERROR: test_an_ignored_failure_capture_is_not_touched (tests.test_customers_browser_snapshot.NewCaptureRetirementTest.test_an_ignored_failure_capture_is_not_touched)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_customers_browser_snapshot.py", line 115, in test_an_ignored_failure_capture_is_not_touched
+    baseline = browser.owner_evidence_baseline(portal)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'customers_browser' has no attribute 'owner_evidence_baseline'
+
+======================================================================
+ERROR: test_ignored_raw_diagnostics_and_tracked_files_are_preserved (tests.test_customers_browser_snapshot.NewCaptureRetirementTest.test_ignored_raw_diagnostics_and_tracked_files_are_preserved)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_customers_browser_snapshot.py", line 103, in test_ignored_raw_diagnostics_and_tracked_files_are_preserved
+    baseline = browser.owner_evidence_baseline(portal)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'customers_browser' has no attribute 'owner_evidence_baseline'
+
+======================================================================
+ERROR: test_only_the_known_capture_is_retired_other_untracked_files_are_preserved (tests.test_customers_browser_snapshot.NewCaptureRetirementTest.test_only_the_known_capture_is_retired_other_untracked_files_are_preserved)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_customers_browser_snapshot.py", line 146, in test_only_the_known_capture_is_retired_other_untracked_files_are_preserved
+    baseline = browser.owner_evidence_baseline(portal)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'customers_browser' has no attribute 'owner_evidence_baseline'
+
+======================================================================
+ERROR: test_a_deleted_result_is_not_produced_and_does_not_raise (tests.test_customers_browser_snapshot.OwnerResultProvenanceTest.test_a_deleted_result_is_not_produced_and_does_not_raise)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_customers_browser_snapshot.py", line 192, in test_a_deleted_result_is_not_produced_and_does_not_raise
+    self.assertIsNone(self.read(lambda portal: (portal / 'evidence/browser-result.json').unlink()))
+                      ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_customers_browser_snapshot.py", line 182, in read
+    baseline = browser.owner_evidence_baseline(portal)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'customers_browser' has no attribute 'owner_evidence_baseline'
+
+======================================================================
+ERROR: test_a_result_that_is_not_an_object_is_not_produced (tests.test_customers_browser_snapshot.OwnerResultProvenanceTest.test_a_result_that_is_not_an_object_is_not_produced)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_customers_browser_snapshot.py", line 198, in test_a_result_that_is_not_an_object_is_not_produced
+    self.assertIsNone(self.read(lambda portal: (portal / 'evidence/browser-result.json').write_text('["PASS"]')))
+                      ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_customers_browser_snapshot.py", line 182, in read
+    baseline = browser.owner_evidence_baseline(portal)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'customers_browser' has no attribute 'owner_evidence_baseline'
+
+======================================================================
+ERROR: test_an_invalid_result_is_not_produced_and_does_not_raise (tests.test_customers_browser_snapshot.OwnerResultProvenanceTest.test_an_invalid_result_is_not_produced_and_does_not_raise)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_customers_browser_snapshot.py", line 195, in test_an_invalid_result_is_not_produced_and_does_not_raise
+    self.assertIsNone(self.read(lambda portal: (portal / 'evidence/browser-result.json').write_text('{broken')))
+                      ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_customers_browser_snapshot.py", line 182, in read
+    baseline = browser.owner_evidence_baseline(portal)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'customers_browser' has no attribute 'owner_evidence_baseline'
+
+======================================================================
+ERROR: test_an_unchanged_tracked_result_is_not_published_as_a_new_result (tests.test_customers_browser_snapshot.OwnerResultProvenanceTest.test_an_unchanged_tracked_result_is_not_published_as_a_new_result)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_customers_browser_snapshot.py", line 189, in test_an_unchanged_tracked_result_is_not_published_as_a_new_result
+    self.assertIsNone(self.read(lambda portal: None))
+                      ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_customers_browser_snapshot.py", line 182, in read
+    baseline = browser.owner_evidence_baseline(portal)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'customers_browser' has no attribute 'owner_evidence_baseline'
+
+======================================================================
+ERROR: test_the_capture_is_retired_even_when_the_result_is_missing_or_invalid (tests.test_customers_browser_snapshot.OwnerResultProvenanceTest.test_the_capture_is_retired_even_when_the_result_is_missing_or_invalid)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_customers_browser_snapshot.py", line 204, in test_the_capture_is_retired_even_when_the_result_is_missing_or_invalid
+    self.assertIsNone(self.read(mutate))
+                      ~~~~~~~~~^^^^^^^^
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_customers_browser_snapshot.py", line 182, in read
+    baseline = browser.owner_evidence_baseline(portal)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'customers_browser' has no attribute 'owner_evidence_baseline'
+
+======================================================================
+ERROR: test_a_passing_result_carries_no_failure_block (tests.test_customers_browser_snapshot.PublicRecordTest.test_a_passing_result_carries_no_failure_block)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_customers_browser_snapshot.py", line 367, in test_a_passing_result_carries_no_failure_block
+    record = browser.public_result('r' * 40, dict(self.BASE, status='PASS'))
+             ^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'customers_browser' has no attribute 'public_result'
+
+======================================================================
+ERROR: test_a_result_the_attempt_did_not_produce_is_labelled_and_carries_no_old_content (tests.test_customers_browser_snapshot.PublicRecordTest.test_a_result_the_attempt_did_not_produce_is_labelled_and_carries_no_old_content)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_customers_browser_snapshot.py", line 371, in test_a_result_the_attempt_did_not_produce_is_labelled_and_carries_no_old_content
+    record = browser.unproduced_result('r' * 40, 'npm-ci', subprocess.CalledProcessError(1, ['npm', 'ci', SENTINEL]))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'customers_browser' has no attribute 'unproduced_result'
+
+======================================================================
+ERROR: test_categories_are_a_closed_set (tests.test_customers_browser_snapshot.PublicRecordTest.test_categories_are_a_closed_set)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_customers_browser_snapshot.py", line 362, in test_categories_are_a_closed_set
+    self.assertEqual(browser.describe_failure(reason)['category'], expected, reason)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'customers_browser' has no attribute 'describe_failure'
+
+======================================================================
+ERROR: test_lines_carrying_a_secret_sentinel_or_credential_words_are_withheld (tests.test_customers_browser_snapshot.PublicRecordTest.test_lines_carrying_a_secret_sentinel_or_credential_words_are_withheld)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_customers_browser_snapshot.py", line 347, in test_lines_carrying_a_secret_sentinel_or_credential_words_are_withheld
+    record = browser.public_result('r' * 40, dict(self.BASE, reason=reason))
+             ^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'customers_browser' has no attribute 'public_result'
+
+======================================================================
+ERROR: test_the_free_text_reason_is_never_published_only_a_category_and_a_safe_excerpt (tests.test_customers_browser_snapshot.PublicRecordTest.test_the_free_text_reason_is_never_published_only_a_category_and_a_safe_excerpt)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_customers_browser_snapshot.py", line 333, in test_the_free_text_reason_is_never_published_only_a_category_and_a_safe_excerpt
+    record = browser.public_result('r' * 40, evidence)
+             ^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'customers_browser' has no attribute 'public_result'
+
+======================================================================
+ERROR: test_a_failed_restore_after_a_clean_run_is_reported_and_the_private_directory_still_goes (tests.test_customers_browser_snapshot.RunOwnerTest.test_a_failed_restore_after_a_clean_run_is_reported_and_the_private_directory_still_goes)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_customers_browser_snapshot.py", line 309, in test_a_failed_restore_after_a_clean_run_is_reported_and_the_private_directory_still_goes
+    browser.run_owner(portal, self.SOURCE, runner=self.runner(portal))
+    ^^^^^^^^^^^^^^^^^
+AttributeError: module 'customers_browser' has no attribute 'run_owner'
+
+======================================================================
+ERROR: test_a_failed_restore_never_hides_the_earlier_failure_and_the_private_directory_still_goes (tests.test_customers_browser_snapshot.RunOwnerTest.test_a_failed_restore_never_hides_the_earlier_failure_and_the_private_directory_still_goes)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_customers_browser_snapshot.py", line 296, in test_a_failed_restore_never_hides_the_earlier_failure_and_the_private_directory_still_goes
+    browser.run_owner(portal, self.SOURCE, runner=self.runner(portal, npm=failure))
+    ^^^^^^^^^^^^^^^^^
+AttributeError: module 'customers_browser' has no attribute 'run_owner'
+
+======================================================================
+ERROR: test_a_failing_run_retires_its_capture_and_the_next_snapshot_check_passes (tests.test_customers_browser_snapshot.RunOwnerTest.test_a_failing_run_retires_its_capture_and_the_next_snapshot_check_passes)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_customers_browser_snapshot.py", line 247, in test_a_failing_run_retires_its_capture_and_the_next_snapshot_check_passes
+    completed, evidence = browser.run_owner(portal, self.SOURCE, runner=self.runner(portal, node=node))
+                          ^^^^^^^^^^^^^^^^^
+AttributeError: module 'customers_browser' has no attribute 'run_owner'
+
+======================================================================
+ERROR: test_a_node_exit_without_a_result_file_is_reported_as_not_produced (tests.test_customers_browser_snapshot.RunOwnerTest.test_a_node_exit_without_a_result_file_is_reported_as_not_produced)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_customers_browser_snapshot.py", line 283, in test_a_node_exit_without_a_result_file_is_reported_as_not_produced
+    completed, evidence = browser.run_owner(portal, self.SOURCE, runner=self.runner(portal, node=node))
+                          ^^^^^^^^^^^^^^^^^
+AttributeError: module 'customers_browser' has no attribute 'run_owner'
+
+======================================================================
+ERROR: test_a_node_timeout_with_residue_and_invalid_json_keeps_the_timeout_and_restores (tests.test_customers_browser_snapshot.RunOwnerTest.test_a_node_timeout_with_residue_and_invalid_json_keeps_the_timeout_and_restores)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_customers_browser_snapshot.py", line 271, in test_a_node_timeout_with_residue_and_invalid_json_keeps_the_timeout_and_restores
+    browser.run_owner(portal, self.SOURCE, runner=self.runner(portal, node=node))
+    ^^^^^^^^^^^^^^^^^
+AttributeError: module 'customers_browser' has no attribute 'run_owner'
+
+======================================================================
+ERROR: test_a_passing_run_returns_its_result_and_leaves_a_clean_snapshot (tests.test_customers_browser_snapshot.RunOwnerTest.test_a_passing_run_returns_its_result_and_leaves_a_clean_snapshot)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_customers_browser_snapshot.py", line 234, in test_a_passing_run_returns_its_result_and_leaves_a_clean_snapshot
+    completed, evidence = browser.run_owner(portal, self.SOURCE, runner=self.runner(portal, node=node))
+                          ^^^^^^^^^^^^^^^^^
+AttributeError: module 'customers_browser' has no attribute 'run_owner'
+
+======================================================================
+ERROR: test_npm_failure_is_the_error_reported_and_everything_is_restored (tests.test_customers_browser_snapshot.RunOwnerTest.test_npm_failure_is_the_error_reported_and_everything_is_restored)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_customers_browser_snapshot.py", line 256, in test_npm_failure_is_the_error_reported_and_everything_is_restored
+    browser.run_owner(portal, self.SOURCE, runner=self.runner(portal, npm=failure))
+    ^^^^^^^^^^^^^^^^^
+AttributeError: module 'customers_browser' has no attribute 'run_owner'
+
+======================================================================
+ERROR: test_stages_are_reported_in_order_for_the_public_record (tests.test_customers_browser_snapshot.RunOwnerTest.test_stages_are_reported_in_order_for_the_public_record)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_customers_browser_snapshot.py", line 321, in test_stages_are_reported_in_order_for_the_public_record
+    browser.run_owner(portal, self.SOURCE, mark=stages.append, runner=self.runner(portal, node=node))
+    ^^^^^^^^^^^^^^^^^
+AttributeError: module 'customers_browser' has no attribute 'run_owner'
+
+----------------------------------------------------------------------
+Ran 31 tests in 12.137s
+
+FAILED (errors=28)

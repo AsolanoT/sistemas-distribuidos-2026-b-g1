@@ -1,0 +1,35 @@
+{
+  "outer_run_id": "run-6b9245c272084dfe8b925bed1dece1b1",
+  "root_revision": "1860d22ba026a1ccb67cf5dfa02bfcbc5db5b593",
+  "scope": "full",
+  "selected_suites": [],
+  "daemon_image": "docker:29-dind",
+  "outer_cleanup": "PASSED",
+  "cache_volume": "synkro-isolated-cache-jordan-inf-02",
+  "runner_image_id": "sha256:f0e883556691a9964e5b598706db61973e095fb3523b5ffcd8021c20c89630cc",
+  "daemon_version": "29.9.2",
+  "preloaded_images": {
+    "eclipse-temurin:21-jre-alpine": "sha256:82cf3d9ccbe1ed46252008d51b2f2329e6b9e8a2f4394c4bebefc3ea7f4b1372",
+    "flyway/flyway:10.20.1": "sha256:88dfed741ab3f5604140e8106ad837579e0ff2efe53bf60a78b79ba6a851a658",
+    "flyway/flyway:11.20.3-alpine": "sha256:07f65a04ac518f3bf1c00a52dab46aa9649d931510860c6ac5363d6fb75e4c1b",
+    "grafana/grafana:11.6.0": "sha256:62d2b9d20a19714ebfe48d1bb405086081bc602aa053e28cf6d73c7537640dfb",
+    "maven:3.9-eclipse-temurin-21": "sha256:99e61abcff91a9b1333463bd8451fb18495d6eba9250ac66a338b518f8278320",
+    "otel/opentelemetry-collector-contrib:0.123.0": "sha256:e39311df1f3d941923c00da79ac7ba6269124a870ee87e3c3ad24d60f8aee4d2",
+    "postgres:16.15-alpine3.23": "sha256:2a96bfbbaa8ba661510e9076431ee49d551c118a586099cb733b1214c4e4ff00",
+    "postgres:16.6-alpine": "sha256:1d04b9ba1d4996401f2552b51beda8187f175c0645c091e4781134fc9c9a3eef",
+    "prom/prometheus:v3.2.1": "sha256:6927e0919a144aa7616fd0137d4816816d42f6b816de3af269ab065250859a62"
+  },
+  "runner_exit_code": 0,
+  "inner_run_id": "run-7c54ae68f4b0425189fc6942ca9217f1",
+  "export": {
+    "status": "PASSED",
+    "files": [
+      "composition-model-result.json",
+      "customers-browser-result.json",
+      "full-root-result.json",
+      "manifest.json",
+      "report.md",
+      "sales-registration-browser-result.json"
+    ]
+  }
+}

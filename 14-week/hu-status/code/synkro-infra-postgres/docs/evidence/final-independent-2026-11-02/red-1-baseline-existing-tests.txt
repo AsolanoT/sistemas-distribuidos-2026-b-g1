@@ -1,0 +1,23 @@
+test_a_new_untracked_failure_capture_is_removed_so_the_snapshot_stays_clean (tests.test_customers_browser_snapshot.CustomersBrowserSnapshotTest.test_a_new_untracked_failure_capture_is_removed_so_the_snapshot_stays_clean) ... FAIL
+test_owner_files_inside_an_existing_private_directory_are_never_removed (tests.test_customers_browser_snapshot.CustomersBrowserSnapshotTest.test_owner_files_inside_an_existing_private_directory_are_never_removed) ... ok
+test_owner_harness_waits_for_the_real_server_and_database (tests.test_customers_browser_snapshot.CustomersBrowserSnapshotTest.test_owner_harness_waits_for_the_real_server_and_database) ... ok
+test_owner_result_is_read_then_the_tracked_file_is_restored (tests.test_customers_browser_snapshot.CustomersBrowserSnapshotTest.test_owner_result_is_read_then_the_tracked_file_is_restored) ... ok
+test_private_acceptance_directory_is_removed_so_the_next_suite_sees_a_clean_snapshot (tests.test_customers_browser_snapshot.CustomersBrowserSnapshotTest.test_private_acceptance_directory_is_removed_so_the_next_suite_sees_a_clean_snapshot) ... ok
+test_restore_does_not_remove_the_owners_ignored_raw_diagnostics (tests.test_customers_browser_snapshot.CustomersBrowserSnapshotTest.test_restore_does_not_remove_the_owners_ignored_raw_diagnostics) ... ok
+test_screenshots_the_owner_tracks_are_restored_with_its_result (tests.test_customers_browser_snapshot.CustomersBrowserSnapshotTest.test_screenshots_the_owner_tracks_are_restored_with_its_result) ... ok
+
+======================================================================
+FAIL: test_a_new_untracked_failure_capture_is_removed_so_the_snapshot_stays_clean (tests.test_customers_browser_snapshot.CustomersBrowserSnapshotTest.test_a_new_untracked_failure_capture_is_removed_so_the_snapshot_stays_clean)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_customers_browser_snapshot.py", line 88, in test_a_new_untracked_failure_capture_is_removed_so_the_snapshot_stays_clean
+    self.assertEqual(git('status', '--porcelain'), '')
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: '?? evidence/failure.png\n' != ''
+- ?? evidence/failure.png
+
+
+----------------------------------------------------------------------
+Ran 7 tests in 2.834s
+
+FAILED (failures=1)

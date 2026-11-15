@@ -1,0 +1,130 @@
+{
+  "format": 1,
+  "purpose": "Proposed HU-FE-11 main application revisions; earlier main proposals remain explicit prerequisites",
+  "documentationRevision": "278b084ca1af7ceb7396da203e17b3bc35f32415",
+  "baseline": "docs/evidence/composition-2026-10-22/baseline-dependencies.lock.json",
+  "repositories": [
+    {
+      "name": "synkro-infra-mongo",
+      "revision": "8662cbd8a5cd238bcc80e10366491ddf97928fb2",
+      "selection": "delivered-tag",
+      "tag": "v2.0.1",
+      "tagObject": "3683a9ae650b5e6a89a471a34e69343b2ca875cc",
+      "status": "PR #13 develop a9af7f2, PR #14 QA f772bf4, PR #15 main 16d25c5 merged as 8662cbd; published v2.0.1 requires the Sales DB v2.0.0 release commit; HU-INF-05 #263 closed with evidence and handoff in synkro-docs#239 comment 6551846701"
+    },
+    {
+      "name": "synkro-auth-db",
+      "revision": "6c8270372adca0bee7a6e62a8f14c33a9d8977e5",
+      "selection": "delivered-tag",
+      "tag": "v2.0.0",
+      "tagObject": "99c3e8c6f730b80b377cf99f5c5f5d64f7b7596e",
+      "status": "main release PR #25; differs from baseline 5e481db in README only"
+    },
+    {
+      "name": "synkro-products-db",
+      "revision": "043e485d16018fc4fb4cd60694c2a521c143ddbd",
+      "selection": "delivered-tag",
+      "tag": "v2.0.0",
+      "tagObject": "d480c88e41659396670bfd7e1a593c3f7e4ab611",
+      "status": "main release PR #22; tree equals baseline/develop 0beae79"
+    },
+    {
+      "name": "synkro-customers-db",
+      "revision": "4c24733e812adec24658fbce9d8518eda52adda4",
+      "selection": "delivered-tag",
+      "tag": "v2.0.0",
+      "tagObject": "8116db4d9d8368e8a7776d0c7532d52be59bdd90",
+      "status": "main release PR #8; tree equals baseline/develop a23ba04"
+    },
+    {
+      "name": "synkro-sales-db",
+      "revision": "344d917264bbb5ad17c40d2e3a33f217a7a94866",
+      "selection": "delivered-tag",
+      "tag": "v2.0.0",
+      "tagObject": "5bbad891ba71e55ce37607f998c47da6c97e658e",
+      "status": "v2.0.0 release commit, the exact revision Mongo v2.0.1 and Sales API v2.0.0 both require"
+    },
+    {
+      "name": "synkro-auth-api",
+      "revision": "8aa47d7af6895484370949c83c7e5ef3256d8d29",
+      "selection": "candidate",
+      "status": "Proposed main candidate; tree equals accepted QA delivery; pending Ariel review"
+    },
+    {
+      "name": "synkro-customers-api",
+      "revision": "28caff4f2d4c5e562416db7400061675e4b6766b",
+      "selection": "delivered-tag",
+      "tag": "v2.0.0",
+      "tagObject": "f606594c44b56ff18968e09e0377e517b8b24f86",
+      "status": "main release PR #14; tree equals baseline/develop 58a0ef9"
+    },
+    {
+      "name": "synkro-products-api",
+      "revision": "8c04934ae5b51417a0b88506cc59734ef7913e64",
+      "selection": "delivered-tag",
+      "tag": "v2.0.0",
+      "tagObject": "8225a6b1049271be31a1c85a0cc18888d0d665ac",
+      "status": "main release PR #19; RS256 signature/exp verification and Go update; requires JWT_PUBLIC_KEY"
+    },
+    {
+      "name": "synkro-sales-api",
+      "revision": "c355ce0742163af3563054ab6caa9985ae7599db",
+      "selection": "candidate",
+      "status": "HU-INF-02 recovery candidate: verified module prefetch before Mongo integration; develop commit 86bd5f8, QA child 2869b8b, release child c355ce0 via cherry-pick -x; human review and main merge pending, no new release tag; preserves v2.0.0 deployment with compose.sales-api.override.yml"
+    },
+    {
+      "name": "synkro-workflow",
+      "revision": "09a193866f05f3714a0bd1ad6d7559a9f00b3611",
+      "selection": "delivered-tag",
+      "tag": "v2.0.0",
+      "tagObject": "757b64c36be9eef8a180b57467fbb7e282d4f3b1",
+      "status": "main release PR #13; differs from baseline 45aa244 in README only"
+    },
+    {
+      "name": "synkro-worker",
+      "revision": "9e56383d328866f962abddee8fae45322aff5aa8",
+      "selection": "candidate",
+      "status": "CANDIDATE reviewed develop delivery of PR #17 (ADR-018 low-stock job and total work budget); QA/main/tag promotion pending; no release tag published"
+    },
+    {
+      "name": "synkro-api-gateway",
+      "revision": "5e5c3d5bdd67ae8c20eba2eaf2241d43a67adcde",
+      "selection": "delivered-tag",
+      "tag": "v2.0.0",
+      "tagObject": "4718c3526aede5e9bae82d5f022044a6c4275c42",
+      "status": "main release PR #10; tree equals baseline/develop 24a4ab1"
+    },
+    {
+      "name": "synkro-front",
+      "revision": "38708620c97c499dbbe3c21db696572d00e89a81",
+      "selection": "candidate",
+      "status": "HU-FE-11 main proposal; validated QA application tree; predecessor main proposals and Ariel approval remain pending"
+    },
+    {
+      "name": "synkro-auth-portal",
+      "revision": "8bb702e299b07a5b8dee2a7b2d99835c2588aa8b",
+      "selection": "candidate",
+      "status": "HU-AUTH-17 proposed main portal; tree equals accepted QA candidate; pending Ariel review and prerequisite main proposals"
+    },
+    {
+      "name": "synkro-customers-portal",
+      "revision": "4208839dad3ccfb8eeb4feff12352c8e4cd73695",
+      "selection": "delivered-tag",
+      "tag": "v2.0.0",
+      "tagObject": "02b079fccd1d9ad7388c572da54a281ceaf8d78f",
+      "status": "main release PR #7; tree equals baseline/develop 1f322bb"
+    },
+    {
+      "name": "synkro-products-portal",
+      "revision": "c69847de0c08177218fc297fc5b5e20538199c90",
+      "selection": "candidate",
+      "status": "HU-FE-11 main proposal; validated QA application tree; predecessor main proposals and Ariel approval remain pending"
+    },
+    {
+      "name": "synkro-sales-portal",
+      "revision": "40713494a04eae1c5a5cc80b0df59c9d9465b2cd",
+      "selection": "candidate",
+      "status": "HU-VEN-19 proposed main portal; application tree equals QA; pending Ariel review and prerequisite promotions"
+    }
+  ]
+}

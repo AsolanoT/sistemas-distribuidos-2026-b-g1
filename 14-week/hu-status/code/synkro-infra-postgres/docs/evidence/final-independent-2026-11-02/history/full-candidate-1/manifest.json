@@ -1,0 +1,305 @@
+{
+  "format": 1,
+  "run_id": "run-d7359aed421a4c3b90fa8880de64b43a",
+  "started_at": "2026-11-02T17:11:36.624423+00:00",
+  "os": "Linux",
+  "scope": "full",
+  "root_sha": "cc3593372170a609b96b3393454794c27ed82ea3",
+  "dependencies": [
+    {
+      "name": "synkro-infra-mongo",
+      "revision": "8662cbd8a5cd238bcc80e10366491ddf97928fb2",
+      "status": "PASSED"
+    },
+    {
+      "name": "synkro-auth-db",
+      "revision": "6c8270372adca0bee7a6e62a8f14c33a9d8977e5",
+      "status": "PASSED"
+    },
+    {
+      "name": "synkro-products-db",
+      "revision": "043e485d16018fc4fb4cd60694c2a521c143ddbd",
+      "status": "PASSED"
+    },
+    {
+      "name": "synkro-customers-db",
+      "revision": "4c24733e812adec24658fbce9d8518eda52adda4",
+      "status": "PASSED"
+    },
+    {
+      "name": "synkro-sales-db",
+      "revision": "344d917264bbb5ad17c40d2e3a33f217a7a94866",
+      "status": "PASSED"
+    },
+    {
+      "name": "synkro-auth-api",
+      "revision": "e3ea374fbfb428e2583b5a776295e60b0e229696",
+      "status": "PASSED"
+    },
+    {
+      "name": "synkro-customers-api",
+      "revision": "28caff4f2d4c5e562416db7400061675e4b6766b",
+      "status": "PASSED"
+    },
+    {
+      "name": "synkro-products-api",
+      "revision": "8c04934ae5b51417a0b88506cc59734ef7913e64",
+      "status": "PASSED"
+    },
+    {
+      "name": "synkro-sales-api",
+      "revision": "c355ce0742163af3563054ab6caa9985ae7599db",
+      "status": "PASSED"
+    },
+    {
+      "name": "synkro-workflow",
+      "revision": "09a193866f05f3714a0bd1ad6d7559a9f00b3611",
+      "status": "PASSED"
+    },
+    {
+      "name": "synkro-worker",
+      "revision": "9e56383d328866f962abddee8fae45322aff5aa8",
+      "status": "PASSED"
+    },
+    {
+      "name": "synkro-api-gateway",
+      "revision": "5e5c3d5bdd67ae8c20eba2eaf2241d43a67adcde",
+      "status": "PASSED"
+    },
+    {
+      "name": "synkro-front",
+      "revision": "c43d024790cfc6345ddd266c04e6967a8d035702",
+      "status": "PASSED"
+    },
+    {
+      "name": "synkro-auth-portal",
+      "revision": "15f7334d33822aaace24ec25fa1a1097a43dbad0",
+      "status": "PASSED"
+    },
+    {
+      "name": "synkro-customers-portal",
+      "revision": "4208839dad3ccfb8eeb4feff12352c8e4cd73695",
+      "status": "PASSED"
+    },
+    {
+      "name": "synkro-products-portal",
+      "revision": "ab83beadb61680b3ff2737f435cf49b5066f0076",
+      "status": "PASSED"
+    },
+    {
+      "name": "synkro-sales-portal",
+      "revision": "179dcf5a3bdd2b5fa09d4602cacf61c3a41e761e",
+      "status": "PASSED"
+    }
+  ],
+  "suites": [
+    {
+      "name": "unit-git-regressions",
+      "exit_code": 0,
+      "started_at": "2026-11-02T17:11:38.002167+00:00",
+      "status": "PASSED",
+      "reason": "Owning suite completed",
+      "finished_at": "2026-11-02T17:11:47.320998+00:00"
+    },
+    {
+      "name": "bash-syntax",
+      "exit_code": 0,
+      "started_at": "2026-11-02T17:11:47.321056+00:00",
+      "status": "PASSED",
+      "reason": "Owning suite completed",
+      "finished_at": "2026-11-02T17:11:47.353527+00:00"
+    },
+    {
+      "name": "shellcheck",
+      "exit_code": 0,
+      "started_at": "2026-11-02T17:11:47.353595+00:00",
+      "status": "PASSED",
+      "reason": "Owning suite completed",
+      "finished_at": "2026-11-02T17:11:48.021795+00:00"
+    },
+    {
+      "name": "protected-baselines",
+      "exit_code": 0,
+      "started_at": "2026-11-02T17:11:48.021897+00:00",
+      "status": "PASSED",
+      "reason": "Owning suite completed",
+      "finished_at": "2026-11-02T17:11:48.289232+00:00"
+    },
+    {
+      "name": "postgres-integration",
+      "exit_code": 0,
+      "started_at": "2026-11-02T17:11:48.289314+00:00",
+      "status": "PASSED",
+      "reason": "Owning suite completed",
+      "finished_at": "2026-11-02T17:12:55.423987+00:00"
+    },
+    {
+      "name": "auth-db-regressions",
+      "exit_code": 1,
+      "started_at": "2026-11-02T17:12:55.424248+00:00",
+      "status": "FAILED",
+      "reason": "Suite returned nonzero; private diagnostics suppressed",
+      "finished_at": "2026-11-02T17:13:03.802500+00:00"
+    },
+    {
+      "name": "products-db-regressions",
+      "exit_code": 1,
+      "started_at": "2026-11-02T17:13:03.802622+00:00",
+      "status": "FAILED",
+      "reason": "Suite returned nonzero; private diagnostics suppressed",
+      "finished_at": "2026-11-02T17:13:11.800626+00:00"
+    },
+    {
+      "name": "mongo-sales",
+      "exit_code": 0,
+      "started_at": "2026-11-02T17:13:11.800703+00:00",
+      "status": "PASSED",
+      "reason": "Owning suite completed",
+      "finished_at": "2026-11-02T17:15:14.535686+00:00"
+    },
+    {
+      "name": "mongo-configuration",
+      "exit_code": 0,
+      "started_at": "2026-11-02T17:15:14.535839+00:00",
+      "status": "PASSED",
+      "reason": "Owning suite completed",
+      "finished_at": "2026-11-02T17:15:15.054194+00:00"
+    },
+    {
+      "name": "mongo-lifecycle",
+      "exit_code": 0,
+      "started_at": "2026-11-02T17:15:15.054320+00:00",
+      "status": "PASSED",
+      "reason": "Owning suite completed",
+      "finished_at": "2026-11-02T17:16:53.579824+00:00"
+    },
+    {
+      "name": "mongo-owner-sales",
+      "exit_code": 0,
+      "started_at": "2026-11-02T17:16:53.580011+00:00",
+      "status": "PASSED",
+      "reason": "Owning suite completed",
+      "finished_at": "2026-11-02T17:19:01.471849+00:00"
+    },
+    {
+      "name": "auth-initialization",
+      "exit_code": 0,
+      "started_at": "2026-11-02T17:19:01.471954+00:00",
+      "status": "PASSED",
+      "reason": "Owning suite completed",
+      "finished_at": "2026-11-02T17:21:58.271414+00:00"
+    },
+    {
+      "name": "sales-runtime",
+      "exit_code": 0,
+      "started_at": "2026-11-02T17:21:58.271567+00:00",
+      "status": "PASSED",
+      "reason": "Owning suite completed",
+      "finished_at": "2026-11-02T17:23:44.930334+00:00"
+    },
+    {
+      "name": "observability",
+      "exit_code": 0,
+      "started_at": "2026-11-02T17:23:44.930416+00:00",
+      "status": "PASSED",
+      "reason": "Owning suite completed",
+      "finished_at": "2026-11-02T17:23:54.401355+00:00"
+    },
+    {
+      "name": "portal-delivery",
+      "exit_code": 0,
+      "started_at": "2026-11-02T17:23:54.401471+00:00",
+      "status": "PASSED",
+      "reason": "Owning suite completed",
+      "finished_at": "2026-11-02T17:26:37.054470+00:00"
+    },
+    {
+      "name": "workflow-real-acceptance",
+      "exit_code": 0,
+      "started_at": "2026-11-02T17:26:37.054610+00:00",
+      "status": "PASSED",
+      "reason": "Owning suite completed",
+      "finished_at": "2026-11-02T17:28:04.059780+00:00"
+    },
+    {
+      "name": "full-prerequisites",
+      "exit_code": 0,
+      "started_at": "2026-11-02T17:28:04.059934+00:00",
+      "status": "PASSED",
+      "reason": "Owning suite completed",
+      "finished_at": "2026-11-02T17:28:04.093467+00:00"
+    },
+    {
+      "name": "composition-model",
+      "exit_code": 0,
+      "started_at": "2026-11-02T17:28:04.093514+00:00",
+      "status": "PASSED",
+      "reason": "Owning suite completed",
+      "finished_at": "2026-11-02T17:28:04.508715+00:00"
+    },
+    {
+      "name": "full-platform-acceptance",
+      "exit_code": 0,
+      "started_at": "2026-11-02T17:28:04.508827+00:00",
+      "status": "PASSED",
+      "reason": "Owning suite completed",
+      "finished_at": "2026-11-02T17:29:48.446467+00:00"
+    },
+    {
+      "name": "customers-real-browser",
+      "exit_code": 0,
+      "started_at": "2026-11-02T17:29:48.446743+00:00",
+      "status": "PASSED",
+      "reason": "Owning suite completed",
+      "finished_at": "2026-11-02T17:31:11.616328+00:00"
+    },
+    {
+      "name": "sales-registration-browser",
+      "exit_code": 0,
+      "started_at": "2026-11-02T17:31:11.616408+00:00",
+      "status": "PASSED",
+      "reason": "Owning suite completed",
+      "finished_at": "2026-11-02T17:34:49.825664+00:00"
+    }
+  ],
+  "cleanup": {
+    "status": "PASSED",
+    "reason": "Guarded cleanup verified; preexisting resource identities preserved",
+    "snapshots_removed": true,
+    "fallback_resources_removed": 0
+  },
+  "acceptance_status": "NOT READY \u2014 blockers listed",
+  "lock_sha256": "241eae7136c23f96c336959c39ffba184f16351bb768e873cc6beccaf5a56c28",
+  "lock_checkout_sha256": "241eae7136c23f96c336959c39ffba184f16351bb768e873cc6beccaf5a56c28",
+  "tools": {
+    "python": "3.12.3",
+    "git": "2.43.0",
+    "bash": "5.2.21",
+    "node": "22.23.4",
+    "docker": "29.9.2",
+    "compose": "5.6.1"
+  },
+  "missing_deliveries": [],
+  "resource_execution_ids": [
+    "05ef17d08d31445aa2ac511ecc3c1151",
+    "08f5ae5d3455e370444c4c8a",
+    "1793639715093-d2a6cf04",
+    "1793639813629-1dd0c096",
+    "1f55b5e99b9744499a583947c522f640",
+    "24b229d4e159498a8a6914b5631b1886",
+    "412defaecbd04904b0708de6046df193",
+    "4b6b1975bb36427ba2033e3db1476d7b",
+    "8ad26f7df2bd4756bbc24efeda703865",
+    "ae295a8e9f5e41bd8ad6d53e1096e398",
+    "bed139a4414843c6a0de58a9ba5103e3",
+    "d2fa892fcb8e4a6c804640bde831f6e5",
+    "d4aecd37f5cc8869591b3fb1",
+    "d59ad44b0005447a84d018c97418c77b",
+    "d7359aed421a4c3b90fa8880de64b43a",
+    "f82738caa70b46fd8cb1aa6a750164b9"
+  ],
+  "finished_at": "2026-11-02T17:34:50.850995+00:00",
+  "exit_code": 1,
+  "capability_ready_for_review": false,
+  "full_platform_accepted": false
+}

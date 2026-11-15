@@ -1,0 +1,36 @@
+{
+  "outer_run_id": "run-6e4c20261f2c4dbf9e8961b8f51b88c0",
+  "root_revision": "1860d22ba026a1ccb67cf5dfa02bfcbc5db5b593",
+  "scope": "full",
+  "selected_suites": [],
+  "daemon_image": "docker:29-dind",
+  "outer_cleanup": "PASSED",
+  "cache_volume": "synkro-isolated-cache-current-root",
+  "runner_image_id": "sha256:f7160f96326f2d7d7b915857006e469c07e943f7196e51b19cbb94f0c4258594",
+  "daemon_version": "29.9.2",
+  "preloaded_images": {
+    "alpine:3.20": "sha256:d9e853e87e55526f6b2917df91a2115c36dd7c696a35be12163d44e6e2a4b6bc",
+    "flyway/flyway:10.20.1": "sha256:88dfed741ab3f5604140e8106ad837579e0ff2efe53bf60a78b79ba6a851a658",
+    "flyway/flyway:11.20.3-alpine": "sha256:07f65a04ac518f3bf1c00a52dab46aa9649d931510860c6ac5363d6fb75e4c1b",
+    "golang:1.23-alpine": "sha256:383395b794dffa5b53012a212365d40c8e37109a626ca30d6151c8348d380b5f",
+    "golang:1.26.9": "sha256:37cfcca63222ec499bec5e8ad7aad52dbf7529db36d5812b8eae2f0621aa92d6",
+    "grafana/grafana:11.6.0": "sha256:62d2b9d20a19714ebfe48d1bb405086081bc602aa053e28cf6d73c7537640dfb",
+    "mongo:7.0": "sha256:8bb4442761a63a8dda452744082cdac9644b429807eb977b42324a63cef59ca4",
+    "otel/opentelemetry-collector-contrib:0.123.0": "sha256:e39311df1f3d941923c00da79ac7ba6269124a870ee87e3c3ad24d60f8aee4d2",
+    "postgres:16.15-alpine3.23": "sha256:2a96bfbbaa8ba661510e9076431ee49d551c118a586099cb733b1214c4e4ff00",
+    "prom/prometheus:v3.2.1": "sha256:6927e0919a144aa7616fd0137d4816816d42f6b816de3af269ab065250859a62"
+  },
+  "runner_exit_code": 0,
+  "inner_run_id": "run-05ba884cf06745e5aa95b20d03cf6255",
+  "export": {
+    "status": "PASSED",
+    "files": [
+      "composition-model-result.json",
+      "customers-browser-result.json",
+      "full-root-result.json",
+      "manifest.json",
+      "report.md",
+      "sales-registration-browser-result.json"
+    ]
+  }
+}

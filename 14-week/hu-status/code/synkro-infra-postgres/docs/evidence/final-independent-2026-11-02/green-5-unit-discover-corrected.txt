@@ -1,0 +1,96 @@
+...................s......................................................s..................................................................Operation completed; volumes preserved
+Operation completed; volumes preserved
+Operation completed; volumes preserved
+synkro-fixture 3b8b00931244796b23f494537eee7f15b72efb56 (fixture)
+synkro-fixture e53243ceebad008feb4d311905e2e15395080839 (fixture)
+synkro-fixture c4a6234beb048a8f1b6436e6993bec06bbd260c9 (fixture)
+synkro-fixture c4a6234beb048a8f1b6436e6993bec06bbd260c9 (fixture)
+synkro-fixture a87ef8940d292be50e81edc32e7ef890493b76cb (fixture)
+synkro-fixture 7baa1544953229cb5b33024e18f29b82edfbe731 (fixture)
+Development identity files created; private key is mounted only by Auth
+RUN mongo-sales
+FAILED mongo-sales
+.RUN mongo-sales
+FAILED mongo-sales
+.RUN mongo-sales
+PASSED mongo-sales
+RUN other-suite
+FAILED other-suite
+.RUN mongo-sales
+FAILED mongo-sales
+.RUN mongo-sales
+FAILED mongo-sales
+.RUN mongo-sales
+FAILED mongo-sales
+.RUN mongo-sales
+FAILED mongo-sales
+..s.........ERROR: backup failed
+.ERROR: backup failed
+...ERROR: Development identity is available only in dev
+ERROR: Development identity is available only in dev
+......usage: python.exe -m unittest [-h]
+                              [--mode {full,postgres,postgres-migrations,mongo-migrations,observability}]
+                              [--domain {auth,products,customers,workflow,sales}]
+                              [--destination DESTINATION] [--backup BACKUP]
+                              [--engine {postgres,mongo}]
+                              [--target-env-file TARGET_ENV_FILE]
+                              [--manifest MANIFEST]
+                              {up,status,down,bootstrap,migrate,privileges,backup,restore,dev-identity}
+                              {dev,qa,main}
+python.exe -m unittest: error: unrecognized arguments: --volumes
+usage: python.exe -m unittest [-h]
+                              [--mode {full,postgres,postgres-migrations,mongo-migrations,observability}]
+                              [--domain {auth,products,customers,workflow,sales}]
+                              [--destination DESTINATION] [--backup BACKUP]
+                              [--engine {postgres,mongo}]
+                              [--target-env-file TARGET_ENV_FILE]
+                              [--manifest MANIFEST]
+                              {up,status,down,bootstrap,migrate,privileges,backup,restore,dev-identity}
+                              {dev,qa,main}
+python.exe -m unittest: error: unrecognized arguments: --volumes
+usage: python.exe -m unittest [-h]
+                              [--mode {full,postgres,postgres-migrations,mongo-migrations,observability}]
+                              [--domain {auth,products,customers,workflow,sales}]
+                              [--destination DESTINATION] [--backup BACKUP]
+                              [--engine {postgres,mongo}]
+                              [--target-env-file TARGET_ENV_FILE]
+                              [--manifest MANIFEST]
+                              {up,status,down,bootstrap,migrate,privileges,backup,restore,dev-identity}
+                              {dev,qa,main}
+python.exe -m unittest: error: unrecognized arguments: --volumes
+......Operation completed; volumes preserved
+Sales documents restored through the owner procedure; target users, schema, grants and fresh history retained
+RUN portal-delivery
+FAILED portal-delivery
+.RUN portal-delivery
+FAILED portal-delivery
+.RUN portal-delivery
+PASSED portal-delivery
+RUN other-suite
+FAILED other-suite
+RUN mongo-sales
+FAILED mongo-sales
+.RUN portal-delivery
+FAILED portal-delivery
+.RUN portal-delivery
+FAILED portal-delivery
+.RUN portal-delivery
+FAILED portal-delivery
+.RUN portal-delivery
+FAILED portal-delivery
+..................................BLOCKED sales-registration-browser
+...BLOCKED sales-registration-browser
+.....................................RUN failure
+FAILED failure
+.BLOCKED missing
+RUN delivered
+PASSED delivered
+............RUN bounded
+FAILED bounded
+..........RUN fixture
+FAILED fixture
+.............................
+----------------------------------------------------------------------
+Ran 307 tests in 78.054s
+
+OK (skipped=3)

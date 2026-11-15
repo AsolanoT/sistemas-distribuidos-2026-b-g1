@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "root": "1860d22ba026a1ccb67cf5dfa02bfcbc5db5b593",
+  "tree": "88fe440076d38b8191dfdb2e301e9a221bb6ca12",
+  "lock_sha256": "241eae7136c23f96c336959c39ffba184f16351bb768e873cc6beccaf5a56c28",
+  "passed_suites": 21,
+  "outer_run": "run-6e4c20261f2c4dbf9e8961b8f51b88c0",
+  "inner_run": "run-05ba884cf06745e5aa95b20d03cf6255",
+  "checks": {
+    "root_identity": true,
+    "lock_identity": true,
+    "owner_pins": true,
+    "full_scope": true,
+    "all_21_suites": true,
+    "verifier_full_acceptance": true,
+    "outer_and_inner_exit_zero": true,
+    "export_passed": true,
+    "cleanup_passed": true,
+    "worker_5_of_5": true,
+    "sales_7_of_7": true,
+    "customers_passed": true,
+    "host_preserved": true,
+    "worktree_matches_tested_sources": true
+  }
+}

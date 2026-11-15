@@ -1,0 +1,46 @@
+{
+  "label": "codex-final-doc",
+  "baseline_main": "603f21610ad88159abe6a0dc4ddb0c91db4f03a2",
+  "disposable_revision": "1860d22ba026a1ccb67cf5dfa02bfcbc5db5b593",
+  "tree": "88fe440076d38b8191dfdb2e301e9a221bb6ca12",
+  "lock_sha256": "241eae7136c23f96c336959c39ffba184f16351bb768e873cc6beccaf5a56c28",
+  "lock_matches_baseline": true,
+  "patch_sha256": "d4ffc4456318425ae8ae1a6fa10a8fe4fc70005c0310c5ddd0c1efa93ff8a4b9",
+  "changed_files": [
+    "docs/owner-module-recovery.md",
+    "scripts/verify_local.py",
+    "tests/customers_browser.py",
+    "tests/fixtures/portal_delivery_phase.py",
+    "tests/portal_delivery.py",
+    "tests/test_customers_browser_snapshot.py",
+    "tests/test_portal_delivery_phase.py"
+  ],
+  "file_sha256": {
+    "docs/owner-module-recovery.md": "2b3c4283f32e70621e3f88211419804eea8b16de9417316d8a989dfd3603de5c",
+    "scripts/verify_local.py": "0528869ee9ca42ddd734186c133b1b184a7c461b8cd214cbcbf549bd7e1cfc03",
+    "tests/customers_browser.py": "81b039c9e11ee1a77e3066d6d8af987638eb902dd2ae79877584bd5f5f73e0a9",
+    "tests/fixtures/portal_delivery_phase.py": "801a5516694ecc95e675d8edf937d8a5472937f824d7977e86ac33f33d501fa4",
+    "tests/portal_delivery.py": "5ea2dbe28bdb6af48dea0099d36ec5d4b07bb928e3a5431d9bbab311d2cf99d2",
+    "tests/test_customers_browser_snapshot.py": "1d8f95300d2d34d84967a45bb9b14669d70eb1855bad4db7147f8fdfda57e2a4",
+    "tests/test_portal_delivery_phase.py": "659255adf09bf4211c15f64a09ac7371d65684ad2e9fed5d62867e63c120e40f"
+  },
+  "owner_pins": {
+    "synkro-api-gateway": "5e5c3d5bdd67ae8c20eba2eaf2241d43a67adcde",
+    "synkro-auth-api": "e3ea374fbfb428e2583b5a776295e60b0e229696",
+    "synkro-auth-db": "6c8270372adca0bee7a6e62a8f14c33a9d8977e5",
+    "synkro-auth-portal": "15f7334d33822aaace24ec25fa1a1097a43dbad0",
+    "synkro-customers-api": "28caff4f2d4c5e562416db7400061675e4b6766b",
+    "synkro-customers-db": "4c24733e812adec24658fbce9d8518eda52adda4",
+    "synkro-customers-portal": "4208839dad3ccfb8eeb4feff12352c8e4cd73695",
+    "synkro-front": "c43d024790cfc6345ddd266c04e6967a8d035702",
+    "synkro-infra-mongo": "8662cbd8a5cd238bcc80e10366491ddf97928fb2",
+    "synkro-products-api": "8c04934ae5b51417a0b88506cc59734ef7913e64",
+    "synkro-products-db": "043e485d16018fc4fb4cd60694c2a521c143ddbd",
+    "synkro-products-portal": "ab83beadb61680b3ff2737f435cf49b5066f0076",
+    "synkro-sales-api": "c355ce0742163af3563054ab6caa9985ae7599db",
+    "synkro-sales-db": "344d917264bbb5ad17c40d2e3a33f217a7a94866",
+    "synkro-sales-portal": "179dcf5a3bdd2b5fa09d4602cacf61c3a41e761e",
+    "synkro-worker": "9e56383d328866f962abddee8fae45322aff5aa8",
+    "synkro-workflow": "09a193866f05f3714a0bd1ad6d7559a9f00b3611"
+  }
+}

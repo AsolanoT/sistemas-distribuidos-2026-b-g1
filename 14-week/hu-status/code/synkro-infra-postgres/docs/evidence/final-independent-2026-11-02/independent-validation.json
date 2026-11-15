@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "candidate_root": "1860d22ba026a1ccb67cf5dfa02bfcbc5db5b593",
+  "candidate_tree_reported": "88fe440076d38b8191dfdb2e301e9a221bb6ca12",
+  "lock_sha256": "241eae7136c23f96c336959c39ffba184f16351bb768e873cc6beccaf5a56c28",
+  "outer_run": "run-6b9245c272084dfe8b925bed1dece1b1",
+  "inner_run": "run-7c54ae68f4b0425189fc6942ca9217f1",
+  "checks": {
+    "root": true,
+    "public_result_roots": true,
+    "lock": true,
+    "pins": true,
+    "dependency_status": true,
+    "scope_full": true,
+    "suites21": true,
+    "inner_exit0": true,
+    "accepted": true,
+    "export": true,
+    "cleanup": true,
+    "worker5": true,
+    "sales7": true,
+    "customers": true,
+    "outer_run": true,
+    "inner_run": true,
+    "product_privacy_scan": true
+  },
+  "files_sha256": {
+    "composition-model-result.json": "c0e927ab0f81da2001a3e80b75c655cf58eb86b72e1a4557326d2b3f30a3ae9d",
+    "customers-browser-result.json": "0f151fb7700838e725c02115919b025c2a1c1af821ace43ffab8b1a40376ab3d",
+    "full-root-result.json": "a3774de8e484369c4fde8356d40b62fddb84f71092ce8b8932d512fb00f737ae",
+    "isolated-run.json": "c7d96a290b4f8e346bb5ef0437c349fde0e66d7446abfdca41b6fc560805b40e",
+    "manifest.json": "4ba74a681e6c225d7e8a46348c25383dfa0ddce0bf000735dd1338d1bc579e41",
+    "report.md": "5161b1d9b865a70cfdadf549d194fd37ea15d4b9cdec85877b6da687f3c06db7",
+    "sales-registration-browser-result.json": "3f34036b396982b96bcc947d2d6a7aa2d36ba00586be43d213277e67af2093f2"
+  },
+  "archive_sha256": "0ad3e4b79fe3f65f8ed1a8e607dd13293a0a0f130c4104649985e9a5685a4884",
+  "archive_crc_verified_on_receipt": true,
+  "host_audit_basis": "Jordan report and user-relayed confirmation; baseline inventories not included in this received archive",
+  "outer_exit_basis": "Jordan report and user-relayed confirmation; isolated-run.json has inner runner exit, not the outer process exit"
+}

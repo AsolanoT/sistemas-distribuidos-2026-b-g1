@@ -1,0 +1,72 @@
+test_a_failed_discard_after_a_clean_run_is_reported_at_the_cleanup_stage (tests.test_customers_browser_snapshot.RunOwnerTest.test_a_failed_discard_after_a_clean_run_is_reported_at_the_cleanup_stage) ... ok
+test_a_failed_discard_never_hides_the_earlier_failure_and_is_noted (tests.test_customers_browser_snapshot.RunOwnerTest.test_a_failed_discard_never_hides_the_earlier_failure_and_is_noted) ... ok
+test_a_failed_restore_after_a_clean_run_is_reported_and_the_private_directory_still_goes (tests.test_customers_browser_snapshot.RunOwnerTest.test_a_failed_restore_after_a_clean_run_is_reported_and_the_private_directory_still_goes) ... ok
+test_a_failed_restore_and_a_failed_discard_together_keep_the_original_and_note_both (tests.test_customers_browser_snapshot.RunOwnerTest.test_a_failed_restore_and_a_failed_discard_together_keep_the_original_and_note_both) ... ok
+test_a_failed_restore_never_hides_the_earlier_failure_and_the_private_directory_still_goes (tests.test_customers_browser_snapshot.RunOwnerTest.test_a_failed_restore_never_hides_the_earlier_failure_and_the_private_directory_still_goes) ... ok
+test_a_failing_run_retires_its_capture_and_the_next_snapshot_check_passes (tests.test_customers_browser_snapshot.RunOwnerTest.test_a_failing_run_retires_its_capture_and_the_next_snapshot_check_passes) ... ok
+test_a_node_exit_without_a_result_file_is_reported_as_not_produced (tests.test_customers_browser_snapshot.RunOwnerTest.test_a_node_exit_without_a_result_file_is_reported_as_not_produced) ... ok
+test_a_node_timeout_with_residue_and_invalid_json_keeps_the_timeout_and_restores (tests.test_customers_browser_snapshot.RunOwnerTest.test_a_node_timeout_with_residue_and_invalid_json_keeps_the_timeout_and_restores) ... ok
+test_a_passing_run_returns_its_result_and_leaves_a_clean_snapshot (tests.test_customers_browser_snapshot.RunOwnerTest.test_a_passing_run_returns_its_result_and_leaves_a_clean_snapshot) ... ok
+test_a_read_failure_followed_by_a_discard_failure_keeps_the_first_error_and_stage (tests.test_customers_browser_snapshot.RunOwnerTest.test_a_read_failure_followed_by_a_discard_failure_keeps_the_first_error_and_stage) ... ERROR
+test_a_read_or_restore_failure_after_a_clean_run_is_the_error_at_the_result_read_stage (tests.test_customers_browser_snapshot.RunOwnerTest.test_a_read_or_restore_failure_after_a_clean_run_is_the_error_at_the_result_read_stage) ... FAIL
+test_npm_failure_is_the_error_reported_and_everything_is_restored (tests.test_customers_browser_snapshot.RunOwnerTest.test_npm_failure_is_the_error_reported_and_everything_is_restored) ... ok
+test_stages_of_a_clean_run_end_with_result_read_then_cleanup (tests.test_customers_browser_snapshot.RunOwnerTest.test_stages_of_a_clean_run_end_with_result_read_then_cleanup) ... ok
+test_the_failed_stage_is_kept_for_an_npm_failure_and_for_a_node_failure (tests.test_customers_browser_snapshot.RunOwnerTest.test_the_failed_stage_is_kept_for_an_npm_failure_and_for_a_node_failure) ... ok
+
+======================================================================
+ERROR: test_a_read_failure_followed_by_a_discard_failure_keeps_the_first_error_and_stage (tests.test_customers_browser_snapshot.RunOwnerTest.test_a_read_failure_followed_by_a_discard_failure_keeps_the_first_error_and_stage)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\customers_browser.py", line 78, in run_owner
+    evidence = read_owner_result(customers, baseline)
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_customers_browser_snapshot.py", line 348, in failing
+    raise error
+verify_local.Blocked: git unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_customers_browser_snapshot.py", line 433, in test_a_read_failure_followed_by_a_discard_failure_keeps_the_first_error_and_stage
+    self.with_failing('read_owner_result', first, body)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_customers_browser_snapshot.py", line 351, in with_failing
+    return body()
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_customers_browser_snapshot.py", line 432, in body
+    self.with_failing('discard_private_directory', OSError('cannot remove'), inner)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_customers_browser_snapshot.py", line 351, in with_failing
+    return body()
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_customers_browser_snapshot.py", line 429, in inner
+    browser.run_owner(portal, self.SOURCE, mark=stages.append, note=notes.append,
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                      runner=self.runner(portal))
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\customers_browser.py", line 87, in run_owner
+    discard_private_directory(customers)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_customers_browser_snapshot.py", line 348, in failing
+    raise error
+OSError: cannot remove
+
+======================================================================
+FAIL: test_a_read_or_restore_failure_after_a_clean_run_is_the_error_at_the_result_read_stage (tests.test_customers_browser_snapshot.RunOwnerTest.test_a_read_or_restore_failure_after_a_clean_run_is_the_error_at_the_result_read_stage)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_customers_browser_snapshot.py", line 416, in test_a_read_or_restore_failure_after_a_clean_run_is_the_error_at_the_result_read_stage
+    self.assertEqual(stages, ['npm-ci', 'browser-run', 'result-read'])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: ['npm-ci', 'browser-run', 'result-read', 'cleanup'] != ['npm-ci', 'browser-run', 'result-read']
+
+First list contains 1 additional elements.
+First extra element 3:
+'cleanup'
+
+- ['npm-ci', 'browser-run', 'result-read', 'cleanup']
+?                                        -----------
+
++ ['npm-ci', 'browser-run', 'result-read']
+
+----------------------------------------------------------------------
+Ran 14 tests in 7.906s
+
+FAILED (failures=1, errors=1)

@@ -1,0 +1,20 @@
+Commands actually run for the final-candidate independent reproduction (PowerShell; no secrets)
+
+Setup
+- Expand-Archive of hu-inf-02-final-local-acceptance.zip into a new private folder (isolated from scripts, per environment rule for untrusted downloads); sha256sum of the zip and of final-candidate.bundle (matched declared hash)
+- New private folder with icacls (current user, SYSTEM, Administrators); baseline of the 18 original repos (rev-parse, status --porcelain) and Docker (ps -a, volume ls, network ls, images)
+- For each of the 18 repos: git clone --no-local --no-hardlinks --no-checkout -- <original> <private>; remote removed/re-added as "github" (origin URL copied read-only)
+- git -C <private infra> bundle verify final-candidate.bundle; git cat-file -e 603f2161...^{commit} (absent) -> git fetch github 603f2161...; git fetch <bundle-path> HEAD; git checkout --detach 1860d22b...
+- python -I check-identity.py (HEAD, tree, clean status, SHA-256 of `git show 1860d22b:dependencies.lock.json`, 17 owner pins compared to prepared.json: 0 mismatches)
+- For each of the 17 locked revisions: git cat-file -e; git fetch --no-tags github <sha> into the private copy when missing; git fetch github refs/tags/<tag>:refs/tags/<tag> for the 14 declared tags (private copies only)
+- python -m venv; venv python -m pip install -r requirements-test.txt (cryptography==46.0.3, PyYAML==6.0.3)
+- venv python -I check-owner-tags.py <clone> <private workspace> <root> (product verify_lock_tags.verify; 0 defects)
+- docker volume inspect / docker volume ls --filter (cache label check); docker ps --filter name=synkro-isolated- (0 running; no concurrent execution)
+- Keep-awake request through the Claude app (no system setting changed)
+
+Run
+- venv python -X utf8 tests/isolated/run.py --source-workspace <private sources workspace> --root-revision 1860d22ba026a1ccb67cf5dfa02bfcbc5db5b593 --scope full --cache-volume synkro-isolated-cache-jordan-inf-02   (exit 0; 21/21)
+
+Evaluation / audit (read-only)
+- Read the 6 allowed public files (manifest.json, report.md, full-root-result.json, composition-model-result.json, customers-browser-result.json, sales-registration-browser-result.json); credential-like scan (0 hits) before copying to public-evidence
+- Repeated the baseline (baseline-after) and compared; label residue queries for outer and inner run ids; cache volume presence check

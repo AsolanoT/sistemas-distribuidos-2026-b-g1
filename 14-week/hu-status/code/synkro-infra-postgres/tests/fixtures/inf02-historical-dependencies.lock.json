@@ -1,0 +1,138 @@
+{
+  "format": 1,
+  "purpose": "Candidate composition for promotion review: delivered tags where compatible, explicit reviewed candidates otherwise; not an approved final bill of materials",
+  "documentationRevision": "278b084ca1af7ceb7396da203e17b3bc35f32415",
+  "baseline": "docs/evidence/composition-2026-10-22/baseline-dependencies.lock.json",
+  "repositories": [
+    {
+      "name": "synkro-infra-mongo",
+      "revision": "8662cbd8a5cd238bcc80e10366491ddf97928fb2",
+      "selection": "delivered-tag",
+      "tag": "v2.0.1",
+      "tagObject": "3683a9ae650b5e6a89a471a34e69343b2ca875cc",
+      "status": "PR #13 develop a9af7f2, PR #14 QA f772bf4, PR #15 main 16d25c5 merged as 8662cbd; published v2.0.1 requires the Sales DB v2.0.0 release commit; HU-INF-05 #263 closed with evidence and handoff in synkro-docs#239 comment 6551846701"
+    },
+    {
+      "name": "synkro-auth-db",
+      "revision": "6c8270372adca0bee7a6e62a8f14c33a9d8977e5",
+      "selection": "delivered-tag",
+      "tag": "v2.0.0",
+      "tagObject": "99c3e8c6f730b80b377cf99f5c5f5d64f7b7596e",
+      "status": "main release PR #25; differs from baseline 5e481db in README only"
+    },
+    {
+      "name": "synkro-products-db",
+      "revision": "043e485d16018fc4fb4cd60694c2a521c143ddbd",
+      "selection": "delivered-tag",
+      "tag": "v2.0.0",
+      "tagObject": "d480c88e41659396670bfd7e1a593c3f7e4ab611",
+      "status": "main release PR #22; tree equals baseline/develop 0beae79"
+    },
+    {
+      "name": "synkro-customers-db",
+      "revision": "4c24733e812adec24658fbce9d8518eda52adda4",
+      "selection": "delivered-tag",
+      "tag": "v2.0.0",
+      "tagObject": "8116db4d9d8368e8a7776d0c7532d52be59bdd90",
+      "status": "main release PR #8; tree equals baseline/develop a23ba04"
+    },
+    {
+      "name": "synkro-sales-db",
+      "revision": "344d917264bbb5ad17c40d2e3a33f217a7a94866",
+      "selection": "delivered-tag",
+      "tag": "v2.0.0",
+      "tagObject": "5bbad891ba71e55ce37607f998c47da6c97e658e",
+      "status": "v2.0.0 release commit, the exact revision Mongo v2.0.1 and Sales API v2.0.0 both require"
+    },
+    {
+      "name": "synkro-auth-api",
+      "revision": "e3ea374fbfb428e2583b5a776295e60b0e229696",
+      "selection": "delivered-tag",
+      "tag": "v2.0.0",
+      "tagObject": "5e031387310539c9ee15450f54d1e2c728afd871",
+      "status": "main release PR #37; adds refresh rotation and database health over baseline 04ae6ab"
+    },
+    {
+      "name": "synkro-customers-api",
+      "revision": "28caff4f2d4c5e562416db7400061675e4b6766b",
+      "selection": "delivered-tag",
+      "tag": "v2.0.0",
+      "tagObject": "f606594c44b56ff18968e09e0377e517b8b24f86",
+      "status": "main release PR #14; tree equals baseline/develop 58a0ef9"
+    },
+    {
+      "name": "synkro-products-api",
+      "revision": "8c04934ae5b51417a0b88506cc59734ef7913e64",
+      "selection": "delivered-tag",
+      "tag": "v2.0.0",
+      "tagObject": "8225a6b1049271be31a1c85a0cc18888d0d665ac",
+      "status": "main release PR #19; RS256 signature/exp verification and Go update; requires JWT_PUBLIC_KEY"
+    },
+    {
+      "name": "synkro-sales-api",
+      "revision": "c355ce0742163af3563054ab6caa9985ae7599db",
+      "selection": "candidate",
+      "status": "HU-INF-02 recovery candidate: verified module prefetch before Mongo integration; develop commit 86bd5f8, QA child 2869b8b, release child c355ce0 via cherry-pick -x; human review and main merge pending, no new release tag; preserves v2.0.0 deployment with compose.sales-api.override.yml"
+    },
+    {
+      "name": "synkro-workflow",
+      "revision": "09a193866f05f3714a0bd1ad6d7559a9f00b3611",
+      "selection": "delivered-tag",
+      "tag": "v2.0.0",
+      "tagObject": "757b64c36be9eef8a180b57467fbb7e282d4f3b1",
+      "status": "main release PR #13; differs from baseline 45aa244 in README only"
+    },
+    {
+      "name": "synkro-worker",
+      "revision": "9e56383d328866f962abddee8fae45322aff5aa8",
+      "selection": "candidate",
+      "status": "CANDIDATE reviewed develop delivery of PR #17 (ADR-018 low-stock job and total work budget); QA/main/tag promotion pending; no release tag published"
+    },
+    {
+      "name": "synkro-api-gateway",
+      "revision": "5e5c3d5bdd67ae8c20eba2eaf2241d43a67adcde",
+      "selection": "delivered-tag",
+      "tag": "v2.0.0",
+      "tagObject": "4718c3526aede5e9bae82d5f022044a6c4275c42",
+      "status": "main release PR #10; tree equals baseline/develop 24a4ab1"
+    },
+    {
+      "name": "synkro-front",
+      "revision": "c43d024790cfc6345ddd266c04e6967a8d035702",
+      "selection": "delivered-tag",
+      "tag": "v2.0.0",
+      "tagObject": "eee0c207d6a994756f6ce33d3f9d16b05197e336",
+      "status": "main release PR #36; user(), sessionId(), subscribe() and bounded remote outages"
+    },
+    {
+      "name": "synkro-auth-portal",
+      "revision": "15f7334d33822aaace24ec25fa1a1097a43dbad0",
+      "selection": "delivered-tag",
+      "tag": "v2.0.0",
+      "tagObject": "9eae08ab88aeca7907f54502bff987bcacc71387",
+      "status": "main release PR #7; tree equals baseline/develop 02e71fc"
+    },
+    {
+      "name": "synkro-customers-portal",
+      "revision": "4208839dad3ccfb8eeb4feff12352c8e4cd73695",
+      "selection": "delivered-tag",
+      "tag": "v2.0.0",
+      "tagObject": "02b079fccd1d9ad7388c572da54a281ceaf8d78f",
+      "status": "main release PR #7; tree equals baseline/develop 1f322bb"
+    },
+    {
+      "name": "synkro-products-portal",
+      "revision": "ab83beadb61680b3ff2737f435cf49b5066f0076",
+      "selection": "candidate",
+      "status": "CANDIDATE reviewed QA delivery; main/tag promotion not performed. QA merge of PR #25 (develop PR #24, approved on b7d4737); main and v2.0.0 stay at b407475 without the correction (publishes 5175, no /remotes/products/ base)"
+    },
+    {
+      "name": "synkro-sales-portal",
+      "revision": "179dcf5a3bdd2b5fa09d4602cacf61c3a41e761e",
+      "selection": "delivered-tag",
+      "tag": "v2.0.0",
+      "tagObject": "3efec7412eae027c3092d1a95c62686b5281b997",
+      "status": "main release PR #43 (HU-VEN-12); differs from executed candidate 801d476 only in README.md and two docs/ files"
+    }
+  ]
+}

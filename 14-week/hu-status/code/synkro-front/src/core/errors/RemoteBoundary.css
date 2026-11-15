@@ -1,0 +1,44 @@
+/*
+ * The notice shown in place of a portal that failed to load. It is text, so the
+ * meaning does not rest on colour alone. The colour is the error tone for text
+ * on the card, which measures 4.5:1 or more in both themes.
+ */
+
+.portal-notice {
+  margin: var(--space-4) 0;
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-md);
+  background: var(--color-bg-card);
+  box-shadow: var(--shadow-sm);
+  color: var(--color-error-700);
+  font-weight: var(--font-weight-semibold);
+}
+
+/* Shown while a portal's code is loading, in the place the portal will take. */
+.portal-loading {
+  margin: var(--space-4) 0;
+  color: var(--color-text-secondary);
+}
+
+/* The buttons of a notice: a wrapping row, so a narrow screen stacks them. */
+.portal-notice__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-top: var(--space-3);
+}
+
+/* The panel that replaces the login form: the width of the login card, centred. */
+.portal-notice--access {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 28rem;
+  margin-inline: auto;
+  margin-block: var(--space-12);
+  padding: var(--space-6);
+}
+
+/* The message opens the panel: the panel's padding is its only top space. */
+.portal-notice--access > p:first-child {
+  margin-top: 0;
+}

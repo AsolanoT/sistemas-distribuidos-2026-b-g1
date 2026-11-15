@@ -1,0 +1,166 @@
+test_owner_files_inside_an_existing_private_directory_are_never_removed (tests.test_customers_browser_snapshot.CustomersBrowserSnapshotTest.test_owner_files_inside_an_existing_private_directory_are_never_removed) ... ok
+test_owner_harness_waits_for_the_real_server_and_database (tests.test_customers_browser_snapshot.CustomersBrowserSnapshotTest.test_owner_harness_waits_for_the_real_server_and_database) ... ok
+test_owner_result_is_read_then_the_tracked_file_is_restored (tests.test_customers_browser_snapshot.CustomersBrowserSnapshotTest.test_owner_result_is_read_then_the_tracked_file_is_restored) ... ok
+test_private_acceptance_directory_is_removed_so_the_next_suite_sees_a_clean_snapshot (tests.test_customers_browser_snapshot.CustomersBrowserSnapshotTest.test_private_acceptance_directory_is_removed_so_the_next_suite_sees_a_clean_snapshot) ... ok
+test_screenshots_the_owner_tracks_are_restored_with_its_result (tests.test_customers_browser_snapshot.CustomersBrowserSnapshotTest.test_screenshots_the_owner_tracks_are_restored_with_its_result) ... ok
+test_a_capture_that_existed_before_the_attempt_is_preserved (tests.test_customers_browser_snapshot.NewCaptureRetirementTest.test_a_capture_that_existed_before_the_attempt_is_preserved) ... ok
+test_a_directory_in_place_of_the_capture_is_preserved (tests.test_customers_browser_snapshot.NewCaptureRetirementTest.test_a_directory_in_place_of_the_capture_is_preserved) ... ok
+test_a_link_in_place_of_the_capture_is_preserved (tests.test_customers_browser_snapshot.NewCaptureRetirementTest.test_a_link_in_place_of_the_capture_is_preserved) ... skipped 'symbolic links are not available to this account'
+test_a_link_is_never_removed_even_where_real_links_are_unavailable (tests.test_customers_browser_snapshot.NewCaptureRetirementTest.test_a_link_is_never_removed_even_where_real_links_are_unavailable) ... ok
+test_a_new_untracked_failure_capture_is_retired_and_the_next_verify_snapshot_is_clean (tests.test_customers_browser_snapshot.NewCaptureRetirementTest.test_a_new_untracked_failure_capture_is_retired_and_the_next_verify_snapshot_is_clean) ... ok
+test_a_tracked_failure_capture_is_restored_not_removed (tests.test_customers_browser_snapshot.NewCaptureRetirementTest.test_a_tracked_failure_capture_is_restored_not_removed) ... ok
+test_an_ignored_failure_capture_is_not_touched (tests.test_customers_browser_snapshot.NewCaptureRetirementTest.test_an_ignored_failure_capture_is_not_touched) ... ok
+test_ignored_raw_diagnostics_and_tracked_files_are_preserved (tests.test_customers_browser_snapshot.NewCaptureRetirementTest.test_ignored_raw_diagnostics_and_tracked_files_are_preserved) ... ok
+test_only_the_known_capture_is_retired_other_untracked_files_are_preserved (tests.test_customers_browser_snapshot.NewCaptureRetirementTest.test_only_the_known_capture_is_retired_other_untracked_files_are_preserved) ... ok
+test_a_deleted_result_is_not_produced_and_does_not_raise (tests.test_customers_browser_snapshot.OwnerResultProvenanceTest.test_a_deleted_result_is_not_produced_and_does_not_raise) ... ok
+test_a_result_that_is_not_an_object_is_not_produced (tests.test_customers_browser_snapshot.OwnerResultProvenanceTest.test_a_result_that_is_not_an_object_is_not_produced) ... ok
+test_an_invalid_result_is_not_produced_and_does_not_raise (tests.test_customers_browser_snapshot.OwnerResultProvenanceTest.test_an_invalid_result_is_not_produced_and_does_not_raise) ... ok
+test_an_unchanged_tracked_result_is_not_published_as_a_new_result (tests.test_customers_browser_snapshot.OwnerResultProvenanceTest.test_an_unchanged_tracked_result_is_not_published_as_a_new_result) ... ok
+test_the_capture_is_retired_even_when_the_result_is_missing_or_invalid (tests.test_customers_browser_snapshot.OwnerResultProvenanceTest.test_the_capture_is_retired_even_when_the_result_is_missing_or_invalid) ... ok
+test_a_known_failure_is_published_as_closed_values_only (tests.test_customers_browser_snapshot.PublicRecordTest.test_a_known_failure_is_published_as_closed_values_only) ... FAIL
+test_a_passing_result_carries_no_failure_block (tests.test_customers_browser_snapshot.PublicRecordTest.test_a_passing_result_carries_no_failure_block) ... ok
+test_a_result_the_attempt_did_not_produce_is_labelled_and_carries_no_old_content (tests.test_customers_browser_snapshot.PublicRecordTest.test_a_result_the_attempt_did_not_produce_is_labelled_and_carries_no_old_content) ... ok
+test_categories_are_a_closed_set (tests.test_customers_browser_snapshot.PublicRecordTest.test_categories_are_a_closed_set) ... ok
+test_no_part_of_the_owner_text_is_published_even_when_it_is_short_and_harmless_looking (tests.test_customers_browser_snapshot.PublicRecordTest.test_no_part_of_the_owner_text_is_published_even_when_it_is_short_and_harmless_looking) ... FAIL
+test_secondary_cleanup_failures_are_published_only_as_closed_names (tests.test_customers_browser_snapshot.PublicRecordTest.test_secondary_cleanup_failures_are_published_only_as_closed_names) ... ERROR
+test_targets_are_matched_against_a_fixed_list_not_copied (tests.test_customers_browser_snapshot.PublicRecordTest.test_targets_are_matched_against_a_fixed_list_not_copied) ... ERROR
+test_a_failed_discard_after_a_clean_run_is_reported_at_the_cleanup_stage (tests.test_customers_browser_snapshot.RunOwnerTest.test_a_failed_discard_after_a_clean_run_is_reported_at_the_cleanup_stage) ... ERROR
+test_a_failed_discard_never_hides_the_earlier_failure_and_is_noted (tests.test_customers_browser_snapshot.RunOwnerTest.test_a_failed_discard_never_hides_the_earlier_failure_and_is_noted) ... ERROR
+test_a_failed_restore_after_a_clean_run_is_reported_and_the_private_directory_still_goes (tests.test_customers_browser_snapshot.RunOwnerTest.test_a_failed_restore_after_a_clean_run_is_reported_and_the_private_directory_still_goes) ... ok
+test_a_failed_restore_and_a_failed_discard_together_keep_the_original_and_note_both (tests.test_customers_browser_snapshot.RunOwnerTest.test_a_failed_restore_and_a_failed_discard_together_keep_the_original_and_note_both) ... ERROR
+test_a_failed_restore_never_hides_the_earlier_failure_and_the_private_directory_still_goes (tests.test_customers_browser_snapshot.RunOwnerTest.test_a_failed_restore_never_hides_the_earlier_failure_and_the_private_directory_still_goes) ... Customers snapshot restore failed after an earlier failure; raw diagnostics suppressed
+ok
+test_a_failing_run_retires_its_capture_and_the_next_snapshot_check_passes (tests.test_customers_browser_snapshot.RunOwnerTest.test_a_failing_run_retires_its_capture_and_the_next_snapshot_check_passes) ... ok
+test_a_node_exit_without_a_result_file_is_reported_as_not_produced (tests.test_customers_browser_snapshot.RunOwnerTest.test_a_node_exit_without_a_result_file_is_reported_as_not_produced) ... ok
+test_a_node_timeout_with_residue_and_invalid_json_keeps_the_timeout_and_restores (tests.test_customers_browser_snapshot.RunOwnerTest.test_a_node_timeout_with_residue_and_invalid_json_keeps_the_timeout_and_restores) ... ok
+test_a_passing_run_returns_its_result_and_leaves_a_clean_snapshot (tests.test_customers_browser_snapshot.RunOwnerTest.test_a_passing_run_returns_its_result_and_leaves_a_clean_snapshot) ... ok
+test_npm_failure_is_the_error_reported_and_everything_is_restored (tests.test_customers_browser_snapshot.RunOwnerTest.test_npm_failure_is_the_error_reported_and_everything_is_restored) ... ok
+test_stages_of_a_clean_run_end_with_result_read_then_cleanup (tests.test_customers_browser_snapshot.RunOwnerTest.test_stages_of_a_clean_run_end_with_result_read_then_cleanup) ... FAIL
+test_the_failed_stage_is_kept_for_an_npm_failure_and_for_a_node_failure (tests.test_customers_browser_snapshot.RunOwnerTest.test_the_failed_stage_is_kept_for_an_npm_failure_and_for_a_node_failure) ... FAIL
+
+======================================================================
+ERROR: test_secondary_cleanup_failures_are_published_only_as_closed_names (tests.test_customers_browser_snapshot.PublicRecordTest.test_secondary_cleanup_failures_are_published_only_as_closed_names)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_customers_browser_snapshot.py", line 467, in test_secondary_cleanup_failures_are_published_only_as_closed_names
+    record = browser.unproduced_result('r' * 40, 'npm-ci', subprocess.CalledProcessError(1, ['npm']),
+                                       notes=['discard-failed', 'restore-failed', 'discard-failed'])
+TypeError: unproduced_result() got an unexpected keyword argument 'notes'
+
+======================================================================
+ERROR: test_targets_are_matched_against_a_fixed_list_not_copied (tests.test_customers_browser_snapshot.PublicRecordTest.test_targets_are_matched_against_a_fixed_list_not_copied)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_customers_browser_snapshot.py", line 436, in test_targets_are_matched_against_a_fixed_list_not_copied
+    self.assertEqual(browser.describe_failure(reason)['targets'], ['module-unavailable-message', 'retry-module-button'])
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+KeyError: 'targets'
+
+======================================================================
+ERROR: test_a_failed_discard_after_a_clean_run_is_reported_at_the_cleanup_stage (tests.test_customers_browser_snapshot.RunOwnerTest.test_a_failed_discard_after_a_clean_run_is_reported_at_the_cleanup_stage)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_customers_browser_snapshot.py", line 401, in test_a_failed_discard_after_a_clean_run_is_reported_at_the_cleanup_stage
+    self.with_failing('discard_private_directory', error, body)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_customers_browser_snapshot.py", line 351, in with_failing
+    return body()
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_customers_browser_snapshot.py", line 399, in body
+    browser.run_owner(portal, self.SOURCE, mark=stages.append, note=notes.append, runner=self.runner(portal))
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: run_owner() got an unexpected keyword argument 'note'
+
+======================================================================
+ERROR: test_a_failed_discard_never_hides_the_earlier_failure_and_is_noted (tests.test_customers_browser_snapshot.RunOwnerTest.test_a_failed_discard_never_hides_the_earlier_failure_and_is_noted)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_customers_browser_snapshot.py", line 366, in test_a_failed_discard_never_hides_the_earlier_failure_and_is_noted
+    self.with_failing('discard_private_directory', OSError('cannot remove ' + SENTINEL), body)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_customers_browser_snapshot.py", line 351, in with_failing
+    return body()
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_customers_browser_snapshot.py", line 363, in body
+    browser.run_owner(portal, self.SOURCE, mark=stages.append, note=notes.append,
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                      runner=self.runner(portal, npm=failure))
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: run_owner() got an unexpected keyword argument 'note'
+
+======================================================================
+ERROR: test_a_failed_restore_and_a_failed_discard_together_keep_the_original_and_note_both (tests.test_customers_browser_snapshot.RunOwnerTest.test_a_failed_restore_and_a_failed_discard_together_keep_the_original_and_note_both)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_customers_browser_snapshot.py", line 388, in test_a_failed_restore_and_a_failed_discard_together_keep_the_original_and_note_both
+    self.with_failing('read_owner_result', browser.local.Blocked('git unavailable'), body)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_customers_browser_snapshot.py", line 351, in with_failing
+    return body()
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_customers_browser_snapshot.py", line 387, in body
+    self.with_failing('discard_private_directory', OSError('x'), inner)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_customers_browser_snapshot.py", line 351, in with_failing
+    return body()
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_customers_browser_snapshot.py", line 385, in inner
+    browser.run_owner(portal, self.SOURCE, note=notes.append, runner=self.runner(portal, node=node))
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: run_owner() got an unexpected keyword argument 'note'
+
+======================================================================
+FAIL: test_a_known_failure_is_published_as_closed_values_only (tests.test_customers_browser_snapshot.PublicRecordTest.test_a_known_failure_is_published_as_closed_values_only)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_customers_browser_snapshot.py", line 416, in test_a_known_failure_is_published_as_closed_values_only
+    self.assertEqual(record['failure'], {'category': 'expectation-timeout', 'targets': ['retry-module-button']})
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: {'cat[27 chars]t', 'excerpt': ['expect(locator).toBeVisible()[68 chars]})"]} != {'cat[27 chars]t', 'targets': ['retry-module-button']}
++ {'category': 'expectation-timeout', 'targets': ['retry-module-button']}
+- {'category': 'expectation-timeout',
+-  'excerpt': ['expect(locator).toBeVisible() failed',
+-              "Locator: getByRole('button', { name: 'Reintentar módulo' })"]}
+
+======================================================================
+FAIL: test_no_part_of_the_owner_text_is_published_even_when_it_is_short_and_harmless_looking (tests.test_customers_browser_snapshot.PublicRecordTest.test_no_part_of_the_owner_text_is_published_even_when_it_is_short_and_harmless_looking)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_customers_browser_snapshot.py", line 426, in test_no_part_of_the_owner_text_is_published_even_when_it_is_short_and_harmless_looking
+    self.assertEqual(set(failure), {'category', 'targets'}, reason)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Items in the first set but not the second:
+'excerpt'
+Items in the second set but not the first:
+'targets' : clave 7319
+
+======================================================================
+FAIL: test_stages_of_a_clean_run_end_with_result_read_then_cleanup (tests.test_customers_browser_snapshot.RunOwnerTest.test_stages_of_a_clean_run_end_with_result_read_then_cleanup)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_customers_browser_snapshot.py", line 342, in test_stages_of_a_clean_run_end_with_result_read_then_cleanup
+    self.assertEqual(stages, ['npm-ci', 'browser-run', 'result-read', 'cleanup'])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: ['npm-ci', 'browser-run', 'result-read'] != ['npm-ci', 'browser-run', 'result-read', 'cleanup']
+
+Second list contains 1 additional elements.
+First extra element 3:
+'cleanup'
+
+- ['npm-ci', 'browser-run', 'result-read']
++ ['npm-ci', 'browser-run', 'result-read', 'cleanup']
+?                                        +++++++++++
+
+
+======================================================================
+FAIL: test_the_failed_stage_is_kept_for_an_npm_failure_and_for_a_node_failure (tests.test_customers_browser_snapshot.RunOwnerTest.test_the_failed_stage_is_kept_for_an_npm_failure_and_for_a_node_failure)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6aba90944db48191bf804d7733b52f76\deliverables\portal-phases-20261102\synkro-infra-postgres\tests\test_customers_browser_snapshot.py", line 333, in test_the_failed_stage_is_kept_for_an_npm_failure_and_for_a_node_failure
+    self.assertEqual(stages[-1], stage_failed)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'result-read' != 'npm-ci'
+- result-read
++ npm-ci
+
+
+----------------------------------------------------------------------
+Ran 38 tests in 18.761s
+
+FAILED (failures=4, errors=5, skipped=1)

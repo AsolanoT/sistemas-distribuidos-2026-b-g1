@@ -1,0 +1,19 @@
+{
+  "files": 1,
+  "observations": [
+    {
+      "categories": [
+        "dns-name",
+        "image-metadata",
+        "command-nonzero",
+        "auth-cleanup-passed"
+      ],
+      "failed_public_images": [],
+      "dns_failure_domains": [
+        "auth.docker.io"
+      ],
+      "test_counts": [],
+      "frames": []
+    }
+  ]
+}
