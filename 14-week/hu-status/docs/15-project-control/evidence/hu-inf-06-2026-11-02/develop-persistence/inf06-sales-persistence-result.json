@@ -1,0 +1,62 @@
+{
+  "cleanup": "PASSED",
+  "dependencies": {
+    "synkro-api-gateway": "24a4ab157bb000e152e5e4567f16deb3ebadcf05",
+    "synkro-auth-api": "38ed0312b0bfb32eef4bb0f4b393b9acd343004d",
+    "synkro-auth-db": "8a8deb658f0336cc4ad2aaaa7654d7bfd5012a6b",
+    "synkro-auth-portal": "02e71fcab39a98aa14a082c68957e750c35347c0",
+    "synkro-customers-api": "58a0ef9f6fc05b788b2e65002468cd9c14783540",
+    "synkro-customers-db": "a23ba04f94ff0f150c5bafd9801cc0c6d9e98bd7",
+    "synkro-customers-portal": "1f322bbf19764c074dbb3950f118742a71a669d2",
+    "synkro-front": "70a1b87b380e2ab5a9896fd5a9c13e8096b918c8",
+    "synkro-infra-mongo": "e076686f68fb27a295cf0809ae63bb4facae0287",
+    "synkro-products-api": "af06bb056fedb7b9f83d518436c3370a0f1373d1",
+    "synkro-products-db": "0beae79920d9af83865bdebaf6b316a2b2a57592",
+    "synkro-products-portal": "a82f84b1a824ec7093cec7a59829f2eac4d4187c",
+    "synkro-sales-api": "61b2ea238fac6638a098e229786dc69ad08a24b2",
+    "synkro-sales-db": "344d917264bbb5ad17c40d2e3a33f217a7a94866",
+    "synkro-sales-portal": "d691eec160ba50ed417e5acbbe5d02496f2dea8d",
+    "synkro-worker": "9e56383d328866f962abddee8fae45322aff5aa8",
+    "synkro-workflow": "2aa2f25f4411f0c2bbdbf7cbfb57701fcee7c7d7"
+  },
+  "format": 1,
+  "lock_sha256": "5307cac9e9248da2b1d5c28b0543e3d56f83f7947208060f74de0e661b215940",
+  "method": "Real API via Gateway/Workflow of the owned fixture; registration only through POST /api/v1/sagas/register-sale, never a direct Sales POST or SQL",
+  "result": {
+    "checks": [
+      "fixture-identities-created-through-public-register-and-login",
+      "fixture-created-through-public-apis",
+      "registered-through-the-public-saga-endpoint",
+      "sale-persisted-with-frozen-total-and-single-stock-deduction",
+      "frozen-total-unaffected-by-later-public-price-change",
+      "sale-history-and-detail-survive-owned-sales-api-restart",
+      "authorization-matrix-admin-owner-other-inventory-401-404",
+      "idempotent-replay-no-duplicate-sale-or-stock"
+    ],
+    "method": "Real API via Gateway/Workflow of the owned fixture; registration only through POST /api/v1/sagas/register-sale",
+    "sale_total_cents": 8642,
+    "sales_api_restart": {
+      "after": {
+        "container": "a4b1a8363ded",
+        "image": "synkro-infra-test-c1bfb467644946cdabe6a913b2e8fc93-source-synkro-sales-api",
+        "image_id": "sha256:16e3913eff2c58f7416e842ca7d82b74ef55cadfbd90a45720d53f1c3593e71e",
+        "paused": false,
+        "service": "synkro-sales-api",
+        "started_at": "2026-11-03T02:38:20.829568624Z"
+      },
+      "before": {
+        "container": "a4b1a8363ded",
+        "image": "synkro-infra-test-c1bfb467644946cdabe6a913b2e8fc93-source-synkro-sales-api",
+        "image_id": "sha256:16e3913eff2c58f7416e842ca7d82b74ef55cadfbd90a45720d53f1c3593e71e",
+        "paused": false,
+        "service": "synkro-sales-api",
+        "started_at": "2026-11-03T02:38:00.068984828Z"
+      }
+    },
+    "status": "PASSED",
+    "stock_deductions_observed": 1
+  },
+  "root_sha": "5dd8098adb3684ebf35a543ba5c63ff42d48083b",
+  "status": "PASSED",
+  "suite": "inf06-sales-persistence"
+}

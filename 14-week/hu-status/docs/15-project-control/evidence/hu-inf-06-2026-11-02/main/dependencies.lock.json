@@ -1,0 +1,142 @@
+{
+  "format": 1,
+  "purpose": "HU-INF-06 frozen current main owner selection; derived root also includes the documented historical-lock test correction; not a new release",
+  "documentationRevision": "e975c3f5b2f59eb6d2163f1ad1e0956311ce0c91",
+  "baseline": "docs/evidence/composition-2026-10-22/baseline-dependencies.lock.json",
+  "repositories": [
+    {
+      "name": "synkro-infra-mongo",
+      "revision": "8662cbd8a5cd238bcc80e10366491ddf97928fb2",
+      "selection": "delivered-tag",
+      "tag": "v2.0.1",
+      "tagObject": "3683a9ae650b5e6a89a471a34e69343b2ca875cc",
+      "status": "Frozen published main commit 8662cbd8a5cd238bcc80e10366491ddf97928fb2 for HU-INF-06; tag classification records exact annotated tag/tree checks, not an inferred release"
+    },
+    {
+      "name": "synkro-auth-db",
+      "revision": "6c8270372adca0bee7a6e62a8f14c33a9d8977e5",
+      "selection": "delivered-tag",
+      "tag": "v2.0.0",
+      "tagObject": "99c3e8c6f730b80b377cf99f5c5f5d64f7b7596e",
+      "status": "Frozen published main commit 6c8270372adca0bee7a6e62a8f14c33a9d8977e5 for HU-INF-06; tag classification records exact annotated tag/tree checks, not an inferred release"
+    },
+    {
+      "name": "synkro-products-db",
+      "revision": "043e485d16018fc4fb4cd60694c2a521c143ddbd",
+      "selection": "delivered-tag",
+      "tag": "v2.0.0",
+      "tagObject": "d480c88e41659396670bfd7e1a593c3f7e4ab611",
+      "status": "Frozen published main commit 043e485d16018fc4fb4cd60694c2a521c143ddbd for HU-INF-06; tag classification records exact annotated tag/tree checks, not an inferred release"
+    },
+    {
+      "name": "synkro-customers-db",
+      "revision": "4c24733e812adec24658fbce9d8518eda52adda4",
+      "selection": "delivered-tag",
+      "tag": "v2.0.0",
+      "tagObject": "8116db4d9d8368e8a7776d0c7532d52be59bdd90",
+      "status": "Frozen published main commit 4c24733e812adec24658fbce9d8518eda52adda4 for HU-INF-06; tag classification records exact annotated tag/tree checks, not an inferred release"
+    },
+    {
+      "name": "synkro-sales-db",
+      "revision": "344d917264bbb5ad17c40d2e3a33f217a7a94866",
+      "selection": "delivered-tag",
+      "tag": "v2.0.0",
+      "tagObject": "5bbad891ba71e55ce37607f998c47da6c97e658e",
+      "status": "Frozen published main commit 344d917264bbb5ad17c40d2e3a33f217a7a94866 for HU-INF-06; tag classification records exact annotated tag/tree checks, not an inferred release"
+    },
+    {
+      "name": "synkro-auth-api",
+      "revision": "e3ea374fbfb428e2583b5a776295e60b0e229696",
+      "selection": "delivered-tag",
+      "tag": "v2.0.0",
+      "tagObject": "5e031387310539c9ee15450f54d1e2c728afd871",
+      "status": "Frozen published main commit e3ea374fbfb428e2583b5a776295e60b0e229696 for HU-INF-06; tag classification records exact annotated tag/tree checks, not an inferred release"
+    },
+    {
+      "name": "synkro-customers-api",
+      "revision": "28caff4f2d4c5e562416db7400061675e4b6766b",
+      "selection": "delivered-tag",
+      "tag": "v2.0.0",
+      "tagObject": "f606594c44b56ff18968e09e0377e517b8b24f86",
+      "status": "Frozen published main commit 28caff4f2d4c5e562416db7400061675e4b6766b for HU-INF-06; tag classification records exact annotated tag/tree checks, not an inferred release"
+    },
+    {
+      "name": "synkro-products-api",
+      "revision": "8c04934ae5b51417a0b88506cc59734ef7913e64",
+      "selection": "delivered-tag",
+      "tag": "v2.0.0",
+      "tagObject": "8225a6b1049271be31a1c85a0cc18888d0d665ac",
+      "status": "Frozen published main commit 8c04934ae5b51417a0b88506cc59734ef7913e64 for HU-INF-06; tag classification records exact annotated tag/tree checks, not an inferred release"
+    },
+    {
+      "name": "synkro-sales-api",
+      "revision": "1a27d3e093685afc685072c6d0f0657a49099189",
+      "selection": "candidate",
+      "status": "Frozen published main commit 1a27d3e093685afc685072c6d0f0657a49099189 for HU-INF-06; tag classification records exact annotated tag/tree checks, not an inferred release"
+    },
+    {
+      "name": "synkro-workflow",
+      "revision": "09a193866f05f3714a0bd1ad6d7559a9f00b3611",
+      "selection": "delivered-tag",
+      "tag": "v2.0.0",
+      "tagObject": "757b64c36be9eef8a180b57467fbb7e282d4f3b1",
+      "status": "Frozen published main commit 09a193866f05f3714a0bd1ad6d7559a9f00b3611 for HU-INF-06; tag classification records exact annotated tag/tree checks, not an inferred release"
+    },
+    {
+      "name": "synkro-worker",
+      "revision": "799c8250c21da4446a0c1578a18fa30a397f1001",
+      "selection": "delivered-tag",
+      "status": "Frozen published main commit 799c8250c21da4446a0c1578a18fa30a397f1001 for HU-INF-06; tag classification records exact annotated tag/tree checks, not an inferred release",
+      "tag": "v2.0.0",
+      "tagObject": "d44592189c13bc9fbbb6eefb8cf79260f5e146bf"
+    },
+    {
+      "name": "synkro-api-gateway",
+      "revision": "5e5c3d5bdd67ae8c20eba2eaf2241d43a67adcde",
+      "selection": "delivered-tag",
+      "tag": "v2.0.0",
+      "tagObject": "4718c3526aede5e9bae82d5f022044a6c4275c42",
+      "status": "Frozen published main commit 5e5c3d5bdd67ae8c20eba2eaf2241d43a67adcde for HU-INF-06; tag classification records exact annotated tag/tree checks, not an inferred release"
+    },
+    {
+      "name": "synkro-front",
+      "revision": "c43d024790cfc6345ddd266c04e6967a8d035702",
+      "selection": "delivered-tag",
+      "tag": "v2.0.0",
+      "tagObject": "eee0c207d6a994756f6ce33d3f9d16b05197e336",
+      "status": "Frozen published main commit c43d024790cfc6345ddd266c04e6967a8d035702 for HU-INF-06; tag classification records exact annotated tag/tree checks, not an inferred release"
+    },
+    {
+      "name": "synkro-auth-portal",
+      "revision": "15f7334d33822aaace24ec25fa1a1097a43dbad0",
+      "selection": "delivered-tag",
+      "tag": "v2.0.0",
+      "tagObject": "9eae08ab88aeca7907f54502bff987bcacc71387",
+      "status": "Frozen published main commit 15f7334d33822aaace24ec25fa1a1097a43dbad0 for HU-INF-06; tag classification records exact annotated tag/tree checks, not an inferred release"
+    },
+    {
+      "name": "synkro-customers-portal",
+      "revision": "4208839dad3ccfb8eeb4feff12352c8e4cd73695",
+      "selection": "delivered-tag",
+      "tag": "v2.0.0",
+      "tagObject": "02b079fccd1d9ad7388c572da54a281ceaf8d78f",
+      "status": "Frozen published main commit 4208839dad3ccfb8eeb4feff12352c8e4cd73695 for HU-INF-06; tag classification records exact annotated tag/tree checks, not an inferred release"
+    },
+    {
+      "name": "synkro-products-portal",
+      "revision": "3a819f8c4bfd8b9205efee3848f5cbf5461960b1",
+      "selection": "delivered-tag",
+      "status": "Frozen published main commit 3a819f8c4bfd8b9205efee3848f5cbf5461960b1 for HU-INF-06; tag classification records exact annotated tag/tree checks, not an inferred release",
+      "tag": "v2.0.1",
+      "tagObject": "58bc67f0acb82914d84af126575c7d150ce7c3b8"
+    },
+    {
+      "name": "synkro-sales-portal",
+      "revision": "179dcf5a3bdd2b5fa09d4602cacf61c3a41e761e",
+      "selection": "delivered-tag",
+      "tag": "v2.0.0",
+      "tagObject": "3efec7412eae027c3092d1a95c62686b5281b997",
+      "status": "Frozen published main commit 179dcf5a3bdd2b5fa09d4602cacf61c3a41e761e for HU-INF-06; tag classification records exact annotated tag/tree checks, not an inferred release"
+    }
+  ]
+}

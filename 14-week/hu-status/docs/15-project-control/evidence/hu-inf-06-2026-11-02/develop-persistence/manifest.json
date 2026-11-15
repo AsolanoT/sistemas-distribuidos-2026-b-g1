@@ -1,0 +1,135 @@
+{
+  "format": 1,
+  "run_id": "run-358c619c805340a3ab35f8a9491e5fd9",
+  "started_at": "2026-11-03T02:36:41.496734+00:00",
+  "os": "Linux",
+  "scope": "available",
+  "root_sha": "5dd8098adb3684ebf35a543ba5c63ff42d48083b",
+  "dependencies": [
+    {
+      "name": "synkro-infra-mongo",
+      "revision": "e076686f68fb27a295cf0809ae63bb4facae0287",
+      "status": "PASSED"
+    },
+    {
+      "name": "synkro-auth-db",
+      "revision": "8a8deb658f0336cc4ad2aaaa7654d7bfd5012a6b",
+      "status": "PASSED"
+    },
+    {
+      "name": "synkro-products-db",
+      "revision": "0beae79920d9af83865bdebaf6b316a2b2a57592",
+      "status": "PASSED"
+    },
+    {
+      "name": "synkro-customers-db",
+      "revision": "a23ba04f94ff0f150c5bafd9801cc0c6d9e98bd7",
+      "status": "PASSED"
+    },
+    {
+      "name": "synkro-sales-db",
+      "revision": "344d917264bbb5ad17c40d2e3a33f217a7a94866",
+      "status": "PASSED"
+    },
+    {
+      "name": "synkro-auth-api",
+      "revision": "38ed0312b0bfb32eef4bb0f4b393b9acd343004d",
+      "status": "PASSED"
+    },
+    {
+      "name": "synkro-customers-api",
+      "revision": "58a0ef9f6fc05b788b2e65002468cd9c14783540",
+      "status": "PASSED"
+    },
+    {
+      "name": "synkro-products-api",
+      "revision": "af06bb056fedb7b9f83d518436c3370a0f1373d1",
+      "status": "PASSED"
+    },
+    {
+      "name": "synkro-sales-api",
+      "revision": "61b2ea238fac6638a098e229786dc69ad08a24b2",
+      "status": "PASSED"
+    },
+    {
+      "name": "synkro-workflow",
+      "revision": "2aa2f25f4411f0c2bbdbf7cbfb57701fcee7c7d7",
+      "status": "PASSED"
+    },
+    {
+      "name": "synkro-worker",
+      "revision": "9e56383d328866f962abddee8fae45322aff5aa8",
+      "status": "PASSED"
+    },
+    {
+      "name": "synkro-api-gateway",
+      "revision": "24a4ab157bb000e152e5e4567f16deb3ebadcf05",
+      "status": "PASSED"
+    },
+    {
+      "name": "synkro-front",
+      "revision": "70a1b87b380e2ab5a9896fd5a9c13e8096b918c8",
+      "status": "PASSED"
+    },
+    {
+      "name": "synkro-auth-portal",
+      "revision": "02e71fcab39a98aa14a082c68957e750c35347c0",
+      "status": "PASSED"
+    },
+    {
+      "name": "synkro-customers-portal",
+      "revision": "1f322bbf19764c074dbb3950f118742a71a669d2",
+      "status": "PASSED"
+    },
+    {
+      "name": "synkro-products-portal",
+      "revision": "a82f84b1a824ec7093cec7a59829f2eac4d4187c",
+      "status": "PASSED"
+    },
+    {
+      "name": "synkro-sales-portal",
+      "revision": "d691eec160ba50ed417e5acbbe5d02496f2dea8d",
+      "status": "PASSED"
+    }
+  ],
+  "suites": [
+    {
+      "name": "inf06-sales-persistence",
+      "exit_code": 0,
+      "started_at": "2026-11-03T02:36:42.926059+00:00",
+      "status": "PASSED",
+      "reason": "Owning suite completed",
+      "finished_at": "2026-11-03T02:38:24.462056+00:00"
+    }
+  ],
+  "cleanup": {
+    "status": "PASSED",
+    "reason": "Guarded cleanup verified; preexisting resource identities preserved",
+    "snapshots_removed": true,
+    "fallback_resources_removed": 0
+  },
+  "acceptance_status": "LOCAL VALIDATION READY FOR REVIEW \u2014 full HU acceptance pending owner deliveries and validation-policy review",
+  "lock_sha256": "5307cac9e9248da2b1d5c28b0543e3d56f83f7947208060f74de0e661b215940",
+  "lock_checkout_sha256": "5307cac9e9248da2b1d5c28b0543e3d56f83f7947208060f74de0e661b215940",
+  "tools": {
+    "python": "3.12.3",
+    "git": "2.43.0",
+    "bash": "5.2.21",
+    "node": "22.23.4",
+    "docker": "29.9.2",
+    "compose": "5.6.1"
+  },
+  "supplement": "sales-persistence",
+  "selected_suites": [
+    "inf06-sales-persistence"
+  ],
+  "missing_deliveries": [],
+  "resource_execution_ids": [
+    "358c619c805340a3ab35f8a9491e5fd9",
+    "c1bfb467644946cdabe6a913b2e8fc93"
+  ],
+  "finished_at": "2026-11-03T02:38:24.774120+00:00",
+  "exit_code": 2,
+  "capability_ready_for_review": true,
+  "full_platform_accepted": false
+}

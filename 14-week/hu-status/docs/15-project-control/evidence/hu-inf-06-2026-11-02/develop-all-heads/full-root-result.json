@@ -1,0 +1,106 @@
+{
+  "suite": "full-root",
+  "root_sha": "dc7ef8b7c44bc68a665af5d2a43ba6ca1fe4e48a",
+  "project": "synkro-infra-test-ea9fbc988d184a92abc2af0b448fd06d-source",
+  "steps": [
+    {
+      "name": "all-required-root-model-exposure-secrets",
+      "status": "PASSED",
+      "services": 22
+    },
+    {
+      "name": "root-empty-engines-bootstrap-primary",
+      "status": "PASSED"
+    },
+    {
+      "name": "owning-runners-initial-repeat-histories-permissions",
+      "status": "PASSED",
+      "histories": {
+        "auth": 17,
+        "products": 17,
+        "customers": 7,
+        "workflow": 5
+      }
+    },
+    {
+      "name": "complete-up-real-identity-all-services-explicit-runners-restart",
+      "status": "PASSED"
+    }
+  ],
+  "status": "PASSED",
+  "cleanup": "PASSED",
+  "extension": {
+    "worker_real_acceptance": {
+      "status": "PASSED",
+      "method": "Real Worker, Products and Auth of the owned fixture; alerts driven only by observing the Worker",
+      "steps": [
+        {
+          "name": "fixture-created-through-public-apis",
+          "status": "PASSED"
+        },
+        {
+          "name": "single-open-alert-opened-by-the-worker",
+          "status": "PASSED"
+        },
+        {
+          "name": "worker-resolved-the-first-alert",
+          "status": "PASSED"
+        },
+        {
+          "name": "restarted-worker-opened-a-distinct-second-alert",
+          "status": "PASSED"
+        },
+        {
+          "name": "recorded-key-replays-to-the-first-alert-only",
+          "status": "PASSED"
+        }
+      ],
+      "adr018_marks": {
+        "processes": 1,
+        "configuration": {
+          "every": "1s",
+          "batchSize": 1,
+          "maxPages": 5
+        },
+        "run_fields_present": true,
+        "runs_observed": 24,
+        "unclean_runs": 0
+      },
+      "worker": {
+        "before_restart": {
+          "service": "synkro-worker",
+          "container": "bbb93ab2d6f2",
+          "image": "synkro-infra-test-ea9fbc988d184a92abc2af0b448fd06d-source-synkro-worker",
+          "image_id": "sha256:76fa7085cd33d22c17fcb7c2b9df589d18d7135d65745b6d4cba80391f79ad8c",
+          "started_at": "2026-11-03T01:55:11.743944433Z",
+          "paused": false
+        },
+        "after_restart": {
+          "service": "synkro-worker",
+          "container": "bbb93ab2d6f2",
+          "image": "synkro-infra-test-ea9fbc988d184a92abc2af0b448fd06d-source-synkro-worker",
+          "image_id": "sha256:76fa7085cd33d22c17fcb7c2b9df589d18d7135d65745b6d4cba80391f79ad8c",
+          "started_at": "2026-11-03T01:55:39.54968888Z",
+          "paused": false
+        },
+        "processes_observed": 2,
+        "opening_run_ids": [
+          "01232a93-ce2f-4e82-96bc-0e22d674cdeb",
+          "13671ea3-32cf-4a05-a38e-7879c38ee2d3"
+        ]
+      },
+      "alerts": {
+        "first_resolved_by_worker": true,
+        "second_distinct_from_first": true,
+        "first_stays_resolved": true,
+        "open_after_repeat": 1
+      },
+      "replay": {
+        "status": 200,
+        "returned_first_alert": true,
+        "second_unchanged": true
+      },
+      "same_day": true
+    }
+  }
+}

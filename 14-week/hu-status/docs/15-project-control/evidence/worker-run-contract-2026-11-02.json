@@ -1,0 +1,47 @@
+{
+  "scope": "Read-only inspection of immutable source and existing attributed owner/root evidence. No new runtime/CI execution and no issue closure.",
+  "worker_main": "799c8250c21da4446a0c1578a18fa30a397f1001",
+  "worker_tree": "16b31e7815b1b91fc932a02273921873ff031f27",
+  "same_tree_as_selected_commit": "9e56383d328866f962abddee8fae45322aff5aa8",
+  "source_sha256": {
+    "README.md": "f2d80e2589c08b516e750f909c316339e148770f540ec873c710c56224146c26",
+    "internal/domain/model/stock.go": "573f271d731b19ab257957f95346a7ff723841a1baf060127d5b9f6d6ab453fb",
+    "internal/application/usecase/low_stock.go": "12b980a89d1fbe453fa6422091c602a0a17a789cc0646d78067a876d437d9f3f",
+    "internal/adapter/in/scheduler/scheduler.go": "d295d265c3cecbf57d90d5433af7bbc37995e96828001de6e43bb657731eb879",
+    "docs/handoff/HU-WRK-02-run-contract.md": "1bb1cfeb6781113eb2c27303abc8dd76a44df134f981db2fe4e8958613187573",
+    "docs/evidence/hu-wrk-02-run-contract/review-real-products.json": "0f5a416daea3ebb13f6c3fab856521d0aa717c9e0f64a86c398867a48c51220b",
+    "docs/evidence/hu-wrk-02-run-contract/review-go123.json": "d155e4f9a2ab6f6a35a18a2135e16bd8ad7ec2132ccac213caefcf6513b76e73"
+  },
+  "source_features_observed": [
+    "run UUID validation and low-stock:<productId>:<runId> key",
+    "one frozen opening intention per product/run",
+    "valid RESOLVED opening counted as ReconciliationPending rather than malformed",
+    "BatchSize shared by open/resolve quotas with reserved fixed-width requests",
+    "scheduler per-run panic recovery; timeout remains cooperative"
+  ],
+  "executed_root": "1860d22ba026a1ccb67cf5dfa02bfcbc5db5b593",
+  "root_suite_source": {
+    "path": "tests/worker_real_acceptance.py",
+    "sha256": "53db9537460d9371e62a7b4c71c55808e84315d5ebf8bf99b5bee0a0a3adff9e",
+    "five_steps": [
+      "fixture-created-through-public-apis",
+      "single-open-alert-opened-by-the-worker",
+      "worker-resolved-the-first-alert",
+      "restarted-worker-opened-a-distinct-second-alert",
+      "recorded-key-replays-to-the-first-alert-only"
+    ],
+    "fixture_configuration": {
+      "LOW_STOCK_EVERY": "1s",
+      "BATCH_SIZE": "1",
+      "LOW_STOCK_MAX_PAGES": "5",
+      "RUN_TIMEOUT": "20s",
+      "HTTP_TIMEOUT": "5s"
+    }
+  },
+  "evidence_boundaries": [
+    "Existing owner handoff includes separate controlled, race-enabled Linux and fixture-scoped real Products records; each retains its original revision and date.",
+    "Two existing full root executions report Worker 5/5 with real Auth-issued fixture credentials, real scheduler/process restart, Worker-driven resolution and same-day reopening.",
+    "The five root steps do not establish every WRK-KEY edge case, arbitrary catalog pagination/load, all batch sizes, hard cancellation or exactly-once/fencing guarantees.",
+    "ADR-018 and the budget correction are implemented in this source; claiming they are wholly unimplemented is stale. This observation alone does not close HU-WRK-02 or TD-019/TD-020."
+  ]
+}

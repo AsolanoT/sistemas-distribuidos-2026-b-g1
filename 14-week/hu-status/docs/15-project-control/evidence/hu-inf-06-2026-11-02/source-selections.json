@@ -1,0 +1,462 @@
+{
+  "observed_utc": "2026-11-03T00:17:51.859824+00:00",
+  "selections": [
+    {
+      "branch": "main",
+      "published_root": "fc40ed745db23b89734ee2f45201c2594a3c5839",
+      "effective_root": "6b6bec03755508abfd5293ddb72242933ff281a0",
+      "tree": "6bdbce673a5f698fa79b1821a89b1b3a5509d4e5",
+      "lock_sha256": "7bd6985a0c7a0242fb90e8104ca3171d1b40ed38f861a2ac527dd2582c48f1f2",
+      "root_delta": [
+        "dependencies.lock.json",
+        "docs/inf06-current-selection-design.md",
+        "tests/fixtures/inf02-historical-dependencies.lock.json",
+        "tests/test_final_composition_lock.py"
+      ],
+      "selection_kind": "all-current-heads",
+      "owners": [
+        {
+          "name": "synkro-infra-mongo",
+          "revision": "8662cbd8a5cd238bcc80e10366491ddf97928fb2",
+          "selection": "delivered-tag",
+          "tag": "v2.0.1",
+          "tagObject": "3683a9ae650b5e6a89a471a34e69343b2ca875cc",
+          "tree": "40971580ed482e4bfe3db0b8035ff829cdca7438"
+        },
+        {
+          "name": "synkro-auth-db",
+          "revision": "6c8270372adca0bee7a6e62a8f14c33a9d8977e5",
+          "selection": "delivered-tag",
+          "tag": "v2.0.0",
+          "tagObject": "99c3e8c6f730b80b377cf99f5c5f5d64f7b7596e",
+          "tree": "bb31e6742105d54f1b1e9d335b09009f17778d2f"
+        },
+        {
+          "name": "synkro-products-db",
+          "revision": "043e485d16018fc4fb4cd60694c2a521c143ddbd",
+          "selection": "delivered-tag",
+          "tag": "v2.0.0",
+          "tagObject": "d480c88e41659396670bfd7e1a593c3f7e4ab611",
+          "tree": "3d4909736d729c7a2ed61cb26ffd2760b02e8273"
+        },
+        {
+          "name": "synkro-customers-db",
+          "revision": "4c24733e812adec24658fbce9d8518eda52adda4",
+          "selection": "delivered-tag",
+          "tag": "v2.0.0",
+          "tagObject": "8116db4d9d8368e8a7776d0c7532d52be59bdd90",
+          "tree": "775c0d466f5524328390a8e6bbecdbf7d17ace5c"
+        },
+        {
+          "name": "synkro-sales-db",
+          "revision": "344d917264bbb5ad17c40d2e3a33f217a7a94866",
+          "selection": "delivered-tag",
+          "tag": "v2.0.0",
+          "tagObject": "5bbad891ba71e55ce37607f998c47da6c97e658e",
+          "tree": "386141eac05b1dfec38d6db23676de5d4e2a0efe"
+        },
+        {
+          "name": "synkro-auth-api",
+          "revision": "e3ea374fbfb428e2583b5a776295e60b0e229696",
+          "selection": "delivered-tag",
+          "tag": "v2.0.0",
+          "tagObject": "5e031387310539c9ee15450f54d1e2c728afd871",
+          "tree": "a551b83935340aede2ebe52546b69d76c753df8c"
+        },
+        {
+          "name": "synkro-customers-api",
+          "revision": "28caff4f2d4c5e562416db7400061675e4b6766b",
+          "selection": "delivered-tag",
+          "tag": "v2.0.0",
+          "tagObject": "f606594c44b56ff18968e09e0377e517b8b24f86",
+          "tree": "ce6a7265397fd6bb6637abbf1b849aa9dbcd120b"
+        },
+        {
+          "name": "synkro-products-api",
+          "revision": "8c04934ae5b51417a0b88506cc59734ef7913e64",
+          "selection": "delivered-tag",
+          "tag": "v2.0.0",
+          "tagObject": "8225a6b1049271be31a1c85a0cc18888d0d665ac",
+          "tree": "565b880b941f7b5adcaff99cb89ead5a51309c01"
+        },
+        {
+          "name": "synkro-sales-api",
+          "revision": "1a27d3e093685afc685072c6d0f0657a49099189",
+          "selection": "candidate",
+          "tree": "32aa61817fe2f104637812e2bffd1b2baabaaf3c"
+        },
+        {
+          "name": "synkro-workflow",
+          "revision": "09a193866f05f3714a0bd1ad6d7559a9f00b3611",
+          "selection": "delivered-tag",
+          "tag": "v2.0.0",
+          "tagObject": "757b64c36be9eef8a180b57467fbb7e282d4f3b1",
+          "tree": "d20ae0caa78b94bdaba457f1e665657544dfa857"
+        },
+        {
+          "name": "synkro-worker",
+          "revision": "799c8250c21da4446a0c1578a18fa30a397f1001",
+          "selection": "delivered-tag",
+          "tag": "v2.0.0",
+          "tagObject": "d44592189c13bc9fbbb6eefb8cf79260f5e146bf",
+          "tree": "16b31e7815b1b91fc932a02273921873ff031f27"
+        },
+        {
+          "name": "synkro-api-gateway",
+          "revision": "5e5c3d5bdd67ae8c20eba2eaf2241d43a67adcde",
+          "selection": "delivered-tag",
+          "tag": "v2.0.0",
+          "tagObject": "4718c3526aede5e9bae82d5f022044a6c4275c42",
+          "tree": "26a1f95de473961438e203c593ae0dcbc0411bb8"
+        },
+        {
+          "name": "synkro-front",
+          "revision": "c43d024790cfc6345ddd266c04e6967a8d035702",
+          "selection": "delivered-tag",
+          "tag": "v2.0.0",
+          "tagObject": "eee0c207d6a994756f6ce33d3f9d16b05197e336",
+          "tree": "ce447aac7ec9bbed4422ada815014e497f9c9d3f"
+        },
+        {
+          "name": "synkro-auth-portal",
+          "revision": "15f7334d33822aaace24ec25fa1a1097a43dbad0",
+          "selection": "delivered-tag",
+          "tag": "v2.0.0",
+          "tagObject": "9eae08ab88aeca7907f54502bff987bcacc71387",
+          "tree": "a3ebda93009c0c4a5d5cd00a491f8da59c53f519"
+        },
+        {
+          "name": "synkro-customers-portal",
+          "revision": "4208839dad3ccfb8eeb4feff12352c8e4cd73695",
+          "selection": "delivered-tag",
+          "tag": "v2.0.0",
+          "tagObject": "02b079fccd1d9ad7388c572da54a281ceaf8d78f",
+          "tree": "ccd7d802b3f5c6f4bc131e9238c558e7e0c9312f"
+        },
+        {
+          "name": "synkro-products-portal",
+          "revision": "3a819f8c4bfd8b9205efee3848f5cbf5461960b1",
+          "selection": "delivered-tag",
+          "tag": "v2.0.1",
+          "tagObject": "58bc67f0acb82914d84af126575c7d150ce7c3b8",
+          "tree": "b233d6d96ed09b9e4ecb74975facbaffafde33f0"
+        },
+        {
+          "name": "synkro-sales-portal",
+          "revision": "179dcf5a3bdd2b5fa09d4602cacf61c3a41e761e",
+          "selection": "delivered-tag",
+          "tag": "v2.0.0",
+          "tagObject": "3efec7412eae027c3092d1a95c62686b5281b997",
+          "tree": "523dbe5cffe021f2f03526244b455960e84c93a0"
+        }
+      ]
+    },
+    {
+      "branch": "develop",
+      "published_root": "6cc14c4c78274d8360c587b59ad57bc57da2dcf2",
+      "effective_root": "dc7ef8b7c44bc68a665af5d2a43ba6ca1fe4e48a",
+      "tree": "5d8508c9699579046232041d5c60c97a617b8fc4",
+      "lock_sha256": "c1aa77963b96efa66b7be3f3d47036ac5092ae075f008c5f98ffd9998c7f324e",
+      "root_delta": [
+        "dependencies.lock.json",
+        "docs/inf06-current-selection-design.md",
+        "tests/fixtures/inf02-historical-dependencies.lock.json",
+        "tests/test_final_composition_lock.py"
+      ],
+      "selection_kind": "all-current-heads",
+      "owners": [
+        {
+          "name": "synkro-infra-mongo",
+          "revision": "e076686f68fb27a295cf0809ae63bb4facae0287",
+          "selection": "delivered-tree",
+          "tag": "v2.0.1",
+          "tagObject": "3683a9ae650b5e6a89a471a34e69343b2ca875cc",
+          "tree": "40971580ed482e4bfe3db0b8035ff829cdca7438"
+        },
+        {
+          "name": "synkro-auth-db",
+          "revision": "8a8deb658f0336cc4ad2aaaa7654d7bfd5012a6b",
+          "selection": "delivered-tree",
+          "tag": "v2.0.0",
+          "tagObject": "99c3e8c6f730b80b377cf99f5c5f5d64f7b7596e",
+          "tree": "bb31e6742105d54f1b1e9d335b09009f17778d2f"
+        },
+        {
+          "name": "synkro-products-db",
+          "revision": "0beae79920d9af83865bdebaf6b316a2b2a57592",
+          "selection": "delivered-tree",
+          "tag": "v2.0.0",
+          "tagObject": "d480c88e41659396670bfd7e1a593c3f7e4ab611",
+          "tree": "3d4909736d729c7a2ed61cb26ffd2760b02e8273"
+        },
+        {
+          "name": "synkro-customers-db",
+          "revision": "a23ba04f94ff0f150c5bafd9801cc0c6d9e98bd7",
+          "selection": "delivered-tree",
+          "tag": "v2.0.0",
+          "tagObject": "8116db4d9d8368e8a7776d0c7532d52be59bdd90",
+          "tree": "775c0d466f5524328390a8e6bbecdbf7d17ace5c"
+        },
+        {
+          "name": "synkro-sales-db",
+          "revision": "9cfbde7db4bea7bacad70370c60f91f8eb917c04",
+          "selection": "delivered-tree",
+          "tag": "v2.0.0",
+          "tagObject": "5bbad891ba71e55ce37607f998c47da6c97e658e",
+          "tree": "386141eac05b1dfec38d6db23676de5d4e2a0efe"
+        },
+        {
+          "name": "synkro-auth-api",
+          "revision": "38ed0312b0bfb32eef4bb0f4b393b9acd343004d",
+          "selection": "delivered-tree",
+          "tag": "v2.0.0",
+          "tagObject": "5e031387310539c9ee15450f54d1e2c728afd871",
+          "tree": "a551b83935340aede2ebe52546b69d76c753df8c"
+        },
+        {
+          "name": "synkro-customers-api",
+          "revision": "58a0ef9f6fc05b788b2e65002468cd9c14783540",
+          "selection": "delivered-tree",
+          "tag": "v2.0.0",
+          "tagObject": "f606594c44b56ff18968e09e0377e517b8b24f86",
+          "tree": "ce6a7265397fd6bb6637abbf1b849aa9dbcd120b"
+        },
+        {
+          "name": "synkro-products-api",
+          "revision": "af06bb056fedb7b9f83d518436c3370a0f1373d1",
+          "selection": "delivered-tree",
+          "tag": "v2.0.0",
+          "tagObject": "8225a6b1049271be31a1c85a0cc18888d0d665ac",
+          "tree": "565b880b941f7b5adcaff99cb89ead5a51309c01"
+        },
+        {
+          "name": "synkro-sales-api",
+          "revision": "61b2ea238fac6638a098e229786dc69ad08a24b2",
+          "selection": "candidate",
+          "tree": "32aa61817fe2f104637812e2bffd1b2baabaaf3c"
+        },
+        {
+          "name": "synkro-workflow",
+          "revision": "2aa2f25f4411f0c2bbdbf7cbfb57701fcee7c7d7",
+          "selection": "delivered-tree",
+          "tag": "v2.0.0",
+          "tagObject": "757b64c36be9eef8a180b57467fbb7e282d4f3b1",
+          "tree": "d20ae0caa78b94bdaba457f1e665657544dfa857"
+        },
+        {
+          "name": "synkro-worker",
+          "revision": "9e56383d328866f962abddee8fae45322aff5aa8",
+          "selection": "delivered-tree",
+          "tag": "v2.0.0",
+          "tagObject": "d44592189c13bc9fbbb6eefb8cf79260f5e146bf",
+          "tree": "16b31e7815b1b91fc932a02273921873ff031f27"
+        },
+        {
+          "name": "synkro-api-gateway",
+          "revision": "24a4ab157bb000e152e5e4567f16deb3ebadcf05",
+          "selection": "delivered-tree",
+          "tag": "v2.0.0",
+          "tagObject": "4718c3526aede5e9bae82d5f022044a6c4275c42",
+          "tree": "26a1f95de473961438e203c593ae0dcbc0411bb8"
+        },
+        {
+          "name": "synkro-front",
+          "revision": "70a1b87b380e2ab5a9896fd5a9c13e8096b918c8",
+          "selection": "delivered-tree",
+          "tag": "v2.0.0",
+          "tagObject": "eee0c207d6a994756f6ce33d3f9d16b05197e336",
+          "tree": "ce447aac7ec9bbed4422ada815014e497f9c9d3f"
+        },
+        {
+          "name": "synkro-auth-portal",
+          "revision": "02e71fcab39a98aa14a082c68957e750c35347c0",
+          "selection": "delivered-tree",
+          "tag": "v2.0.0",
+          "tagObject": "9eae08ab88aeca7907f54502bff987bcacc71387",
+          "tree": "a3ebda93009c0c4a5d5cd00a491f8da59c53f519"
+        },
+        {
+          "name": "synkro-customers-portal",
+          "revision": "1f322bbf19764c074dbb3950f118742a71a669d2",
+          "selection": "delivered-tree",
+          "tag": "v2.0.0",
+          "tagObject": "02b079fccd1d9ad7388c572da54a281ceaf8d78f",
+          "tree": "ccd7d802b3f5c6f4bc131e9238c558e7e0c9312f"
+        },
+        {
+          "name": "synkro-products-portal",
+          "revision": "a82f84b1a824ec7093cec7a59829f2eac4d4187c",
+          "selection": "delivered-tree",
+          "tag": "v2.0.1",
+          "tagObject": "58bc67f0acb82914d84af126575c7d150ce7c3b8",
+          "tree": "b233d6d96ed09b9e4ecb74975facbaffafde33f0"
+        },
+        {
+          "name": "synkro-sales-portal",
+          "revision": "d691eec160ba50ed417e5acbbe5d02496f2dea8d",
+          "selection": "delivered-tree",
+          "tag": "v2.0.0",
+          "tagObject": "3efec7412eae027c3092d1a95c62686b5281b997",
+          "tree": "523dbe5cffe021f2f03526244b455960e84c93a0"
+        }
+      ]
+    },
+    {
+      "branch": "develop",
+      "published_root": "6cc14c4c78274d8360c587b59ad57bc57da2dcf2",
+      "effective_root": "557454f5f46371a91a274b1cb07e84cf0453b09f",
+      "tree": "a2ff43eefc9d0bab55046a6e6ae2d38db6b28577",
+      "lock_sha256": "5307cac9e9248da2b1d5c28b0543e3d56f83f7947208060f74de0e661b215940",
+      "root_delta": [
+        "dependencies.lock.json",
+        "docs/inf06-current-selection-design.md",
+        "tests/fixtures/inf02-historical-dependencies.lock.json",
+        "tests/test_final_composition_lock.py"
+      ],
+      "selection_kind": "compatible-develop",
+      "dependency_exception": {
+        "repository": "synkro-sales-db",
+        "branch_head": "9cfbde7db4bea7bacad70370c60f91f8eb917c04",
+        "required_commit": "344d917264bbb5ad17c40d2e3a33f217a7a94866",
+        "equal_tree": true,
+        "reason": "Pinned Mongo owner recovery checkout contract"
+      },
+      "owners": [
+        {
+          "name": "synkro-infra-mongo",
+          "revision": "e076686f68fb27a295cf0809ae63bb4facae0287",
+          "selection": "delivered-tree",
+          "tag": "v2.0.1",
+          "tagObject": "3683a9ae650b5e6a89a471a34e69343b2ca875cc",
+          "tree": "40971580ed482e4bfe3db0b8035ff829cdca7438"
+        },
+        {
+          "name": "synkro-auth-db",
+          "revision": "8a8deb658f0336cc4ad2aaaa7654d7bfd5012a6b",
+          "selection": "delivered-tree",
+          "tag": "v2.0.0",
+          "tagObject": "99c3e8c6f730b80b377cf99f5c5f5d64f7b7596e",
+          "tree": "bb31e6742105d54f1b1e9d335b09009f17778d2f"
+        },
+        {
+          "name": "synkro-products-db",
+          "revision": "0beae79920d9af83865bdebaf6b316a2b2a57592",
+          "selection": "delivered-tree",
+          "tag": "v2.0.0",
+          "tagObject": "d480c88e41659396670bfd7e1a593c3f7e4ab611",
+          "tree": "3d4909736d729c7a2ed61cb26ffd2760b02e8273"
+        },
+        {
+          "name": "synkro-customers-db",
+          "revision": "a23ba04f94ff0f150c5bafd9801cc0c6d9e98bd7",
+          "selection": "delivered-tree",
+          "tag": "v2.0.0",
+          "tagObject": "8116db4d9d8368e8a7776d0c7532d52be59bdd90",
+          "tree": "775c0d466f5524328390a8e6bbecdbf7d17ace5c"
+        },
+        {
+          "name": "synkro-sales-db",
+          "revision": "344d917264bbb5ad17c40d2e3a33f217a7a94866",
+          "selection": "delivered-tag",
+          "tag": "v2.0.0",
+          "tagObject": "5bbad891ba71e55ce37607f998c47da6c97e658e",
+          "tree": "386141eac05b1dfec38d6db23676de5d4e2a0efe"
+        },
+        {
+          "name": "synkro-auth-api",
+          "revision": "38ed0312b0bfb32eef4bb0f4b393b9acd343004d",
+          "selection": "delivered-tree",
+          "tag": "v2.0.0",
+          "tagObject": "5e031387310539c9ee15450f54d1e2c728afd871",
+          "tree": "a551b83935340aede2ebe52546b69d76c753df8c"
+        },
+        {
+          "name": "synkro-customers-api",
+          "revision": "58a0ef9f6fc05b788b2e65002468cd9c14783540",
+          "selection": "delivered-tree",
+          "tag": "v2.0.0",
+          "tagObject": "f606594c44b56ff18968e09e0377e517b8b24f86",
+          "tree": "ce6a7265397fd6bb6637abbf1b849aa9dbcd120b"
+        },
+        {
+          "name": "synkro-products-api",
+          "revision": "af06bb056fedb7b9f83d518436c3370a0f1373d1",
+          "selection": "delivered-tree",
+          "tag": "v2.0.0",
+          "tagObject": "8225a6b1049271be31a1c85a0cc18888d0d665ac",
+          "tree": "565b880b941f7b5adcaff99cb89ead5a51309c01"
+        },
+        {
+          "name": "synkro-sales-api",
+          "revision": "61b2ea238fac6638a098e229786dc69ad08a24b2",
+          "selection": "candidate",
+          "tree": "32aa61817fe2f104637812e2bffd1b2baabaaf3c"
+        },
+        {
+          "name": "synkro-workflow",
+          "revision": "2aa2f25f4411f0c2bbdbf7cbfb57701fcee7c7d7",
+          "selection": "delivered-tree",
+          "tag": "v2.0.0",
+          "tagObject": "757b64c36be9eef8a180b57467fbb7e282d4f3b1",
+          "tree": "d20ae0caa78b94bdaba457f1e665657544dfa857"
+        },
+        {
+          "name": "synkro-worker",
+          "revision": "9e56383d328866f962abddee8fae45322aff5aa8",
+          "selection": "delivered-tree",
+          "tag": "v2.0.0",
+          "tagObject": "d44592189c13bc9fbbb6eefb8cf79260f5e146bf",
+          "tree": "16b31e7815b1b91fc932a02273921873ff031f27"
+        },
+        {
+          "name": "synkro-api-gateway",
+          "revision": "24a4ab157bb000e152e5e4567f16deb3ebadcf05",
+          "selection": "delivered-tree",
+          "tag": "v2.0.0",
+          "tagObject": "4718c3526aede5e9bae82d5f022044a6c4275c42",
+          "tree": "26a1f95de473961438e203c593ae0dcbc0411bb8"
+        },
+        {
+          "name": "synkro-front",
+          "revision": "70a1b87b380e2ab5a9896fd5a9c13e8096b918c8",
+          "selection": "delivered-tree",
+          "tag": "v2.0.0",
+          "tagObject": "eee0c207d6a994756f6ce33d3f9d16b05197e336",
+          "tree": "ce447aac7ec9bbed4422ada815014e497f9c9d3f"
+        },
+        {
+          "name": "synkro-auth-portal",
+          "revision": "02e71fcab39a98aa14a082c68957e750c35347c0",
+          "selection": "delivered-tree",
+          "tag": "v2.0.0",
+          "tagObject": "9eae08ab88aeca7907f54502bff987bcacc71387",
+          "tree": "a3ebda93009c0c4a5d5cd00a491f8da59c53f519"
+        },
+        {
+          "name": "synkro-customers-portal",
+          "revision": "1f322bbf19764c074dbb3950f118742a71a669d2",
+          "selection": "delivered-tree",
+          "tag": "v2.0.0",
+          "tagObject": "02b079fccd1d9ad7388c572da54a281ceaf8d78f",
+          "tree": "ccd7d802b3f5c6f4bc131e9238c558e7e0c9312f"
+        },
+        {
+          "name": "synkro-products-portal",
+          "revision": "a82f84b1a824ec7093cec7a59829f2eac4d4187c",
+          "selection": "delivered-tree",
+          "tag": "v2.0.1",
+          "tagObject": "58bc67f0acb82914d84af126575c7d150ce7c3b8",
+          "tree": "b233d6d96ed09b9e4ecb74975facbaffafde33f0"
+        },
+        {
+          "name": "synkro-sales-portal",
+          "revision": "d691eec160ba50ed417e5acbbe5d02496f2dea8d",
+          "selection": "delivered-tree",
+          "tag": "v2.0.0",
+          "tagObject": "3efec7412eae027c3092d1a95c62686b5281b997",
+          "tree": "523dbe5cffe021f2f03526244b455960e84c93a0"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,420 @@
+{
+  "observed_at_utc": "2026-11-02T21:12:44.073925+00:00",
+  "scope": "Read-only GitHub PR/ref and local Git object comparison; no runtime or CI rerun",
+  "pull_requests": [
+    {
+      "baseRefName": "main",
+      "headRefOid": "78c471b91eeea9037f599a360934d47bfccd3ac8",
+      "isDraft": false,
+      "mergeCommit": {
+        "oid": "15d4a89d6b16c080f3a5834ab1e8bfba294ee87f"
+      },
+      "mergeable": "UNKNOWN",
+      "mergedAt": "2026-11-02T21:05:54Z",
+      "mergedBy": {
+        "id": "U_kgDOCq-A3w",
+        "is_bot": false,
+        "login": "AsolanoT",
+        "name": "ANGEL SOLANO"
+      },
+      "reviews": [
+        {
+          "id": "PRR_kwDOUeHMpc8AAAABVlPX8Q",
+          "author": {
+            "login": "JordanRG420"
+          },
+          "authorAssociation": "COLLABORATOR",
+          "body": "",
+          "submittedAt": "2026-11-02T21:03:06Z",
+          "includesCreatedEdit": false,
+          "reactionGroups": [],
+          "state": "APPROVED",
+          "commit": {
+            "oid": "78c471b91eeea9037f599a360934d47bfccd3ac8"
+          }
+        }
+      ],
+      "state": "MERGED",
+      "title": "chore(worker): promote bounded alert run loops to main",
+      "url": "https://github.com/code-corhuila/synkro-worker/pull/23",
+      "repository": "code-corhuila/synkro-worker",
+      "merge_tree": "e81383b50e071c4c1cf7d1105fbae504fa65bf05",
+      "matches_reviewed_head_tree": true,
+      "reviewed_head_is_ancestor": true,
+      "observed_current_head_approvers": [
+        "JordanRG420"
+      ]
+    },
+    {
+      "baseRefName": "main",
+      "headRefOid": "5c3e18d2b48379b5539b45ec304aebc7ba321cd8",
+      "isDraft": false,
+      "mergeCommit": {
+        "oid": "2595e6b32945f26260f24037565ea8baefc8267b"
+      },
+      "mergeable": "UNKNOWN",
+      "mergedAt": "2026-11-02T21:06:43Z",
+      "mergedBy": {
+        "id": "U_kgDOCq-A3w",
+        "is_bot": false,
+        "login": "AsolanoT",
+        "name": "ANGEL SOLANO"
+      },
+      "reviews": [
+        {
+          "id": "PRR_kwDOUeHMpc8AAAABVlPRIA",
+          "author": {
+            "login": "JordanRG420"
+          },
+          "authorAssociation": "COLLABORATOR",
+          "body": "",
+          "submittedAt": "2026-11-02T21:02:56Z",
+          "includesCreatedEdit": false,
+          "reactionGroups": [],
+          "state": "DISMISSED",
+          "commit": {
+            "oid": "5c3e18d2b48379b5539b45ec304aebc7ba321cd8"
+          }
+        }
+      ],
+      "state": "MERGED",
+      "title": "chore(worker): promote bounded Products transport to main",
+      "url": "https://github.com/code-corhuila/synkro-worker/pull/24",
+      "repository": "code-corhuila/synkro-worker",
+      "merge_tree": "7eb85ee051f6340dc0844d07955b13406d4594fe",
+      "matches_reviewed_head_tree": true,
+      "reviewed_head_is_ancestor": true,
+      "observed_current_head_approvers": []
+    },
+    {
+      "baseRefName": "main",
+      "headRefOid": "5dcd47fb210a9ea9dc8d635683d9def86e847b0a",
+      "isDraft": false,
+      "mergeCommit": {
+        "oid": "3d61ea10ab2a4cd47ff45bc88aa8f7ef2855c601"
+      },
+      "mergeable": "UNKNOWN",
+      "mergedAt": "2026-11-02T21:06:59Z",
+      "mergedBy": {
+        "id": "U_kgDOCq-A3w",
+        "is_bot": false,
+        "login": "AsolanoT",
+        "name": "ANGEL SOLANO"
+      },
+      "reviews": [
+        {
+          "id": "PRR_kwDOUeHMpc8AAAABVlO6ng",
+          "author": {
+            "login": "JordanRG420"
+          },
+          "authorAssociation": "COLLABORATOR",
+          "body": "",
+          "submittedAt": "2026-11-02T21:02:25Z",
+          "includesCreatedEdit": false,
+          "reactionGroups": [],
+          "state": "DISMISSED",
+          "commit": {
+            "oid": "5dcd47fb210a9ea9dc8d635683d9def86e847b0a"
+          }
+        }
+      ],
+      "state": "MERGED",
+      "title": "chore(worker): promote Products gateway methods to main",
+      "url": "https://github.com/code-corhuila/synkro-worker/pull/25",
+      "repository": "code-corhuila/synkro-worker",
+      "merge_tree": "94c8d5d65ba69c2062edbd4c25ad0d66e089f466",
+      "matches_reviewed_head_tree": true,
+      "reviewed_head_is_ancestor": true,
+      "observed_current_head_approvers": []
+    },
+    {
+      "baseRefName": "main",
+      "headRefOid": "648f054e18b54a2a824747185f2ad2512b493c38",
+      "isDraft": false,
+      "mergeCommit": {
+        "oid": "799c8250c21da4446a0c1578a18fa30a397f1001"
+      },
+      "mergeable": "UNKNOWN",
+      "mergedAt": "2026-11-02T21:07:11Z",
+      "mergedBy": {
+        "id": "U_kgDOCq-A3w",
+        "is_bot": false,
+        "login": "AsolanoT",
+        "name": "ANGEL SOLANO"
+      },
+      "reviews": [
+        {
+          "id": "PRR_kwDOUeHMpc8AAAABVlOxlQ",
+          "author": {
+            "login": "JordanRG420"
+          },
+          "authorAssociation": "COLLABORATOR",
+          "body": "",
+          "submittedAt": "2026-11-02T21:02:14Z",
+          "includesCreatedEdit": false,
+          "reactionGroups": [],
+          "state": "DISMISSED",
+          "commit": {
+            "oid": "648f054e18b54a2a824747185f2ad2512b493c38"
+          }
+        }
+      ],
+      "state": "MERGED",
+      "title": "chore(worker): complete reviewed Worker runtime promotion",
+      "url": "https://github.com/code-corhuila/synkro-worker/pull/26",
+      "repository": "code-corhuila/synkro-worker",
+      "merge_tree": "16b31e7815b1b91fc932a02273921873ff031f27",
+      "matches_reviewed_head_tree": true,
+      "reviewed_head_is_ancestor": true,
+      "observed_current_head_approvers": []
+    },
+    {
+      "baseRefName": "develop",
+      "headRefOid": "eaa014cd083d603ee565e3b4dd5c2f89728b7f18",
+      "isDraft": false,
+      "mergeCommit": {
+        "oid": "6cc14c4c78274d8360c587b59ad57bc57da2dcf2"
+      },
+      "mergeable": "UNKNOWN",
+      "mergedAt": "2026-11-02T21:08:10Z",
+      "mergedBy": {
+        "id": "U_kgDOCq-A3w",
+        "is_bot": false,
+        "login": "AsolanoT",
+        "name": "ANGEL SOLANO"
+      },
+      "reviews": [
+        {
+          "id": "PRR_kwDOUeHNoM8AAAABVlObwg",
+          "author": {
+            "login": "JordanRG420"
+          },
+          "authorAssociation": "COLLABORATOR",
+          "body": "",
+          "submittedAt": "2026-11-02T21:01:47Z",
+          "includesCreatedEdit": false,
+          "reactionGroups": [],
+          "state": "APPROVED",
+          "commit": {
+            "oid": "eaa014cd083d603ee565e3b4dd5c2f89728b7f18"
+          }
+        }
+      ],
+      "state": "MERGED",
+      "title": "fix(infra): preserve portal failure phases and browser isolation",
+      "url": "https://github.com/code-corhuila/synkro-infra-postgres/pull/40",
+      "repository": "code-corhuila/synkro-infra-postgres",
+      "merge_tree": "798c0e188a4cd222713dbddaeb44575e91f2107b",
+      "matches_reviewed_head_tree": true,
+      "reviewed_head_is_ancestor": true,
+      "observed_current_head_approvers": [
+        "JordanRG420"
+      ]
+    },
+    {
+      "baseRefName": "qa",
+      "headRefOid": "4522a3e8dd49078bf8849d85d919ed9f64476bac",
+      "isDraft": false,
+      "mergeCommit": {
+        "oid": "d6b40425f4cdba4d92ae6e95ef4178edd34e6e74"
+      },
+      "mergeable": "UNKNOWN",
+      "mergedAt": "2026-11-02T21:08:23Z",
+      "mergedBy": {
+        "id": "U_kgDOCq-A3w",
+        "is_bot": false,
+        "login": "AsolanoT",
+        "name": "ANGEL SOLANO"
+      },
+      "reviews": [
+        {
+          "id": "PRR_kwDOUeHNoM8AAAABVlN9wQ",
+          "author": {
+            "login": "JordanRG420"
+          },
+          "authorAssociation": "COLLABORATOR",
+          "body": "",
+          "submittedAt": "2026-11-02T21:01:11Z",
+          "includesCreatedEdit": false,
+          "reactionGroups": [],
+          "state": "APPROVED",
+          "commit": {
+            "oid": "4522a3e8dd49078bf8849d85d919ed9f64476bac"
+          }
+        }
+      ],
+      "state": "MERGED",
+      "title": "chore(infra): promote verified portal diagnostics to qa",
+      "url": "https://github.com/code-corhuila/synkro-infra-postgres/pull/41",
+      "repository": "code-corhuila/synkro-infra-postgres",
+      "merge_tree": "798c0e188a4cd222713dbddaeb44575e91f2107b",
+      "matches_reviewed_head_tree": true,
+      "reviewed_head_is_ancestor": true,
+      "observed_current_head_approvers": [
+        "JordanRG420"
+      ]
+    },
+    {
+      "baseRefName": "main",
+      "headRefOid": "e5403880b3a84f9d2d5b68b34177c814a8f84727",
+      "isDraft": false,
+      "mergeCommit": {
+        "oid": "fc40ed745db23b89734ee2f45201c2594a3c5839"
+      },
+      "mergeable": "UNKNOWN",
+      "mergedAt": "2026-11-02T21:08:37Z",
+      "mergedBy": {
+        "id": "U_kgDOCq-A3w",
+        "is_bot": false,
+        "login": "AsolanoT",
+        "name": "ANGEL SOLANO"
+      },
+      "reviews": [
+        {
+          "id": "PRR_kwDOUeHNoM8AAAABVlNx2Q",
+          "author": {
+            "login": "JordanRG420"
+          },
+          "authorAssociation": "COLLABORATOR",
+          "body": "",
+          "submittedAt": "2026-11-02T21:00:58Z",
+          "includesCreatedEdit": false,
+          "reactionGroups": [],
+          "state": "APPROVED",
+          "commit": {
+            "oid": "e5403880b3a84f9d2d5b68b34177c814a8f84727"
+          }
+        }
+      ],
+      "state": "MERGED",
+      "title": "chore(infra): promote verified portal diagnostics to main",
+      "url": "https://github.com/code-corhuila/synkro-infra-postgres/pull/42",
+      "repository": "code-corhuila/synkro-infra-postgres",
+      "merge_tree": "798c0e188a4cd222713dbddaeb44575e91f2107b",
+      "matches_reviewed_head_tree": true,
+      "reviewed_head_is_ancestor": true,
+      "observed_current_head_approvers": [
+        "JordanRG420"
+      ]
+    },
+    {
+      "baseRefName": "main",
+      "headRefOid": "ebaad7085ad187575902414486537899ce672395",
+      "isDraft": false,
+      "mergeCommit": null,
+      "mergeable": "MERGEABLE",
+      "mergedAt": null,
+      "mergedBy": null,
+      "reviews": [
+        {
+          "id": "PRR_kwDOT87fjM8AAAABVlU5Fw",
+          "author": {
+            "login": "JordanRG420"
+          },
+          "authorAssociation": "COLLABORATOR",
+          "body": "",
+          "submittedAt": "2026-11-02T21:10:15Z",
+          "includesCreatedEdit": false,
+          "reactionGroups": [],
+          "state": "APPROVED",
+          "commit": {
+            "oid": "ebaad7085ad187575902414486537899ce672395"
+          }
+        }
+      ],
+      "state": "OPEN",
+      "title": "docs(delivery): reconcile exact-root independent acceptance",
+      "url": "https://github.com/code-corhuila/synkro-docs/pull/290",
+      "repository": "code-corhuila/synkro-docs"
+    }
+  ],
+  "refs": {
+    "synkro-infra-postgres": {
+      "develop": {
+        "commit": "6cc14c4c78274d8360c587b59ad57bc57da2dcf2",
+        "tree": "798c0e188a4cd222713dbddaeb44575e91f2107b"
+      },
+      "qa": {
+        "commit": "d6b40425f4cdba4d92ae6e95ef4178edd34e6e74",
+        "tree": "798c0e188a4cd222713dbddaeb44575e91f2107b"
+      },
+      "main": {
+        "commit": "fc40ed745db23b89734ee2f45201c2594a3c5839",
+        "tree": "798c0e188a4cd222713dbddaeb44575e91f2107b"
+      },
+      "v_tags_observed": []
+    },
+    "synkro-worker": {
+      "qa": {
+        "commit": "82891eeb0c8560eedf149336366746b14289cb3f",
+        "tree": "16b31e7815b1b91fc932a02273921873ff031f27"
+      },
+      "main": {
+        "commit": "799c8250c21da4446a0c1578a18fa30a397f1001",
+        "tree": "16b31e7815b1b91fc932a02273921873ff031f27"
+      },
+      "v_tags_observed": []
+    },
+    "synkro-docs": {
+      "main": {
+        "commit": "278b084ca1af7ceb7396da203e17b3bc35f32415",
+        "tree": "7c3da3682504dd4e4ba93ef667398c916bc90f5d"
+      }
+    }
+  },
+  "checks": {
+    "seven_prs_merged_in_order_to_expected_permanent_branches": true,
+    "all_seven_merge_trees_equal_reviewed_head_trees": true,
+    "all_seven_reviewed_heads_preserved_in_ancestry": true,
+    "infra_three_permanent_branch_trees_equal": true,
+    "infra_delta_from_executed_root_is_evidence_only": true,
+    "infra_lock_unchanged": true,
+    "all_published_evidence_hashes_match": true,
+    "worker_main_tree_equals_qa_and_selected_candidate": true,
+    "docs290_open_pending_merge": true
+  },
+  "review_gaps": [
+    {
+      "repository": "code-corhuila/synkro-worker",
+      "pr": 23,
+      "gap": "No ariel5253 APPROVED review observed; merger identity is recorded separately"
+    },
+    {
+      "repository": "code-corhuila/synkro-worker",
+      "pr": 24,
+      "gap": "No active head APPROVED review; observed Jordan review is DISMISSED"
+    },
+    {
+      "repository": "code-corhuila/synkro-worker",
+      "pr": 24,
+      "gap": "No ariel5253 APPROVED review observed; merger identity is recorded separately"
+    },
+    {
+      "repository": "code-corhuila/synkro-worker",
+      "pr": 25,
+      "gap": "No active head APPROVED review; observed Jordan review is DISMISSED"
+    },
+    {
+      "repository": "code-corhuila/synkro-worker",
+      "pr": 25,
+      "gap": "No ariel5253 APPROVED review observed; merger identity is recorded separately"
+    },
+    {
+      "repository": "code-corhuila/synkro-worker",
+      "pr": 26,
+      "gap": "No active head APPROVED review; observed Jordan review is DISMISSED"
+    },
+    {
+      "repository": "code-corhuila/synkro-worker",
+      "pr": 26,
+      "gap": "No ariel5253 APPROVED review observed; merger identity is recorded separately"
+    },
+    {
+      "repository": "code-corhuila/synkro-infra-postgres",
+      "pr": 42,
+      "gap": "No ariel5253 APPROVED review observed; merger identity is recorded separately"
+    }
+  ],
+  "content_status": "PASS",
+  "approval_status": "Review gaps recorded; merge existence does not establish review compliance"
+}

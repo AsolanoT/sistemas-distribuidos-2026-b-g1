@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "scope": "Actually checked the documented Git clone/selection/bundle import route in a new private clone. No dependency fetcher, runtime suite or Docker was executed.",
+  "selected_publication": "fc40ed745db23b89734ee2f45201c2594a3c5839",
+  "imported_candidate": "1860d22ba026a1ccb67cf5dfa02bfcbc5db5b593",
+  "tree": "88fe440076d38b8191dfdb2e301e9a221bb6ca12",
+  "lock_sha256": "241eae7136c23f96c336959c39ffba184f16351bb768e873cc6beccaf5a56c28",
+  "candidate_worktree_clean": true
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "name": "synkro-auth-api",
+    "qa_merge": "52b760f3ea1c87fe6de010b1d9fbff760d974416",
+    "qa_head": "c9c1410e4c32aebbbdf01cd546835c221e76fe02",
+    "tree": "841c8536141f83bfdbf60fb4fb372ad5c6c65d2a",
+    "reviewed_develop": "ec46b78c52c988232131f6e8d9e86aa91685a7fc",
+    "main_unchanged": "e3ea374fbfb428e2583b5a776295e60b0e229696"
+  },
+  {
+    "name": "synkro-sales-portal",
+    "qa_merge": "d71d5aba0b3356c6e6c3e28324549842bba221df",
+    "qa_head": "5da98e5d936b7a6a366164cd786c4efcc9ec6884",
+    "tree": "7574bd658da20547bfba0f767d2e7a6a16d689fc",
+    "reviewed_develop": "d51885f3d6d605a57156693ace7d46e27b77f94e",
+    "main_unchanged": "179dcf5a3bdd2b5fa09d4602cacf61c3a41e761e"
+  },
+  {
+    "name": "synkro-front",
+    "qa_merge": "cc07fa69775ca599eb77ff4a0655c8b1dd9e02e7",
+    "qa_head": "2b3b39a5b378bb4b9573fabd7abac528c36d2149",
+    "tree": "0e86b6712a3ba38d15a74115ccad23b918f7ebec",
+    "reviewed_develop": "02832db931e1e0fed219713f22654138b2e75d35",
+    "main_unchanged": "c43d024790cfc6345ddd266c04e6967a8d035702"
+  },
+  {
+    "name": "synkro-auth-portal",
+    "qa_merge": "7115126dbfc9c30f37c962b555a0cc20835db4a4",
+    "qa_head": "42f569e22ffc7f85e8917874a0fdbcf27bc2b6ee",
+    "tree": "ddf1bf9e84d5ca658dbc6042beca14af383a72b0",
+    "reviewed_develop": "5e3ac4591061c657f871ce5ede4d316029e809f2",
+    "main_unchanged": "15f7334d33822aaace24ec25fa1a1097a43dbad0"
+  }
+]

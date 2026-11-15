@@ -1,0 +1,13 @@
+{
+  "outer_run_id": "run-3728f040d4de4b96afd9947790be3553",
+  "root_revision": "6b6bec03755508abfd5293ddb72242933ff281a0",
+  "scope": "full",
+  "selected_suites": [],
+  "daemon_image": "docker:29-dind",
+  "outer_cleanup": "PASSED",
+  "cache_volume": "synkro-isolated-cache-inf06-20261102",
+  "runner_image_id": "sha256:e8b441e9ebd901c66938800595ffd90bc8a5bf10cebeab4d0ad192ab1987cd23",
+  "export": {
+    "status": "NOT RUN"
+  }
+}

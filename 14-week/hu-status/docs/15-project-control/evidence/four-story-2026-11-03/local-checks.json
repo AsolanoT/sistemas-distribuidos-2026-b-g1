@@ -1,0 +1,67 @@
+[
+  {
+    "name": "synkro-sales-portal",
+    "operation": "coverage",
+    "exit_code": 0
+  },
+  {
+    "name": "synkro-sales-portal",
+    "operation": "lint",
+    "exit_code": 0
+  },
+  {
+    "name": "synkro-sales-portal",
+    "operation": "build",
+    "exit_code": 0
+  },
+  {
+    "name": "synkro-sales-portal",
+    "operation": "compiled",
+    "exit_code": 0
+  },
+  {
+    "name": "synkro-front",
+    "operation": "coverage",
+    "exit_code": 0
+  },
+  {
+    "name": "synkro-front",
+    "operation": "lint",
+    "exit_code": 0
+  },
+  {
+    "name": "synkro-front",
+    "operation": "build",
+    "exit_code": 0
+  },
+  {
+    "name": "synkro-front",
+    "operation": "compiled",
+    "exit_code": 0
+  },
+  {
+    "name": "synkro-auth-portal",
+    "operation": "coverage",
+    "exit_code": 0
+  },
+  {
+    "name": "synkro-auth-portal",
+    "operation": "lint",
+    "exit_code": 0
+  },
+  {
+    "name": "synkro-auth-portal",
+    "operation": "build",
+    "exit_code": 0
+  },
+  {
+    "name": "synkro-auth-portal",
+    "operation": "compiled",
+    "exit_code": 0
+  },
+  {
+    "name": "synkro-infra-postgres",
+    "operation": "discover",
+    "exit_code": 0
+  }
+]

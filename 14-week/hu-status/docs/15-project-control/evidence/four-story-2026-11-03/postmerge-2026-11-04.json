@@ -1,0 +1,98 @@
+{
+  "date": "2026-11-04 America/Bogota",
+  "observed_utc": "2026-11-05T03:25:33.670748+00:00",
+  "main_prs": [
+    {
+      "repository": "synkro-auth-api",
+      "number": 40,
+      "url": "https://github.com/code-corhuila/synkro-auth-api/pull/40",
+      "head": "9f34dc79b2d7134adc943b963de831e3f4623574",
+      "merged_at": "2026-11-05T03:19:06Z",
+      "merge": "6175808b80c77a5513b1aa78a8983f9f221ae1a2",
+      "draft": false,
+      "tree": "841c8536141f83bfdbf60fb4fb372ad5c6c65d2a"
+    },
+    {
+      "repository": "synkro-sales-portal",
+      "number": 49,
+      "url": "https://github.com/code-corhuila/synkro-sales-portal/pull/49",
+      "head": "ce10f829c2c274dbcf2399fd1a61458d4804771f",
+      "merged_at": "2026-11-05T03:20:04Z",
+      "merge": "74fa0a15e32a686e61623f3e123fe11e586fb82a",
+      "draft": false,
+      "tree": "a5cd614dd9b34d1dea9dfd303bd940a559299887"
+    },
+    {
+      "repository": "synkro-sales-portal",
+      "number": 50,
+      "url": "https://github.com/code-corhuila/synkro-sales-portal/pull/50",
+      "head": "7c08f4430168adda9a882b9970049559a0b44155",
+      "merged_at": null,
+      "merge": null,
+      "draft": false,
+      "tree": "7574bd658da20547bfba0f767d2e7a6a16d689fc"
+    },
+    {
+      "repository": "synkro-front",
+      "number": 46,
+      "url": "https://github.com/code-corhuila/synkro-front/pull/46",
+      "head": "84f3d894e7c7030f441227aab89ac1abd76fa49a",
+      "merged_at": "2026-11-05T03:21:11Z",
+      "merge": "841403d56442c86be7882f7e06de5d1fcc65a127",
+      "draft": false,
+      "tree": "0e86b6712a3ba38d15a74115ccad23b918f7ebec"
+    },
+    {
+      "repository": "synkro-auth-portal",
+      "number": 14,
+      "url": "https://github.com/code-corhuila/synkro-auth-portal/pull/14",
+      "head": "c2f62cf01a3619159a8e839ae0501a726bedbce4",
+      "merged_at": "2026-11-05T03:22:10Z",
+      "merge": "f086bc99758035a35f5c1b790f0fea7ee604c6ac",
+      "draft": false,
+      "tree": "bef2a43b6a931c714d7e5c99457a2e6c4c067421"
+    },
+    {
+      "repository": "synkro-auth-portal",
+      "number": 15,
+      "url": "https://github.com/code-corhuila/synkro-auth-portal/pull/15",
+      "head": "5d5fd0c65cccc0f6f94982f88ee645aac00ddc1d",
+      "merged_at": null,
+      "merge": null,
+      "draft": false,
+      "tree": "07e943ec185fddf0b72a4702a9d58008c90a67a6"
+    },
+    {
+      "repository": "synkro-auth-portal",
+      "number": 16,
+      "url": "https://github.com/code-corhuila/synkro-auth-portal/pull/16",
+      "head": "a953f22e64b8faf0acdfeaba20d5d1451e842740",
+      "merged_at": null,
+      "merge": null,
+      "draft": true,
+      "tree": "ddf1bf9e84d5ca658dbc6042beca14af383a72b0"
+    },
+    {
+      "repository": "synkro-infra-postgres",
+      "number": 45,
+      "url": "https://github.com/code-corhuila/synkro-infra-postgres/pull/45",
+      "head": "a60fb579f692eba75a06f7231dc6fa80be938b1c",
+      "merged_at": "2026-11-05T03:22:25Z",
+      "merge": "13ce7d1b837ff8578cc9243d23afb7b89548c856",
+      "draft": false,
+      "tree": "5194602643e01aa14f8f9305c14b8c999f5c9bfc"
+    }
+  ],
+  "infra_qa": {
+    "number": 44,
+    "merged_at": "2026-11-04T03:28:46Z",
+    "merge": "100f14d77afbad312ea9c36b9fd52191b9402610"
+  },
+  "scope": "GitHub merge/tree audit only; prior QA runtime results are retained, no new main runtime run",
+  "pending_order": [
+    "synkro-sales-portal#50",
+    "synkro-auth-portal#15",
+    "synkro-auth-portal#16"
+  ],
+  "root_lock_note": "Infra main already selects the full Sales and Auth portal release candidates; their final selected commits are not yet contained in those permanent main branches. Complete pending integrations; no rollback or lock repin performed."
+}

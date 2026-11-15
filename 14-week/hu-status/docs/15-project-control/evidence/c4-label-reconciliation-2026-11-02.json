@@ -1,0 +1,19 @@
+[
+  {
+    "source": "08-uml/diagrams/source/c4-01-context.drawio",
+    "export": "08-uml/diagrams/exports/c4-01-context.svg",
+    "xml_valid": true,
+    "geometry_unchanged": true,
+    "embedded_editable_model_updated": false,
+    "labels_reconciliation_date": "2026-11-02"
+  },
+  {
+    "source": "08-uml/diagrams/source/c4-02-containers.drawio",
+    "export": "08-uml/diagrams/exports/c4-02-containers.svg",
+    "xml_valid": true,
+    "geometry_unchanged": false,
+    "embedded_editable_model_updated": true,
+    "bounded_layout_change": "root_status note shifted up 10 pixels in source/export/embedded model to clear system title; other geometry unchanged",
+    "delivered_edge_style": "Worker-to-Products edge now uses delivered SERVICE-call color in source, export and embedded model"
+  }
+]

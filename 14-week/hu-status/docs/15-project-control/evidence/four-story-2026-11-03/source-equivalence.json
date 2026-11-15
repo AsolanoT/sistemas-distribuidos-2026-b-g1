@@ -1,0 +1,64 @@
+{
+  "applications": [
+    {
+      "repository": "synkro-auth-api",
+      "qa_revision": "c9c1410e4c32aebbbdf01cd546835c221e76fe02",
+      "qa_merge": "52b760f3ea1c87fe6de010b1d9fbff760d974416",
+      "qa_tree": "841c8536141f83bfdbf60fb4fb372ad5c6c65d2a",
+      "main_candidate": "9f34dc79b2d7134adc943b963de831e3f4623574",
+      "main_tree": "841c8536141f83bfdbf60fb4fb372ad5c6c65d2a",
+      "equal": true
+    },
+    {
+      "repository": "synkro-sales-portal",
+      "qa_revision": "5da98e5d936b7a6a366164cd786c4efcc9ec6884",
+      "qa_merge": "d71d5aba0b3356c6e6c3e28324549842bba221df",
+      "qa_tree": "7574bd658da20547bfba0f767d2e7a6a16d689fc",
+      "main_candidate": "7c08f4430168adda9a882b9970049559a0b44155",
+      "main_tree": "7574bd658da20547bfba0f767d2e7a6a16d689fc",
+      "equal": true
+    },
+    {
+      "repository": "synkro-front",
+      "qa_revision": "2b3b39a5b378bb4b9573fabd7abac528c36d2149",
+      "qa_merge": "cc07fa69775ca599eb77ff4a0655c8b1dd9e02e7",
+      "qa_tree": "0e86b6712a3ba38d15a74115ccad23b918f7ebec",
+      "main_candidate": "84f3d894e7c7030f441227aab89ac1abd76fa49a",
+      "main_tree": "0e86b6712a3ba38d15a74115ccad23b918f7ebec",
+      "equal": true
+    },
+    {
+      "repository": "synkro-auth-portal",
+      "qa_revision": "42f569e22ffc7f85e8917874a0fdbcf27bc2b6ee",
+      "qa_merge": "7115126dbfc9c30f37c962b555a0cc20835db4a4",
+      "qa_tree": "ddf1bf9e84d5ca658dbc6042beca14af383a72b0",
+      "main_candidate": "a953f22e64b8faf0acdfeaba20d5d1451e842740",
+      "main_tree": "ddf1bf9e84d5ca658dbc6042beca14af383a72b0",
+      "equal": true
+    }
+  ],
+  "qa_root": "c0b3a15517cf5e35082ffed47b4140e206dc15ce",
+  "main_root": "a60fb579f692eba75a06f7231dc6fa80be938b1c",
+  "root_changed_paths": [
+    "dependencies.lock.json",
+    "docs/four-story-qa-selection.md"
+  ],
+  "main_lock_sha256": "cf9884875f16334e15d90af561d41a45250072a0a0680fbcfe4ea9b921e57deb",
+  "unchanged_owner_entries": [
+    "synkro-infra-mongo",
+    "synkro-auth-db",
+    "synkro-products-db",
+    "synkro-customers-db",
+    "synkro-sales-db",
+    "synkro-customers-api",
+    "synkro-products-api",
+    "synkro-sales-api",
+    "synkro-workflow",
+    "synkro-worker",
+    "synkro-api-gateway",
+    "synkro-customers-portal",
+    "synkro-products-portal"
+  ],
+  "sales_db_revision": "344d917264bbb5ad17c40d2e3a33f217a7a94866",
+  "full_main_runtime_executed": false
+}

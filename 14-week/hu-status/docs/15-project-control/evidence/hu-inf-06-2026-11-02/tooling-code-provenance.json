@@ -1,0 +1,28 @@
+{
+  "working_branch": "feat/verify-sales-persistence-and-review",
+  "working_base": "6cc14c4c78274d8360c587b59ad57bc57da2dcf2",
+  "comparison_execution_roots": [
+    "31ddb731679a52fca52dacda043e571e29d14665",
+    "5dd8098adb3684ebf35a543ba5c63ff42d48083b"
+  ],
+  "changed_code_and_test_files_byte_identical": true,
+  "sha256_by_path": {
+    "scripts/inf06_launch.py": "a6e5843f52606a7d5f853c3eda3018b31f3ad7f93f095c164cf3fbbf71999e46",
+    "scripts/verify_local.py": "40e144b06988a6568950530a8dc3921e543190bec16dc322bdf6f23ee5222c97",
+    "tests/fixtures/inf02-historical-dependencies.lock.json": "241eae7136c23f96c336959c39ffba184f16351bb768e873cc6beccaf5a56c28",
+    "tests/full_composition.py": "557ecae925b0f218424852e69edca284ebb2aac5f01b9338b349cce09d903f10",
+    "tests/inf06_review.py": "057bedf9486fa44acf69f74062dcf82097213d0058a40c03fab3e4b6cf1d2d73",
+    "tests/inf06_sales_persistence.py": "08e67ed6100c12266d81a9de4bc724146ca22c1df2859eb07a16f14f5678e5b4",
+    "tests/isolated/isolated_support.py": "f6fb25c9f7e952a9fad8db296be1ad175ea61ad1f9d281a94f88e745770bc3d6",
+    "tests/isolated/run.py": "27ca274db91c1c2240dd132d1dcea0d9028c80f28d9dfd6c2deaede624a80192",
+    "tests/test_final_composition_lock.py": "65697850c64db2daba9f953f19241765a2817b518800f01d2e285e8e96a29ac5",
+    "tests/test_full_composition_cors.py": "67319bae4edc243410f551520da72a103712b719872df087c62160c879d17d14",
+    "tests/test_inf06_launch.py": "014e7b0bc639069257e20f19287cc8c4141508864b6b086f145ce96a3094ec5c",
+    "tests/test_inf06_review.py": "1f5475f26b636c9a0fc018d0e428b61d3e1cee0655e9c113e21450e8e529b5e4",
+    "tests/test_inf06_sales_persistence.py": "bc48aef7429ca3b127cdf11e5fd10b0bfe7546409d1184a49af3ad4387fe8641"
+  },
+  "unit_tests": 362,
+  "unit_skips": 2,
+  "unit_result": "PASSED",
+  "unit_seconds": 88.922
+}

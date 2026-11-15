@@ -1,0 +1,7 @@
+{
+  "root": "18502f34070b0468dd563872ac8bbf09a24c7988",
+  "product_root": "c0b3a15517cf5e35082ffed47b4140e206dc15ce",
+  "lock_sha256": "b742a6e593b47cbec9a995220274e83ea8b8f9d928040e9963b9fee097f85da5",
+  "scope": "Separate private verification harness; same immutable QA owner pins; not product changes",
+  "pre_execution_harness_refinement": "Before first extension execution, use the actual Host heading Panel for the negative guard assertion; full product validation sources and dependency lock unchanged"
+}

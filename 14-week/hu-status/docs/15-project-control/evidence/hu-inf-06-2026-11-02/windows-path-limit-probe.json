@@ -1,0 +1,18 @@
+{
+  "failing_path_length": 273,
+  "ordinary_access": {
+    "type": "FileNotFoundError",
+    "winerror": 3
+  },
+  "extended_access": "PASSED",
+  "probe_cleanup": "PASSED",
+  "short_parent_maximum_snapshot_path": {
+    "characters": 250,
+    "file": "synkro-auth-api/auth-adapters/src/test/java/co/edu/corhuila/synkro/auth/adapter/out/persistence/jdbc/RefreshRotationVersusReuseRevocationIntegrationTest.java"
+  },
+  "git_only_staging_maximum": {
+    "characters": 274,
+    "file": "synkro-auth-api/auth-adapters/src/test/java/co/edu/corhuila/synkro/auth/adapter/out/persistence/jdbc/RefreshRotationVersusReuseRevocationIntegrationTest.java",
+    "handling": "Git uses core.longpaths=true; Python renames the shallow stage directory, not its deep files"
+  }
+}

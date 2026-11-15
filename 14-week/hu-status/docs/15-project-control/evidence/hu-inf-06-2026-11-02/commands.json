@@ -1,0 +1,138 @@
+{
+  "representation": "Source/interpreter paths replaced by named source-restoration aliases; flags and revisions unchanged. Literal invocations retained privately.",
+  "invocations": [
+    {
+      "selection": "main-canonical",
+      "source_alias": "main-canonical",
+      "root_revision": "6b6bec03755508abfd5293ddb72242933ff281a0",
+      "normalized_argv": [
+        "python",
+        "-X",
+        "utf8",
+        "tests/isolated/run.py",
+        "--source-workspace",
+        "restored-selection:main-canonical",
+        "--root-revision",
+        "6b6bec03755508abfd5293ddb72242933ff281a0",
+        "--scope",
+        "full",
+        "--cache-volume",
+        "synkro-isolated-cache-inf06-20261102",
+        "--timeout",
+        "12000",
+        "--warm"
+      ]
+    },
+    {
+      "selection": "develop-all-heads",
+      "source_alias": "develop-all-heads",
+      "root_revision": "dc7ef8b7c44bc68a665af5d2a43ba6ca1fe4e48a",
+      "normalized_argv": [
+        "python",
+        "-X",
+        "utf8",
+        "tests/isolated/run.py",
+        "--source-workspace",
+        "restored-selection:develop-all-heads",
+        "--root-revision",
+        "dc7ef8b7c44bc68a665af5d2a43ba6ca1fe4e48a",
+        "--scope",
+        "full",
+        "--cache-volume",
+        "synkro-isolated-cache-inf06-20261102",
+        "--timeout",
+        "12000"
+      ]
+    },
+    {
+      "selection": "develop-compatible",
+      "source_alias": "develop-compatible",
+      "root_revision": "557454f5f46371a91a274b1cb07e84cf0453b09f",
+      "normalized_argv": [
+        "python",
+        "-X",
+        "utf8",
+        "tests/isolated/run.py",
+        "--source-workspace",
+        "restored-selection:develop-compatible",
+        "--root-revision",
+        "557454f5f46371a91a274b1cb07e84cf0453b09f",
+        "--scope",
+        "full",
+        "--cache-volume",
+        "synkro-isolated-cache-inf06-20261102",
+        "--timeout",
+        "12000"
+      ]
+    },
+    {
+      "selection": "main-supplemental",
+      "source_alias": "main-supplemental",
+      "root_revision": "31ddb731679a52fca52dacda043e571e29d14665",
+      "normalized_argv": [
+        "python",
+        "-X",
+        "utf8",
+        "tests/isolated/run.py",
+        "--source-workspace",
+        "restored-selection:main-supplemental",
+        "--root-revision",
+        "31ddb731679a52fca52dacda043e571e29d14665",
+        "--scope",
+        "available",
+        "--supplement",
+        "sales-persistence",
+        "--cache-volume",
+        "synkro-isolated-cache-inf06-20261102",
+        "--timeout",
+        "12000"
+      ]
+    },
+    {
+      "selection": "develop-supplemental",
+      "source_alias": "develop-supplemental",
+      "root_revision": "5dd8098adb3684ebf35a543ba5c63ff42d48083b",
+      "normalized_argv": [
+        "python",
+        "-X",
+        "utf8",
+        "tests/isolated/run.py",
+        "--source-workspace",
+        "restored-selection:develop-supplemental",
+        "--root-revision",
+        "5dd8098adb3684ebf35a543ba5c63ff42d48083b",
+        "--scope",
+        "available",
+        "--supplement",
+        "sales-persistence",
+        "--cache-volume",
+        "synkro-isolated-cache-inf06-20261102",
+        "--timeout",
+        "12000"
+      ]
+    },
+    {
+      "selection": "main-supplemental",
+      "source_alias": "main-supplemental",
+      "root_revision": "31ddb731679a52fca52dacda043e571e29d14665",
+      "normalized_argv": [
+        "python",
+        "-X",
+        "utf8",
+        "tests/isolated/run.py",
+        "--source-workspace",
+        "restored-selection:main-supplemental",
+        "--root-revision",
+        "31ddb731679a52fca52dacda043e571e29d14665",
+        "--scope",
+        "available",
+        "--supplement",
+        "review-main",
+        "--cache-volume",
+        "synkro-isolated-cache-inf06-20261102",
+        "--timeout",
+        "23000"
+      ]
+    }
+  ]
+}

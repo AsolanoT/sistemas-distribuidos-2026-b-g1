@@ -1,0 +1,60 @@
+{
+  "phase": "FINISHED",
+  "utc": "2026-11-03T03:30:14.097633+00:00",
+  "runs": [
+    {
+      "branch": "main",
+      "operation": "sales-persistence",
+      "root": "31ddb731679a52fca52dacda043e571e29d14665",
+      "exit_code": 2,
+      "outer_cleanup": "PASSED",
+      "export": {
+        "status": "PASSED",
+        "files": [
+          "inf06-sales-persistence-result.json",
+          "manifest.json",
+          "report.md"
+        ]
+      },
+      "outer_run_id": "run-346edbe46ed44d77820b5d6780822f23",
+      "supplement_status": "PASSED",
+      "scope": "available; never full acceptance"
+    },
+    {
+      "branch": "develop",
+      "operation": "sales-persistence",
+      "root": "5dd8098adb3684ebf35a543ba5c63ff42d48083b",
+      "exit_code": 2,
+      "outer_cleanup": "PASSED",
+      "export": {
+        "status": "PASSED",
+        "files": [
+          "inf06-sales-persistence-result.json",
+          "manifest.json",
+          "report.md"
+        ]
+      },
+      "outer_run_id": "run-353b723407444a139c858e8b7dcc0b16",
+      "supplement_status": "PASSED",
+      "scope": "available; never full acceptance"
+    },
+    {
+      "branch": "main",
+      "operation": "review-main",
+      "root": "31ddb731679a52fca52dacda043e571e29d14665",
+      "exit_code": 2,
+      "outer_cleanup": "PASSED",
+      "export": {
+        "status": "PASSED",
+        "files": [
+          "inf06-review-root-result.json",
+          "manifest.json",
+          "report.md"
+        ]
+      },
+      "outer_run_id": "run-f313a3384d224e2192cdb1300ec6d07d",
+      "supplement_status": "PASSED",
+      "scope": "available; never full acceptance"
+    }
+  ]
+}

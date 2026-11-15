@@ -1,0 +1,18 @@
+[
+  {
+    "repository": "code-corhuila/synkro-worker",
+    "tag": "v2.0.0",
+    "annotated_tag_object": "d44592189c13bc9fbbb6eefb8cf79260f5e146bf",
+    "peeled_main_commit": "799c8250c21da4446a0c1578a18fa30a397f1001",
+    "tree": "16b31e7815b1b91fc932a02273921873ff031f27",
+    "release": "https://github.com/code-corhuila/synkro-worker/releases/tag/v2.0.0"
+  },
+  {
+    "repository": "code-corhuila/synkro-infra-postgres",
+    "tag": "v2.0.0",
+    "annotated_tag_object": "a19a5f7464baf11fbf1db468a58c93fe6d5472fc",
+    "peeled_main_commit": "fc40ed745db23b89734ee2f45201c2594a3c5839",
+    "tree": "798c0e188a4cd222713dbddaeb44575e91f2107b",
+    "release": "https://github.com/code-corhuila/synkro-infra-postgres/releases/tag/v2.0.0"
+  }
+]

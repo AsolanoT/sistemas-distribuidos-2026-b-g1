@@ -1,0 +1,280 @@
+{
+  "cleanup": "PASSED",
+  "controls": {
+    "E2E-02": {
+      "applied": true,
+      "first_response": "RUNNING",
+      "kind": "controlled-fixture",
+      "pause_seconds": 1.15,
+      "paused": true,
+      "reason": null,
+      "resumed": true,
+      "service": "synkro-sales-api",
+      "workflow_response_timeout_ms": 1
+    }
+  },
+  "dependencies": {
+    "synkro-api-gateway": "5e5c3d5bdd67ae8c20eba2eaf2241d43a67adcde",
+    "synkro-auth-api": "e3ea374fbfb428e2583b5a776295e60b0e229696",
+    "synkro-auth-db": "6c8270372adca0bee7a6e62a8f14c33a9d8977e5",
+    "synkro-auth-portal": "15f7334d33822aaace24ec25fa1a1097a43dbad0",
+    "synkro-customers-api": "28caff4f2d4c5e562416db7400061675e4b6766b",
+    "synkro-customers-db": "4c24733e812adec24658fbce9d8518eda52adda4",
+    "synkro-customers-portal": "4208839dad3ccfb8eeb4feff12352c8e4cd73695",
+    "synkro-front": "c43d024790cfc6345ddd266c04e6967a8d035702",
+    "synkro-infra-mongo": "8662cbd8a5cd238bcc80e10366491ddf97928fb2",
+    "synkro-products-api": "8c04934ae5b51417a0b88506cc59734ef7913e64",
+    "synkro-products-db": "043e485d16018fc4fb4cd60694c2a521c143ddbd",
+    "synkro-products-portal": "3a819f8c4bfd8b9205efee3848f5cbf5461960b1",
+    "synkro-sales-api": "1a27d3e093685afc685072c6d0f0657a49099189",
+    "synkro-sales-db": "344d917264bbb5ad17c40d2e3a33f217a7a94866",
+    "synkro-sales-portal": "179dcf5a3bdd2b5fa09d4602cacf61c3a41e761e",
+    "synkro-worker": "799c8250c21da4446a0c1578a18fa30a397f1001",
+    "synkro-workflow": "09a193866f05f3714a0bd1ad6d7559a9f00b3611"
+  },
+  "environment": {
+    "browser": "chromium",
+    "browser_exit_code": 0,
+    "browser_handshake_acknowledged": true,
+    "execution": "e79947640c394d79888663a61e00a466",
+    "origin": "http://localhost:5173",
+    "project": "synkro-infra-test-e79947640c394d79888663a61e00a466-source"
+  },
+  "format": 1,
+  "lock_sha256": "7bd6985a0c7a0242fb90e8104ca3171d1b40ed38f861a2ac527dd2582c48f1f2",
+  "method": "Real browser to real Gateway, Workflow, Customers, Products and Sales; no intercepted responses",
+  "root_sha": "6b6bec03755508abfd5293ddb72242933ff281a0",
+  "sales_portal": {
+    "feature": "HU-VEN-12",
+    "reason": "HU-VEN-12 markers present in the pinned synkro-sales-portal",
+    "revision": "179dcf5a3bdd2b5fa09d4602cacf61c3a41e761e",
+    "status": "PASS"
+  },
+  "scenarios": [
+    {
+      "actual": "COMPLETED saga, one persisted sale with frozen prices, history link and composed detail",
+      "assertions": [
+        "POST body only customerId and productId/quantity lines",
+        "Idempotency-Key header present",
+        "total equals sum of frozen subtotals from Sales",
+        "customer and product names fetched from their owning APIs",
+        "stock decreased once"
+      ],
+      "expected": "Registration through Workflow completes, persists in Sales, refreshes history and shows the composed detail",
+      "http": [
+        {
+          "method": "GET",
+          "path": "/api/v1/sagas/:id",
+          "scenario": "E2E-01",
+          "status": 200
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/sales/:id",
+          "scenario": "E2E-01",
+          "status": 200
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/products/:id",
+          "scenario": "E2E-01",
+          "status": 200
+        }
+      ],
+      "id": "E2E-01",
+      "status": "PASS",
+      "title": "Successful sale: form, Workflow COMPLETED, Sales persistence, history refresh, composed detail"
+    },
+    {
+      "actual": "RUNNING on the first response (controlled fixture (Sales container paused around the first submit, Workflow response timeout 1 ms); not spontaneous behavior); 1 browser GET(s) on the same saga; COMPLETED; one POST [controlled fixture, not spontaneous behavior]",
+      "assertions": [
+        "first POST response status RUNNING",
+        "browser GET on the same saga id",
+        "terminal state COMPLETED",
+        "exactly one registration POST"
+      ],
+      "expected": "The first registration answers RUNNING, the browser follows the same saga with GET to COMPLETED, and sends a single POST",
+      "http": [],
+      "id": "E2E-02",
+      "status": "PASS",
+      "title": "RUNNING first response, follow-up GET of the same saga, COMPLETED, single POST (controlled setup when enabled)"
+    },
+    {
+      "actual": "Workflow reported COMPENSATED at reserve-stock; form kept; no sale; stock 3",
+      "assertions": [],
+      "expected": "Insufficient stock is rejected by Workflow, shown in Spanish, nothing is persisted and stock is unchanged",
+      "http": [
+        {
+          "method": "GET",
+          "path": "/api/v1/sagas/:id",
+          "scenario": "E2E-03",
+          "status": 200
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/sagas/:id",
+          "scenario": "E2E-03",
+          "status": 200
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/sales",
+          "scenario": "E2E-03",
+          "status": 200
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/products/:id",
+          "scenario": "E2E-03",
+          "status": 200
+        }
+      ],
+      "id": "E2E-03",
+      "status": "PASS",
+      "title": "Insufficient stock: Spanish rejection, no sale persisted, stock unchanged"
+    },
+    {
+      "actual": "Sales rejected the overflowing amount after the reservation; Workflow compensated; stock back to 5; no sale",
+      "assertions": [],
+      "expected": "A registration that fails after the reservation compensates and releases the stock",
+      "http": [
+        {
+          "method": "GET",
+          "path": "/api/v1/sagas/:id",
+          "scenario": "E2E-04",
+          "status": 200
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/sagas/:id",
+          "scenario": "E2E-04",
+          "status": 200
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/sales",
+          "scenario": "E2E-04",
+          "status": 200
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/products/:id",
+          "scenario": "E2E-04",
+          "status": 200
+        }
+      ],
+      "id": "E2E-04",
+      "status": "PASS",
+      "title": "Compensation after reservation: reservation released, no sale persisted"
+    },
+    {
+      "actual": "HTTP 200 with the original saga and sale; one sale; stock unchanged by the replay",
+      "assertions": [],
+      "expected": "Replaying the same request and Idempotency-Key returns the same saga and sale with no duplicate effects",
+      "http": [
+        {
+          "method": "POST",
+          "path": "/api/v1/sagas/register-sale",
+          "scenario": "E2E-05",
+          "status": 200
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/sagas/:id",
+          "scenario": "E2E-05",
+          "status": 200
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/sales",
+          "scenario": "E2E-05",
+          "status": 200
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/products/:id",
+          "scenario": "E2E-05",
+          "status": 200
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/products/:id",
+          "scenario": "E2E-05",
+          "status": 200
+        }
+      ],
+      "id": "E2E-05",
+      "status": "PASS",
+      "title": "Idempotent replay: same saga and sale, no duplicate sale or reservation"
+    },
+    {
+      "actual": "ADMIN 200, owner 200, other SALESPERSON 403 with redirect and notice, INVENTORY 403 and redirected, no credential 401, invalid credential 401, unknown sale 404",
+      "assertions": [],
+      "expected": "ADMIN and the owner can read the sale; another SALESPERSON gets 403 and a Spanish notice; INVENTORY is denied; 401 and 404 follow the contracts",
+      "http": [
+        {
+          "method": "GET",
+          "path": "/api/v1/sales/:id",
+          "scenario": "E2E-06",
+          "status": 200
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/sales/:id",
+          "scenario": "E2E-06",
+          "status": 200
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/sales/:id",
+          "scenario": "E2E-06",
+          "status": 403
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/sales/:id",
+          "scenario": "E2E-06",
+          "status": 403
+        },
+        {
+          "method": "POST",
+          "path": "/api/v1/sagas/register-sale",
+          "scenario": "E2E-06",
+          "status": 403
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/sales/:id",
+          "scenario": "E2E-06",
+          "status": 401
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/sales/:id",
+          "scenario": "E2E-06",
+          "status": 401
+        },
+        {
+          "method": "GET",
+          "path": "/api/v1/sales/:id",
+          "scenario": "E2E-06",
+          "status": 404
+        }
+      ],
+      "id": "E2E-06",
+      "status": "PASS",
+      "title": "Authorization: [REDACTED], own sale, other SALESPERSON 403, INVENTORY denied, 401, 404"
+    },
+    {
+      "actual": "Draft and filters preserved across detail, Back, Forward and the history link; no extra POST",
+      "assertions": [],
+      "expected": "Detail, Back/Forward, draft and filters preserved, no duplicate registration POST",
+      "http": [],
+      "id": "E2E-07",
+      "status": "PASS",
+      "title": "Browser navigation: detail, Back/Forward, draft and filters kept, no duplicate POST"
+    }
+  ],
+  "status": "PASS",
+  "suite": "sales-registration-browser"
+}

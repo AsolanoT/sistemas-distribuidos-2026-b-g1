@@ -1,0 +1,178 @@
+{
+  "date": "2026-11-03 America/Bogota",
+  "qa_prs": [
+    {
+      "repository": "synkro-auth-api",
+      "number": 39,
+      "url": "https://github.com/code-corhuila/synkro-auth-api/pull/39",
+      "head": "c9c1410e4c32aebbbdf01cd546835c221e76fe02",
+      "tree": "841c8536141f83bfdbf60fb4fb372ad5c6c65d2a",
+      "merged": true,
+      "merge": "52b760f3ea1c87fe6de010b1d9fbff760d974416"
+    },
+    {
+      "repository": "synkro-sales-portal",
+      "number": 47,
+      "url": "https://github.com/code-corhuila/synkro-sales-portal/pull/47",
+      "head": "d948f71534418a5096693619bff76ce8f85669b9",
+      "tree": "a5cd614dd9b34d1dea9dfd303bd940a559299887",
+      "merged": true,
+      "merge": "a8743d873b1b07019ce8ee97a8fbe8a2c7fbb425"
+    },
+    {
+      "repository": "synkro-sales-portal",
+      "number": 48,
+      "url": "https://github.com/code-corhuila/synkro-sales-portal/pull/48",
+      "head": "5da98e5d936b7a6a366164cd786c4efcc9ec6884",
+      "tree": "7574bd658da20547bfba0f767d2e7a6a16d689fc",
+      "merged": true,
+      "merge": "d71d5aba0b3356c6e6c3e28324549842bba221df"
+    },
+    {
+      "repository": "synkro-front",
+      "number": 45,
+      "url": "https://github.com/code-corhuila/synkro-front/pull/45",
+      "head": "2b3b39a5b378bb4b9573fabd7abac528c36d2149",
+      "tree": "0e86b6712a3ba38d15a74115ccad23b918f7ebec",
+      "merged": true,
+      "merge": "cc07fa69775ca599eb77ff4a0655c8b1dd9e02e7"
+    },
+    {
+      "repository": "synkro-auth-portal",
+      "number": 11,
+      "url": "https://github.com/code-corhuila/synkro-auth-portal/pull/11",
+      "head": "23f0ff79043a58faa0e5eaaf64a2aecf4f0f7e40",
+      "tree": "bef2a43b6a931c714d7e5c99457a2e6c4c067421",
+      "merged": true,
+      "merge": "7f6874756edff1e22df0a392ea835da98789ce99"
+    },
+    {
+      "repository": "synkro-auth-portal",
+      "number": 12,
+      "url": "https://github.com/code-corhuila/synkro-auth-portal/pull/12",
+      "head": "234b2955c20938dfdb016201407777f94b75bf53",
+      "tree": "07e943ec185fddf0b72a4702a9d58008c90a67a6",
+      "merged": true,
+      "merge": "4d99368b7c0e21e0600f9029914bab9d78ebe047"
+    },
+    {
+      "repository": "synkro-auth-portal",
+      "number": 13,
+      "url": "https://github.com/code-corhuila/synkro-auth-portal/pull/13",
+      "head": "42f569e22ffc7f85e8917874a0fdbcf27bc2b6ee",
+      "tree": "ddf1bf9e84d5ca658dbc6042beca14af383a72b0",
+      "merged": true,
+      "merge": "7115126dbfc9c30f37c962b555a0cc20835db4a4"
+    },
+    {
+      "repository": "synkro-infra-postgres",
+      "number": 44,
+      "url": "https://github.com/code-corhuila/synkro-infra-postgres/pull/44",
+      "head": "c0b3a15517cf5e35082ffed47b4140e206dc15ce",
+      "tree": "2430222ffea28a318bb87d36bb15355e71eace20",
+      "merged": false,
+      "merge": null
+    }
+  ],
+  "qa_decision": "The project user explicitly authorized the first seven QA merges without a reviewer and retained final Infrastructure QA PR #44 for review. This is an owner integration decision, not teammate/CODEOWNERS approval; it does not waive main approval.",
+  "main": "Unchanged; no release PR merged or new release tag published",
+  "issues": {
+    "291": "open; formal final-delivery closure pending",
+    "292": "open; formal final-delivery closure pending",
+    "293": "closed before this promotion",
+    "294": "open; formal final-delivery closure pending"
+  },
+  "docs": "PR #296 remains Draft and unmerged",
+  "ci": "Checked failing QA jobs did not start due to account billing lock; failure is retained; local acceptance is separate",
+  "main_prs": [
+    {
+      "repository": "synkro-auth-api",
+      "number": 40,
+      "url": "https://github.com/code-corhuila/synkro-auth-api/pull/40",
+      "head": "9f34dc79b2d7134adc943b963de831e3f4623574",
+      "tree": "841c8536141f83bfdbf60fb4fb372ad5c6c65d2a",
+      "base": "main",
+      "draft": true,
+      "merged": false,
+      "qa_source": "https://github.com/code-corhuila/synkro-auth-api/pull/39"
+    },
+    {
+      "repository": "synkro-sales-portal",
+      "number": 49,
+      "url": "https://github.com/code-corhuila/synkro-sales-portal/pull/49",
+      "head": "ce10f829c2c274dbcf2399fd1a61458d4804771f",
+      "tree": "a5cd614dd9b34d1dea9dfd303bd940a559299887",
+      "base": "main",
+      "draft": true,
+      "merged": false,
+      "qa_source": "https://github.com/code-corhuila/synkro-sales-portal/pull/47"
+    },
+    {
+      "repository": "synkro-sales-portal",
+      "number": 50,
+      "url": "https://github.com/code-corhuila/synkro-sales-portal/pull/50",
+      "head": "7c08f4430168adda9a882b9970049559a0b44155",
+      "tree": "7574bd658da20547bfba0f767d2e7a6a16d689fc",
+      "base": "main",
+      "draft": true,
+      "merged": false,
+      "qa_source": "https://github.com/code-corhuila/synkro-sales-portal/pull/48"
+    },
+    {
+      "repository": "synkro-front",
+      "number": 46,
+      "url": "https://github.com/code-corhuila/synkro-front/pull/46",
+      "head": "84f3d894e7c7030f441227aab89ac1abd76fa49a",
+      "tree": "0e86b6712a3ba38d15a74115ccad23b918f7ebec",
+      "base": "main",
+      "draft": true,
+      "merged": false,
+      "qa_source": "https://github.com/code-corhuila/synkro-front/pull/45"
+    },
+    {
+      "repository": "synkro-auth-portal",
+      "number": 14,
+      "url": "https://github.com/code-corhuila/synkro-auth-portal/pull/14",
+      "head": "c2f62cf01a3619159a8e839ae0501a726bedbce4",
+      "tree": "bef2a43b6a931c714d7e5c99457a2e6c4c067421",
+      "base": "main",
+      "draft": true,
+      "merged": false,
+      "qa_source": "https://github.com/code-corhuila/synkro-auth-portal/pull/11"
+    },
+    {
+      "repository": "synkro-auth-portal",
+      "number": 15,
+      "url": "https://github.com/code-corhuila/synkro-auth-portal/pull/15",
+      "head": "5d5fd0c65cccc0f6f94982f88ee645aac00ddc1d",
+      "tree": "07e943ec185fddf0b72a4702a9d58008c90a67a6",
+      "base": "main",
+      "draft": true,
+      "merged": false,
+      "qa_source": "https://github.com/code-corhuila/synkro-auth-portal/pull/12"
+    },
+    {
+      "repository": "synkro-auth-portal",
+      "number": 16,
+      "url": "https://github.com/code-corhuila/synkro-auth-portal/pull/16",
+      "head": "a953f22e64b8faf0acdfeaba20d5d1451e842740",
+      "tree": "ddf1bf9e84d5ca658dbc6042beca14af383a72b0",
+      "base": "main",
+      "draft": true,
+      "merged": false,
+      "qa_source": "https://github.com/code-corhuila/synkro-auth-portal/pull/13"
+    },
+    {
+      "repository": "synkro-infra-postgres",
+      "number": 45,
+      "url": "https://github.com/code-corhuila/synkro-infra-postgres/pull/45",
+      "head": "a60fb579f692eba75a06f7231dc6fa80be938b1c",
+      "tree": "5194602643e01aa14f8f9305c14b8c999f5c9bfc",
+      "base": "main",
+      "draft": true,
+      "merged": false,
+      "qa_source": "https://github.com/code-corhuila/synkro-infra-postgres/pull/44",
+      "lock_sha256": "cf9884875f16334e15d90af561d41a45250072a0a0680fbcfe4ea9b921e57deb"
+    }
+  ]
+}
