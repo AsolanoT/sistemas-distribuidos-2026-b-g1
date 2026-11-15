@@ -1,0 +1,141 @@
+{
+  "scope": "QA source selection and separately observed local persistent target; no full-platform or main acceptance claimed",
+  "qa": {
+    "synkro-customers-db": {
+      "revision": "211fc78c251506664ae96abb87fcf4bc5a3c1a1d",
+      "pr": "https://github.com/code-corhuila/synkro-customers-db/pull/13"
+    },
+    "synkro-customers-api": {
+      "revision": "fb90ebfe43b07cda7343d47a7b3b5edb0c53e245",
+      "pr": "https://github.com/code-corhuila/synkro-customers-api/pull/21"
+    },
+    "synkro-customers-portal": {
+      "revision": "b697fc2ddb812f1e4e5bdd6c646e42a252351eea",
+      "pr": "https://github.com/code-corhuila/synkro-customers-portal/pull/12"
+    },
+    "synkro-sales-db": {
+      "revision": "c6bacecc0f7c8743cf03c0a39f2fc7455db8c536",
+      "pr": "https://github.com/code-corhuila/synkro-sales-db/pull/19"
+    },
+    "synkro-sales-api": {
+      "revision": "ef64b0eca6815fcebe7327b37a0608be6de58709",
+      "pr": "https://github.com/code-corhuila/synkro-sales-api/pull/41"
+    },
+    "synkro-sales-portal": {
+      "revision": "0b2c3e0f517a2ca3212ca5222e2218c834579ab2",
+      "pr": "https://github.com/code-corhuila/synkro-sales-portal/pull/71"
+    },
+    "synkro-products-portal": {
+      "revision": "2808edcacdb80c434cea548ae5d12ad3bf318547",
+      "pr": "https://github.com/code-corhuila/synkro-products-portal/pull/34"
+    }
+  },
+  "contract_revision": "921e69b4a742afd36f5d1cd43e10544a42137e87",
+  "review_exception": "Owner explicitly waived fresh peer/Ariel review for this run; no approval or protection override claimed",
+  "persistent_target": {
+    "origin": "http://localhost:5173",
+    "source_revisions": {
+      "synkro-api-gateway": "24a4ab157bb000e152e5e4567f16deb3ebadcf05",
+      "synkro-auth-api": "eeb4cf35af4b556b6f6479bf9f35c6c75a814926",
+      "synkro-auth-db": "8a8deb658f0336cc4ad2aaaa7654d7bfd5012a6b",
+      "synkro-auth-portal": "1ec781d79def3d32300e7bd3d3856742ad8f293e",
+      "synkro-customers-api": "e9218bad1b03768c7f6a3f8f38c35f7a13d92171",
+      "synkro-customers-db": "211fc78c251506664ae96abb87fcf4bc5a3c1a1d",
+      "synkro-customers-portal": "93fabb6a8bd031f6edfe329f9af23fdb157953f4",
+      "synkro-front": "0e59f5f4d96959eac253c4769d964e22046a79e8",
+      "synkro-infra-mongo": "e076686f68fb27a295cf0809ae63bb4facae0287",
+      "synkro-infra-postgres": "87a4585355452e504d561899e78fa88fc86db445",
+      "synkro-products-api": "af06bb056fedb7b9f83d518436c3370a0f1373d1",
+      "synkro-products-db": "0beae79920d9af83865bdebaf6b316a2b2a57592",
+      "synkro-products-portal": "2808edcacdb80c434cea548ae5d12ad3bf318547",
+      "synkro-sales-api": "4525c0b4c9b99a5f16e395e6ac4b9c4cf7532bcd",
+      "synkro-sales-db": "c6bacecc0f7c8743cf03c0a39f2fc7455db8c536",
+      "synkro-sales-portal": "051258bf3e7f8e722eaadfa4f6c304000cdefa02",
+      "synkro-worker": "9e56383d328866f962abddee8fae45322aff5aa8",
+      "synkro-workflow": "2aa2f25f4411f0c2bbdbf7cbfb57701fcee7c7d7"
+    },
+    "applications": {
+      "synkro-customers-api": {
+        "revision": "e9218bad1b03768c7f6a3f8f38c35f7a13d92171",
+        "image": "synkro-cli-ven-customers-api:e9218bad1b03"
+      },
+      "synkro-customers-portal": {
+        "revision": "93fabb6a8bd031f6edfe329f9af23fdb157953f4",
+        "image": "synkro-cli-ven-customers-portal:93fabb6a8bd0"
+      },
+      "synkro-sales-api": {
+        "revision": "4525c0b4c9b99a5f16e395e6ac4b9c4cf7532bcd",
+        "image": "synkro-cli-ven-sales-api:4525c0b4c9b9"
+      },
+      "synkro-sales-portal": {
+        "revision": "051258bf3e7f8e722eaadfa4f6c304000cdefa02",
+        "image": "synkro-cli-ven-sales-portal:051258bf3e7f"
+      },
+      "synkro-products-portal": {
+        "revision": "2808edcacdb80c434cea548ae5d12ad3bf318547",
+        "image": "synkro-cli-ven-products-portal:2808edcacdb8"
+      }
+    },
+    "browser": {
+      "status": "PASSED",
+      "origin": "http://localhost:5173",
+      "checks": [
+        "actual Auth login and Host dashboard",
+        "actual Host/Gateway/Clientes portal read",
+        "actual Host/Gateway/Productos portal read",
+        "actual Host/Gateway/Ventas portal read",
+        "existing historical sale PDF and XML without modifying sale"
+      ],
+      "downloads": [
+        {
+          "kind": "PDF",
+          "bytes": 59043,
+          "valid": true
+        },
+        {
+          "kind": "XML",
+          "bytes": 1458,
+          "valid": true
+        }
+      ],
+      "business_data_created": false,
+      "business_data_modified": false
+    },
+    "inventory": {
+      "customers": 4,
+      "active_customers": 3,
+      "inactive_customers": 1,
+      "incomplete_contacts": 0,
+      "folded_duplicate_groups": 0,
+      "sales": 2,
+      "sales_without_number": 2,
+      "null_numbers": 0,
+      "duplicate_numbers": 0,
+      "counter_documents": 0
+    },
+    "safety": {
+      "native_backups_completed": true,
+      "original_row_fingerprints_unchanged": true,
+      "contacts_check_activated": false,
+      "backfill": false,
+      "business_data_written_by_verification": false
+    }
+  },
+  "contracts": {
+    "consumers": {
+      "CustomersPortal": 4,
+      "SalesPortal": 6
+    },
+    "providers": {
+      "CustomersAPI": 8,
+      "SalesAPI": 2
+    },
+    "negative_controls": "Incompatible HTTP servers actually received requests and were rejected; real-provider failures propagate nonzero; own-resource cleanup passed on success and retained failed attempts"
+  },
+  "limits": [
+    "Installed application images predate later test-only Pact commits; their exact build revisions are listed separately.",
+    "Other ten root dependency pins remain unchanged; the actual persistent installation uses its own frozen sources listed above.",
+    "No test users or synthetic business records were inserted into the persistent target.",
+    "Same-key/different-body Sales replay remains an unendorsed NOTE; no pass/fail score was added."
+  ]
+}

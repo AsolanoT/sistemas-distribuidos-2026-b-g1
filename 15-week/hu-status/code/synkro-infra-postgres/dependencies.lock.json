@@ -1,0 +1,122 @@
+{
+  "format": 1,
+  "purpose": "CLI-05/VEN-20 main selection; seven affected owners pinned to their actual main merge commits, ten unrelated pins preserved; scoped verification is separate from full-platform acceptance and deployment",
+  "documentationRevision": "921e69b4a742afd36f5d1cd43e10544a42137e87",
+  "baseline": "docs/evidence/composition-2026-10-22/baseline-dependencies.lock.json",
+  "repositories": [
+    {
+      "name": "synkro-infra-mongo",
+      "revision": "8662cbd8a5cd238bcc80e10366491ddf97928fb2",
+      "selection": "delivered-tag",
+      "tag": "v2.0.1",
+      "tagObject": "3683a9ae650b5e6a89a471a34e69343b2ca875cc",
+      "status": "PR #13 develop a9af7f2, PR #14 QA f772bf4, PR #15 main 16d25c5 merged as 8662cbd; published v2.0.1 requires the Sales DB v2.0.0 release commit; HU-INF-05 #263 closed with evidence and handoff in synkro-docs#239 comment 6551846701"
+    },
+    {
+      "name": "synkro-auth-db",
+      "revision": "6c8270372adca0bee7a6e62a8f14c33a9d8977e5",
+      "selection": "delivered-tag",
+      "tag": "v2.0.0",
+      "tagObject": "99c3e8c6f730b80b377cf99f5c5f5d64f7b7596e",
+      "status": "main release PR #25; differs from baseline 5e481db in README only"
+    },
+    {
+      "name": "synkro-products-db",
+      "revision": "043e485d16018fc4fb4cd60694c2a521c143ddbd",
+      "selection": "delivered-tag",
+      "tag": "v2.0.0",
+      "tagObject": "d480c88e41659396670bfd7e1a593c3f7e4ab611",
+      "status": "main release PR #22; tree equals baseline/develop 0beae79"
+    },
+    {
+      "name": "synkro-customers-db",
+      "revision": "a5aebc5dfb2408ce3a2550f604d135bceacf4207",
+      "selection": "candidate",
+      "status": "Main PR #15 merged as a5aebc5; QA acceptance history remains in docs/evidence/cli05-ven20-qa/selection.json; no release tag published"
+    },
+    {
+      "name": "synkro-sales-db",
+      "revision": "e2168fb52f693892b8bbec4c60597b330abeb845",
+      "selection": "candidate",
+      "status": "Main PR #20 merged as e2168fb; QA acceptance history remains in docs/evidence/cli05-ven20-qa/selection.json; no release tag published"
+    },
+    {
+      "name": "synkro-auth-api",
+      "revision": "8aa47d7af6895484370949c83c7e5ef3256d8d29",
+      "selection": "candidate",
+      "status": "Proposed main candidate; tree equals accepted QA delivery; pending Ariel review"
+    },
+    {
+      "name": "synkro-customers-api",
+      "revision": "101e3b77281f7fdcb2ff341266242b1e108f3d20",
+      "selection": "candidate",
+      "status": "Main PR #22 merged as 101e3b7 (tree equal to verified head 8f39ac8); QA acceptance history remains in docs/evidence/cli05-ven20-qa/selection.json; no release tag published"
+    },
+    {
+      "name": "synkro-products-api",
+      "revision": "8c04934ae5b51417a0b88506cc59734ef7913e64",
+      "selection": "delivered-tag",
+      "tag": "v2.0.0",
+      "tagObject": "8225a6b1049271be31a1c85a0cc18888d0d665ac",
+      "status": "main release PR #19; RS256 signature/exp verification and Go update; requires JWT_PUBLIC_KEY"
+    },
+    {
+      "name": "synkro-sales-api",
+      "revision": "def7bd890b4f29f630a0d6743a345f0991fbd2d0",
+      "selection": "candidate",
+      "status": "Main PR #42 merged as def7bd8 (verified head 6ef40cf); QA acceptance history remains in docs/evidence/cli05-ven20-qa/selection.json; no release tag published"
+    },
+    {
+      "name": "synkro-workflow",
+      "revision": "09a193866f05f3714a0bd1ad6d7559a9f00b3611",
+      "selection": "delivered-tag",
+      "tag": "v2.0.0",
+      "tagObject": "757b64c36be9eef8a180b57467fbb7e282d4f3b1",
+      "status": "main release PR #13; differs from baseline 45aa244 in README only"
+    },
+    {
+      "name": "synkro-worker",
+      "revision": "9e56383d328866f962abddee8fae45322aff5aa8",
+      "selection": "candidate",
+      "status": "CANDIDATE reviewed develop delivery of PR #17 (ADR-018 low-stock job and total work budget); QA/main/tag promotion pending; no release tag published"
+    },
+    {
+      "name": "synkro-api-gateway",
+      "revision": "5e5c3d5bdd67ae8c20eba2eaf2241d43a67adcde",
+      "selection": "delivered-tag",
+      "tag": "v2.0.0",
+      "tagObject": "4718c3526aede5e9bae82d5f022044a6c4275c42",
+      "status": "main release PR #10; tree equals baseline/develop 24a4ab1"
+    },
+    {
+      "name": "synkro-front",
+      "revision": "38708620c97c499dbbe3c21db696572d00e89a81",
+      "selection": "candidate",
+      "status": "HU-FE-11 main proposal; validated QA application tree; predecessor main proposals and Ariel approval remain pending"
+    },
+    {
+      "name": "synkro-auth-portal",
+      "revision": "8bb702e299b07a5b8dee2a7b2d99835c2588aa8b",
+      "selection": "candidate",
+      "status": "HU-AUTH-17 proposed main portal; tree equals accepted QA candidate; pending Ariel review and prerequisite main proposals"
+    },
+    {
+      "name": "synkro-customers-portal",
+      "revision": "8a9d6b6fdf7688fb77886492d1b739ccb667c0da",
+      "selection": "candidate",
+      "status": "Main PR #13 merged as 8a9d6b6 (tree equal to verified head 99f0d16); QA acceptance history remains in docs/evidence/cli05-ven20-qa/selection.json; no release tag published"
+    },
+    {
+      "name": "synkro-products-portal",
+      "revision": "4a70b94454bc6de94bc8ee12d1532b2e8d652859",
+      "selection": "candidate",
+      "status": "Main PR #36 merged as 4a70b94 (tree equal to verified head 991168d); QA acceptance history remains in docs/evidence/cli05-ven20-qa/selection.json; no release tag published"
+    },
+    {
+      "name": "synkro-sales-portal",
+      "revision": "99c607a29fd502ceb6435bcf5ab0f590ee455324",
+      "selection": "candidate",
+      "status": "Main PR #72 merged as 99c607a (tree equal to verified head 45c95d9); QA acceptance history remains in docs/evidence/cli05-ven20-qa/selection.json; no release tag published"
+    }
+  ]
+}
