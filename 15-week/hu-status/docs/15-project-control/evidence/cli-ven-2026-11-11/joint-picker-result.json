@@ -1,0 +1,14 @@
+{
+  "owner": "cli-ven-joint-522e0d7978e6489384a161026a5f2e12",
+  "scope": "real browser + actual Sales CustomerPicker and customersApi parser + real Customers executable/PostgreSQL; test-only Host transport, not full Host/Gateway or final root acceptance",
+  "customers_api": "abaf436c8f1bcfefe106abfee04801b1f1ef2d75",
+  "sales_portal": "459741166ed873f088beaf0618e993c90fea4a36",
+  "checks": [
+    "ABC123 and abc123: two actual exacts, Enter selects neither",
+    "explicit keyboard selection preserves the second actual UUID",
+    "six actual exacts: five visible, hasMore notice, no automatic selection, explicit click uses chosen UUID",
+    "one actual exact: Enter selects it"
+  ],
+  "status": "PASSED",
+  "cleanup": "PASSED"
+}

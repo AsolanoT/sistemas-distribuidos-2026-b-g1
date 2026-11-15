@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "customers_execution": "customers-api-test-371efd1f10de4fb3bd1d7bfc5346a09c",
+  "sales_execution": "1eb106d6a1e607f0c8aea9f4",
+  "remaining_owned_resources": [],
+  "persistent_resources_not_removed": true,
+  "heavy_lease_exists": false
+}

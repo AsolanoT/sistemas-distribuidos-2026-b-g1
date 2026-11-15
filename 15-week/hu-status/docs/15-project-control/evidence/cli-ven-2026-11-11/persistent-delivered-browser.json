@@ -1,0 +1,25 @@
+{
+  "status": "PASSED",
+  "origin": "http://localhost:5173",
+  "checks": [
+    "actual Auth login and Host dashboard",
+    "actual Host/Gateway/Clientes portal read",
+    "actual Host/Gateway/Productos portal read",
+    "actual Host/Gateway/Ventas portal read",
+    "existing historical sale PDF and XML without modifying sale"
+  ],
+  "downloads": [
+    {
+      "kind": "PDF",
+      "bytes": 59043,
+      "valid": true
+    },
+    {
+      "kind": "XML",
+      "bytes": 1458,
+      "valid": true
+    }
+  ],
+  "business_data_created": false,
+  "business_data_modified": false
+}
